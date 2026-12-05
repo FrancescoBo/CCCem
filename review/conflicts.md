@@ -163,3 +163,12 @@ Ambuja Sanghi (not in the dataset): the "more than 1 Mt/yr" is a possible scale-
 - boral-highlands: two Boral figures of 100,000 t/yr must not be mixed: the 2022 Calix capture target (recorded) and the 2025 Berrima kiln-feed optimisation (emission cut, no capture).
 - boral-highlands: the 2022 announcement names "cement and lime facilities"; if the capture turns out to be at the lime works only, the record falls out of scope.
 
+
+## Rest of world: second pass (5 Dec 2026)
+
+- `eco2fly`: company and CemNet give ~700 kt/yr captured; CATF cement layer gives 0.35 Mt/yr (possibly only the stored share, not stated). Kept 0.7. Start year 2031 comes from CATF only.
+- `ccbenetzero`: Global Cement (Sep 2026) 2032; EC Representation (Jun 2026) 2032-2035. Kept 2032. Public money reported (€46 m+) is for the site programme, not capture.
+- `carboneras`: 2020-22 ECCO2 was capture for agricultural use; the 2026 CO2nscious listing is oxyfuel with offshore storage. Treated as one plant record. No current start date.
+- `duocap`: capacity and year from CATF only; the other two sources are regional context.
+- `gladstone-meoh`: archived by CSIRO (2025); a third-party database says cancelled. Kept announced; proposal P-2026-12-05-6.
+- `carboclear`: 2032 (Nov 2026 consultation) replaces 2030. €600 m is the whole chain, so capexM stays empty.

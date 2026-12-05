@@ -62,3 +62,12 @@ This pass is thin, about one search per area:
 
 ## Next
 Final consistency check across all blocks (dates, capacities, statuses, sources).
+
+## Rest of world: second pass done (5 Dec 2026)
+
+- CATF global cement layer (file dated 7 Jul 2026): no cement project in the Middle East, Africa or Latin America.
+- Web searches (Australia/NZ, Turkiye, Arab-language Gulf/North Africa, French North/South Africa, Latin America, Gulf in English): nothing in scope in Latin America, Middle East & Africa or Turkiye; pilots in UAE and Saudi Arabia excluded.
+- Added in Oceania: `gladstone-meoh`. Oceania zoom button added to index.html.
+- Added in Europe (missed in the earlier Europe pass): `ccbenetzero`, `eco2fly`, `carboneras`, `duocap`. Updated `carboclear`.
+- Not verified: DuoCap beyond CATF; Holcim ECO2FLY PDF read only as a search excerpt; Gladstone after 2022; Adbri and New Zealand (no capture project surfaced, not searched exhaustively).
+- For the final check: re-run the whole CATF layer against the dataset by plant, since four entries had been missed.

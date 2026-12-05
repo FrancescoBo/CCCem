@@ -46,14 +46,13 @@ Europe batch, 5 December 2026. Non-European exclusions below come straight from 
 | Holcim UAE and 44.01, Fujairah (UAE) | Pilot of 4-4.5 t/day | https://www.utilities-me.com/news/holcim-commissions-carbon-pilot |
 | Cimsa and Akcansa carbon-use research (Turkiye) | Research with no named plant capacity | https://www.cnbce.com/cop31-iklim-zirvesi/dunyayi-kurtaran-haber-cimento-sektorunde-yesil-donusum-hizlaniyor-h41726 |
 | Votorantim Cimentos and other studies (Brazil) | Studies with no named plant | https://www.tradexa.com.br/blog/captura-armazenamento-carbono-ccs-tecnologia |
+| Al Safwa Cement capture pilot (Saudi Arabia) | Pilot; no capacity published | https://en.wikipedia.org/wiki/Circular_Carbon_Economy_Initiative |
 
 - Ketton and Ribblesdale (checked again, closing pass): solvent trial and feasibility studies only; no capture project of 50 kt or more found.
 
 ## Not excluded, still unconfirmed (not in the dataset)
 
-- Carboneras ECCO2 (Spain): 2021 announcement, no tonnage and no recent news. https://www.holcim.es/nace-ecco2-joint-venture-planta-captura-co2-para-uso-agricola-almeria-carboneras
 - Gorazdze (Poland): only the ACCSESS pilot found in operation; the 2023 plan gives no capture size. https://www.globalcement.com/news/17048-gorazdze-cement-to-invest-euro261m-in-carbon-capture-and-waste-concrete-recycling-at-gorazdze-cement-plant
-- Erwitte-Geseke region (Germany): regional studies, no named plant capture size (Beckum is now included as `beckum`). https://spenner-gruppe.de/die-spenner-unternehmen/news/klimaneutrale-zementregion-erwitte-geseke-abschluss-von-projektphase-ii/
 - Rohrdorf full-scale (500 kt in the list): only pilots found.
 - Kjopsvik (Norway): appears only in the CO2 Hub-Nord hub study; no plant-level plan found. https://www.sintef.no/contentassets/6d9cbe40de0e4da9a69a5c2db629dbd5/final-public--report-v-1.00.pdf
 - Capitol Aggregates, San Antonio, Texas (Skyonic capture unit): an older trade-press item reports a commercial-scale unit; its status since 2020 and size were not checked.

@@ -93,7 +93,7 @@ nav.tabs a[aria-current=page]{color:var(--ink);border-color:var(--ink)}
 <main>
 <section class="view band" id="v-map"><div class="wrap">
   <div class="bar">
-    <div class="seg" id="zoomseg" aria-label="Zoom to region"><button type="button" data-z="World">World</button><button type="button" data-z="Europe" aria-pressed="true">Europe</button><button type="button" data-z="North America">North America</button><button type="button" data-z="Asia">Asia</button></div>
+    <div class="seg" id="zoomseg" aria-label="Zoom to region"><button type="button" data-z="World">World</button><button type="button" data-z="Europe" aria-pressed="true">Europe</button><button type="button" data-z="North America">North America</button><button type="button" data-z="Asia">Asia</button><button type="button" data-z="Oceania">Oceania</button></div>
     <div class="seg" id="srcseg" aria-label="Filter by funding source"><button type="button" data-s="all" aria-pressed="true">All projects</button><button type="button" data-s="if">Innovation Fund</button><button type="button" data-s="other">Other</button></div>
   </div>
   <div class="mapgrid">
@@ -268,7 +268,7 @@ function kpis(){
   ].map(([c,b,s])=>`<div class="kpi ${c}"><b>${b}</b><span>${s}</span></div>`).join('');
 }
 
-const ZOOM={World:[[-45,-130],[65,150]],Europe:[[36,-10],[62,30]],'North America':[[28,-125],[56,-75]],Asia:[[5,65],[45,125]]};
+const ZOOM={World:[[-45,-130],[65,150]],Europe:[[36,-10],[62,30]],'North America':[[28,-125],[56,-75]],Asia:[[5,65],[45,125]],Oceania:[[-47,112],[-9,179]]};
 function drawMap(world,eu){
   map=L.map('mapbox',{zoomSnap:.25,scrollWheelZoom:false,worldCopyJump:true,minZoom:1.5}).fitBounds(ZOOM.Europe);
   L.geoJSON(world,{style:{className:'land'},interactive:false}).addTo(map);
