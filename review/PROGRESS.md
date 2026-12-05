@@ -22,5 +22,18 @@ Still open
 - Coordinates compared with the CATF database only (not GEM); toral and beckum are approximate town positions.
 - For the North America and rest-of-world batches: the CATF sheet also has US and MENA tabs.
 
+## North America: closed (United States and Canada)
+
+Done on 5 December 2026: 5 existing records refreshed, 3 added (foreman, balcones, florence), 7 candidates excluded. Mexico goes with the Latin America block.
+
+Capacity rule: only the cement plant's own capture; the date rule does not apply to capacity (see conflicts.md).
+
+Gaps:
+- No recent company statement found for foreman, balcones, florence, stegen or exshaw.
+- No official US-wide check of later DOE terminations for the Foreman FEED.
+- Capitol Aggregates (Texas) not checked.
+- Edmonton: nothing after August 2026 searched.
+- Search budget was used up; CATF US data has no Canadian entries.
+
 ## Not started
-North America, Asia, rest of world (Latin America, Middle East & Africa, Oceania).
+Asia, rest of world (Latin America, Middle East & Africa, Oceania).

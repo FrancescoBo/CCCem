@@ -32,7 +32,7 @@ Le Teil,Holcim,France,200 kt,"listed, 2028",Global Cement CemCCUS list,emrhone
 Mannersdorf,Holcim,Austria,700 kt,"listed, 2030-32",Global Cement CemCCUS list,c2pat
 Martres-Tolosane,Holcim,France,700 kt,"listed, 2030-35",Global Cement CemCCUS list,carboclear
 Obourg,Holcim,Belgium,1.1 Mt,"listed, 2028",Global Cement CemCCUS list,go4zero
-Portland (Colorado),Holcim,USA,1.3 Mt,"listed, 2032",Global Cement CemCCUS list,pending - North America batch
+Portland (Colorado),Holcim,USA,1.3 Mt,"listed, 2032",Global Cement CemCCUS list,florence
 Saint-Pierre-la-Cour,Holcim,France,1 Mt,"listed, 2030-32",Global Cement CemCCUS list,saintpierre
 Ste. Genevieve,Holcim,USA,2.75 Mt,"listed, 2028-29",Global Cement CemCCUS list,stegen
 Milaki,Holcim / Heracles,Greece,680 kt,"listed, 2029",Global Cement CemCCUS list,olympus
@@ -57,7 +57,7 @@ Kumagaya,Taiheiyo Cement,Japan,3.6 kt,"announced, no timeline",Global Cement Cem
 Lebec,Vicat / National Cement,USA,950 kt,"announced, no timeline",Global Cement CemCCUS list,lebec
 Hope (Peak District),Aggregate Industries / Peak Cluster,United Kingdom,n/a,"announced, no details",Global Cement CemCCUS list,covered by hope / cauldon / tunstead
 not specified,Mitsubishi Heavy Industries,Japan,n/a,"announced, no details",Global Cement CemCCUS list,excluded - no named plant
-Mississauga,Portland Cement Association (as listed),Canada,n/a,"announced, no details",Global Cement CemCCUS list,pending - North America batch
+Mississauga,Portland Cement Association (as listed),Canada,n/a,"announced, no details",Global Cement CemCCUS list,excluded - below 50 kt (taken to be the Ash Grove plant)
 not specified,Taisei,Japan,n/a,"announced, no details",Global Cement CemCCUS list,excluded - no named plant
 Heping,Taiwan Cement,Taiwan,n/a,"announced, no details",Global Cement CemCCUS list,pending - Asia batch
 not specified,Votorantim Cementos + Enagás,Spain,n/a,"announced, no details",Global Cement CemCCUS list,excluded - no named plant
@@ -85,3 +85,10 @@ Beckum,Holcim,Germany,n/a,planned 2028-2035,Local press and company page,beckum
 Kjopsvik,Heidelberg Materials,Norway,n/a,hub study,CATF database (CO2 Hub-Nord) / SINTEF,pending - no plant-level capture plan found
 Mataporquera,Cementos Portland Valderrivas,Spain,n/a,CAPTUS demonstrator,Search results,excluded - R&D pilot
 Tarragona hub,Repsol (TarraCO2),Spain,n/a,announced,IOGP storage map (Jun 2026),excluded - no named cement plant
+Foreman,Ash Grove (CRH),USA,1.4 Mt,In development,CATF US cement map data (Jun 2026),foreman
+Balcones,Cemex,USA,670 kt,In development (CATF shows 2.7 Mt),CATF US cement map data (Jun 2026),balcones
+Redding,Fortera / CalPortland,USA,6.6 kt,In development (CATF shows 800 kt),CATF US cement map data (Jun 2026),excluded - below 50 kt
+Charlevoix,St Marys (Votorantim) / MTR,USA,3 t/day,pilot,Web search (Dec 2026),excluded - pilot
+Victorville,Cemex,USA,n/a,research pilot,Web search (Dec 2026),excluded - pilot
+Bath (Ontario),Lafarge / Hyperion,Canada,1-10 kt,pilot,Web search (Dec 2026),excluded - below 50 kt
+Richmond (British Columbia),Lafarge / Svante,Canada,n/a,pilot,Web search (Dec 2026),excluded - pilot

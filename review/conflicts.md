@@ -85,3 +85,39 @@ The file behind the IEA explorer charts has no project names (country, year, sta
 - CATF database rows can be old: Brevik is still shown as under construction.
 - Coordinates differing by more than 5 km from the CATF database (not changed): beliizvor (about 12 km), tunstead (7), somzero (6), nexe (6), go4ecoplanet (5).
 - augusta and beremend rest on third-party databases only.
+
+## Capacity rule (owner, 5 December 2026)
+
+The "most recent figure" rule applies to dates only. For capacity, a record holds the capture of the cement plant itself. Figures that cover a hub, a cluster, other emitters or injection into storage are not used; they are noted in the record and listed here.
+
+## North America batch (5 December 2026)
+
+### Capacity
+
+| Record | Shown | Other figures | Note |
+|---|---|---|---|
+| florence | 0.73 Mt (joint study, Jan 2020; Global Cement, Jun 2025) | about 1 Mt for the cement plant (Oct 2020); 1.3 Mt (Global Cement list); 1.5 Mt (NETL, 2022); 2 Mt | 2 Mt includes a gas-fired steam generator. Scope of 1.3 and 1.5 not stated. Judgement call between 0.73 and about 1 |
+| edmonton | 1.0 Mt | none | Includes the CHP unit that serves the capture plant (MHI, 2023) |
+| lebec | 0.95 Mt | 1.2 Mt (WRI) | Vicat words 0.95 as the reduction from all levers; 1.2 is programme abatement |
+| balcones | 0.67 Mt | 0.5 Mt (DOE selection); 2.7 Mt (CATF database) | 2.7 does not match the study; origin unknown |
+| stegen | 2.75 Mt | 2.76 Mt | Rounding |
+| Redding | excluded | 800,000 (CATF database) | Actual unit captures 6,600 t/yr |
+
+### Dates
+
+| Record | Shown | Basis |
+|---|---|---|
+| exshaw | 2030 | Global Cement list (Oct 2024) only |
+| stegen | 2029 | Upper end of "2028-29" in the same list; first date kept at 2028 |
+| florence | 2032 | Same list only |
+| lebec | none (paused); first date 2031 | WRI table (2025) |
+| foreman, balcones | none | No company date |
+
+The IEA public chart file (26 Mar 2026, no project names) has cement entries for Canada of 1.0 Mt (2028) and 1.0 Mt (2030), and for the United States of 1.3 Mt (2032), 1.4 Mt (2030, full chain) and 2.75 Mt (2029). By size they may be Edmonton, Exshaw, Florence, Foreman and Ste. Genevieve. Not copied into records because the match is not certain.
+
+### Status
+
+- stegen moved from announced to development: a funded FEED study meets the definition. "FEED completed" in the earlier note was not confirmed and was removed.
+- foreman and balcones are "development" on the same basis, but no recent news was found for either. For Foreman no cancellation was found; a leaked DOE list reported in October 2025 mentions cuts to Southern States Energy Board grants without naming the project in the coverage read.
+- edmonton: owner-side proposal to move to paused is still pending.
+

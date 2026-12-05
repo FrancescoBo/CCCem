@@ -26,6 +26,13 @@ Europe batch, 5 December 2026. Non-European exclusions below come straight from 
 | Lhoist GLOBE (Marche-les-Dames, Belgium); CalCC and Ameli (France); Lhoist Hindlow and Buxton Lime Net Zero (UK) | Lime only | https://www.catf.us/ccsmapeurope/ |
 | CAPTUS demonstrator, Mataporquera (Spain) | R&D pilot, no size of 50 kt or more | https://www.retema.es/articulos-reportajes/captus-transformar-las-emisiones-de-co2-de-la-industria-cementera-en-acido |
 | TarraCO2 (Spain) | Multi-industry hub; no named cement plant | https://iogpeurope.org/wp-content/uploads/2026/06/CO2-Storage-Projects-in-Europe-map_June2026.pdf |
+| Redding, California (Fortera ReCarb next to the CalPortland plant) | Captures 6,600 t CO₂/yr (15,000 t/yr product). The 800,000 in the CATF database is not the capture size | https://www.energytech.com/energy-efficiency/article/55017963/fortera-producing-green-cement-utilizing-carbon-mineralization-to-decarbonize-cement-manufacturing-at-new-california-facility |
+| Mississauga, Ontario (Ash Grove / Carbon Upcycling, Carbon 1) | CCU unit making up to 30,000 t/yr of cement substitute, so the CO₂ taken up is below 50 kt; start expected H2 2026 | https://www.carboncapturejournal.com/news/carbon-upcycling-breaks-ground-on-cement-plant-ccus-in-canada/6890.aspx?Category=all |
+| Charlevoix, Michigan (St Marys, MTR membrane) | Pilot of 3 t/day | https://globalcement.com/news/item/18563-st-marys-cement-charlevoix-plant-to-test-mtr-carbon-capture-technology |
+| Victorville, California (Cemex, RTI, Carbon Clean) | DOE research and pilot unit; no capacity of 50 kt/yr or more published | https://www.cemex.com/w/cemex-awarded-grant-from-u-s-department-of-energy-to-develop-pioneering-carbon-capture-technology |
+| Bath, Ontario (Lafarge / Hyperion) | Mineralisation pilot: 1,000 t/yr, next step 10,000 t/yr | https://canada.constructconnect.com/?p=429731 |
+| Richmond, British Columbia (Lafarge, CO2MENT) | Demonstration pilot; no capacity of 50 kt/yr or more published | https://www.cbc.ca/news/canada/calgary/cement-carbon-capture-1.6968299 |
+| Fortera + MLC (USA) | Capture from lime production only | https://www.gasworld.com/story/fortera-and-mlc-announce-300000-tonne-low-carbon-cement-plant-in-the-us/2259156.article.article/ |
 
 - Ketton and Ribblesdale (checked again, closing pass): solvent trial and feasibility studies only; no capture project of 50 kt or more found.
 
@@ -36,3 +43,4 @@ Europe batch, 5 December 2026. Non-European exclusions below come straight from 
 - Erwitte-Geseke region (Germany): regional studies, no named plant capture size (Beckum is now included as `beckum`). https://spenner-gruppe.de/die-spenner-unternehmen/news/klimaneutrale-zementregion-erwitte-geseke-abschluss-von-projektphase-ii/
 - Rohrdorf full-scale (500 kt in the list): only pilots found.
 - Kjopsvik (Norway): appears only in the CO2 Hub-Nord hub study; no plant-level plan found. https://www.sintef.no/contentassets/6d9cbe40de0e4da9a69a5c2db629dbd5/final-public--report-v-1.00.pdf
+- Capitol Aggregates, San Antonio, Texas (Skyonic capture unit): an older trade-press item reports a commercial-scale unit; its status since 2020 and size were not checked.
