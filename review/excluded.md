@@ -14,3 +14,19 @@ Europe batch, 5 December 2026. Non-European exclusions below come straight from 
 | Votorantim Cementos + Enagás (Spain) | No named plant | https://globalcement.com/conferences/cemccus/projects |
 | Mitsubishi Heavy Industries, Taisei (Japan) | No named plant | https://globalcement.com/conferences/cemccus/projects |
 | Taiheiyo Kumagaya (Japan) | 3.6 kt, below 50 kt | https://globalcement.com/conferences/cemccus/projects |
+| Leopard (Carmeuse, Belgium) | Lime only | https://climate.ec.europa.eu/document/download/9ae0fe7d-2a3f-4591-9df9-207979a0ad4e_en?filename=news_20251103_projects_en.pdf |
+| MECACLAY (Lithuania), LCSCM (France) | Low-clinker materials, no CO₂ capture | https://climate.ec.europa.eu/document/download/9ae0fe7d-2a3f-4591-9df9-207979a0ad4e_en?filename=news_20251103_projects_en.pdf |
+| Reprocover5.0, SCW Steel CleanUp | Recycling / slag, not capture at a cement plant | https://climate.ec.europa.eu/document/download/9ae0fe7d-2a3f-4591-9df9-207979a0ad4e_en?filename=news_20251103_projects_en.pdf |
+| HuCCSar (Poland) | Storage hub project; about 51 kt over its whole lifetime | https://www.globalccsinstitute.com/wp-content/uploads/2026/09/Status-of-CCS-in-Poland.pdf |
+| CryoCEM Gmunden (Austria) | 30 kt, below 50 kt; recent local press suggests it is no longer pursued | https://www.meinbezirk.at/salzkammergut/c-lokales/zementwerk-nimmt-zu-leserbrief-von-christian-auer-stellung_a9043419 |
+| Rohrdorf amine pilot, Gmunden membrane pilot | Pilots of a few t/day or less | https://www.rohrdorfer.eu/co2-rueckgewinnung-rohrdorfer-erhaelt-foerderung-ueber-30-millionen-euro/ |
+| Dotternhausen CycloneCC (Germany) | 10 t/day pilot | enargus funding database (exact page not recorded) |
+| Vernasca CLEANKER (Italy) | Calcium-looping pilot | https://www.buzziunicem.it/vernasca |
+| PT Carbon Link (Portugal) | Transport and storage network; no plant-level capture project | https://eco.sapo.pt/2026/01/23/cimenteiras-tem-plano-de-22-mil-milhoes-de-euros-para-armazenar-carbono/ |
+
+## Not excluded, still unconfirmed (not in the dataset)
+
+- Carboneras ECCO2 (Spain): 2021 announcement, no tonnage and no recent news. https://www.holcim.es/nace-ecco2-joint-venture-planta-captura-co2-para-uso-agricola-almeria-carboneras
+- Gorazdze (Poland): 2023 investment plan including capture, size not disclosed. https://www.globalcement.com/news/17048-gorazdze-cement-to-invest-euro261m-in-carbon-capture-and-waste-concrete-recycling-at-gorazdze-cement-plant
+- Beckum (Holcim) and Erwitte-Geseke region (Germany): capture mentioned, no named capture size. https://spenner-gruppe.de/die-spenner-unternehmen/news/klimaneutrale-zementregion-erwitte-geseke-abschluss-von-projektphase-ii/
+- Rohrdorf full-scale (500 kt in the list): only pilots found.

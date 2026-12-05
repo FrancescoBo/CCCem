@@ -21,7 +21,7 @@ Edmonton,Heidelberg Materials,Canada,1 Mt,"listed, 2026",Global Cement CemCCUS l
 Lengfurt,Heidelberg Materials,Germany,70 kt,"listed, 2025",Global Cement CemCCUS list,lengfurt
 Beli Izvor,Holcim,Bulgaria,700 kt,"listed, 2030-32",Global Cement CemCCUS list,beliizvor
 Câmpulung,Holcim,Romania,1 Mt,"listed, 2030-32",Global Cement CemCCUS list,cpt01
-Carboneras,Holcim,Spain,0.8-1 Mt,"listed, 2030-32",Global Cement CemCCUS list,pending - not verified
+Carboneras,Holcim,Spain,0.8-1 Mt,"listed, 2030-32",Global Cement CemCCUS list,pending - no tonnage or recent news
 Cauldon,Holcim,United Kingdom,700 kt,"listed, 2030-32",Global Cement CemCCUS list,cauldon
 Exshaw,Holcim,Canada,1 Mt,"listed, 2030",Global Cement CemCCUS list,exshaw
 Höver,Holcim,Germany,700 kt / 0.8-1.3 Mt,listed twice,Global Cement CemCCUS list,hoever
@@ -52,10 +52,10 @@ Tamil Nadu,Dalmia,India,500 kt,"announced, no timeline",Global Cement CemCCUS li
 Rezzato-Mazzano,Heidelberg Materials,Italy,n/a,"announced, no timeline",Global Cement CemCCUS list,dream
 Tomakomai,INPEX,Japan,1 Mt,"announced, no timeline",Global Cement CemCCUS list,pending - Asia batch (check it is a cement plant)
 Tohoku,ITOCHU + Nippon Steel,Japan,2 Mt,"announced, no timeline",Global Cement CemCCUS list,pending - Asia batch (check it is a cement plant)
-Rohrdorf,Rohrdorfer,Germany,500 kt,"announced, no timeline",Global Cement CemCCUS list,pending - not verified
+Rohrdorf,Rohrdorfer,Germany,500 kt,"announced, no timeline",Global Cement CemCCUS list,pending - only pilots found
 Kumagaya,Taiheiyo Cement,Japan,3.6 kt,"announced, no timeline",Global Cement CemCCUS list,excluded - below 50 kt
 Lebec,Vicat / National Cement,USA,950 kt,"announced, no timeline",Global Cement CemCCUS list,lebec
-Hope (Peak District),Aggregate Industries / Peak Cluster,United Kingdom,n/a,"announced, no details",Global Cement CemCCUS list,pending - check against hope / cauldon
+Hope (Peak District),Aggregate Industries / Peak Cluster,United Kingdom,n/a,"announced, no details",Global Cement CemCCUS list,covered by hope / cauldon / tunstead
 not specified,Mitsubishi Heavy Industries,Japan,n/a,"announced, no details",Global Cement CemCCUS list,excluded - no named plant
 Mississauga,Portland Cement Association (as listed),Canada,n/a,"announced, no details",Global Cement CemCCUS list,pending - North America batch
 not specified,Taisei,Japan,n/a,"announced, no details",Global Cement CemCCUS list,excluded - no named plant
@@ -64,13 +64,15 @@ not specified,Votorantim Cementos + Enagás,Spain,n/a,"announced, no details",Gl
 Volos,Heracles (ORION),Greece,n/a,IF25 invited,EC Innovation Fund project list,excluded - no capture
 Latvia (new plant),RE-MENT,Latvia,n/a,IF25 invited,EC Innovation Fund project list,excluded - no capture
 Austria (plant not checked),KI-ZERO,Austria,9.1 kt,IF25 invited,EC Innovation Fund project list,excluded - below 50 kt
-not checked,Leopard,Belgium,n/a,IF24 grant signed,EC Innovation Fund project list,pending - not verified
-not checked,MECACLAY,Lithuania,n/a,IF24 grant signed,EC Innovation Fund project list,pending - not verified
-not checked,LCSCM,France,n/a,IF24 grant signed,EC Innovation Fund project list,pending - not verified
-not checked,Reprocover5.0,Belgium,n/a,IF24 grant signed,EC Innovation Fund project list,pending - not verified
+not checked,Leopard,Belgium,n/a,IF24 grant signed,EC Innovation Fund project list,excluded - lime only
+not checked,MECACLAY,Lithuania,n/a,IF24 grant signed,EC Innovation Fund project list,excluded - no capture
+not checked,LCSCM,France,n/a,IF24 grant signed,EC Innovation Fund project list,excluded - no capture
+not checked,Reprocover5.0,Belgium,n/a,IF24 grant signed,EC Innovation Fund project list,excluded - recycling
 not checked,ERACLITUS,Spain,n/a,small-scale grant signed,EC Innovation Fund project list,pending - not verified
 Ketton,Heidelberg Materials UK,United Kingdom,n/a,feasibility,Heidelberg Materials UK web pages,excluded for now - see excluded.md
 Ribblesdale,Heidelberg Materials UK,United Kingdom,n/a,feasibility,Heidelberg Materials UK web pages,excluded for now - see excluded.md
-Tunstead,Tarmac,United Kingdom,n/a,not checked,analyst note (Peak Cluster member to confirm),pending - not verified
-Gmunden,Rohrdorfer (CryoCEM),Austria,n/a,listed,CEMBUREAU innovation projects,pending - not verified
-Carboneras / Sagunto,LafargeHolcim (older CCU projects),Spain,n/a,listed,CEMBUREAU innovation projects,pending - not verified
+Tunstead,Tarmac,United Kingdom,n/a,not checked,analyst note (Peak Cluster member to confirm),tunstead
+Gmunden,Rohrdorfer (CryoCEM),Austria,n/a,listed,CEMBUREAU innovation projects,excluded - below 50 kt
+Carboneras / Sagunto,LafargeHolcim (older CCU projects),Spain,n/a,listed,CEMBUREAU innovation projects,pending - no tonnage or recent news
+Mokrá,Heidelberg Materials CZ + MND,Czechia,up to 800 kt (storage),not in list,trade press,mokra
+Rügen (Sassnitz-Mukran),SCHWENK,Germany,n/a,not in list,press (Nov 2026),ruegen

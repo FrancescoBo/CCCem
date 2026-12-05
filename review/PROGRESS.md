@@ -21,5 +21,21 @@ Still to do in Europe
 - Open the other aggregators: LeadIT tracker, IEA database, CATF map, GCCA pages.
 - Bring every record to 2-4 sources.
 
+## Europe, second pass (5 December 2026)
+
+Added: tunstead, mokra, ruegen. Updated: cauldon, hope, slite, anthemis, cpt01, vaia, ifestos, kodeco, co2llect, carboclear, leilac2, deuna, c2pat, accsion, hoever. This replaces most of the "still to do" list above.
+
+Caveats
+- Facts come from search-result extracts; few pages were opened.
+- mokra and ruegen rest on trade and general press only: no official company release was opened.
+- tunstead: status `announced` is a conservative choice (no plant-level FEED found), unlike cauldon and hope.
+- No news from the last 12 months found: carboclear apart from June 2026, leilac2 (commissioning was due in mid to late 2026), deuna (construction was due from end-2025), nexe.
+
+Still open in Europe
+- The other aggregators (LeadIT, IEA database, CATF map, GCCA) have not been opened, so more projects may be missing.
+- Not re-verified this pass: k6, c2b, anrav, olympus, gezero, go4zero, emrhone, brevik, padeswood, lengfurt, ci4c, stegen, dalmia (non-European: see its batch) and other records not listed above.
+- Pending candidates: Carboneras, Gorazdze, Beckum, Rohrdorf full-scale, ERACLITUS, Ketton, Ribblesdale.
+- Coordinates of new records are town-level and not checked against GEM.
+
 ## Not started
 North America, Asia, rest of world (Latin America, Middle East & Africa, Oceania).

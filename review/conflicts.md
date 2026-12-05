@@ -14,6 +14,17 @@ Europe batch, 5 December 2026. "List" = Global Cement CemCCUS project list (http
 
 | lengfurt | start | 2026 (May 2026 press) | 2025 (company, 2024) | https://www.boerse-express.com/news/articles/heidelberg-materials-aktie-co2-anlage-in-lengfurt-2026-908092 |
 
+## Europe, second pass
+
+| Record | Field | Value kept | Other value | Links |
+|---|---|---|---|---|
+| go4ecoplanet | start | 2027 in data, 2030 proposed (Holcim 2026 communication) | GCCSI (Sep 2026) still gives 2027, 1-1.2 Mt | https://www.globalccsinstitute.com/wp-content/uploads/2026/09/Status-of-CCS-in-Poland.pdf |
+| ifestos | financial close | 30 Sep 2027 (CINEA, Oct 2026) | FID 2026 (TITAN, 2025); a third-party database says close reached in 2026 | https://ec.europa.eu/assets/cinea/project_fiches/innovation_fund/101133204.pdf , https://carbonstorage.io/facilities/ifestos |
+| kodeco | capex | >€300 m (Holcim, 2026) | €237 m (2024, still on the Holcim Hrvatska project page); ~€350 m (Glas Istre) | https://www.holcim.hr/KOdeCO-net-zero |
+| hoever | capacity | 0.8 Mt (partner estimate) | ~200 kt/yr in about ten years (press, Aug 2026) | https://nachrichtenzeit.de/co2-abscheidung-zementwerk-pilotanlage-holcim/ |
+| mokra | capacity | null | up to 800 kt/yr stored from 2034, while the plant's verified 2025 emissions are listed as about 455 kt | https://cnbm.eu/plants/eutl-cz-324 |
+| anthemis | technology | oxyfuel + cryogenic purification (project site, EC) | oxyfuel + amine hybrid (2022 announcement, CCSA briefing) | https://www.globalcement.com/news/15789-cbr-to-install-carbon-capture-system-at-antoing-cement-plant |
+
 ## Existing records vs. the list (not changed; `opOriginal` to be checked against primary sources)
 
 | Record | In dataset | In list |
