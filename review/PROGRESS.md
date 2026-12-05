@@ -29,11 +29,11 @@ Caveats
 - Facts come from search-result extracts; few pages were opened.
 - mokra and ruegen rest on trade and general press only: no official company release was opened.
 - tunstead: status `announced` is a conservative choice (no plant-level FEED found), unlike cauldon and hope.
-- No news from the last 12 months found: carboclear apart from June 2026, leilac2 (commissioning was due in mid to late 2026), deuna (construction was due from end-2025), nexe.
+- No news dated December 2025 or later in: anthemis, leilac2 (commissioning was due in 2026), deuna (construction was due from end-2025), c2pat, beliizvor, nexe.
 
 Still open in Europe
 - The other aggregators (LeadIT, IEA database, CATF map, GCCA) have not been opened, so more projects may be missing.
-- Not re-verified this pass: k6, c2b, anrav, olympus, gezero, go4zero, emrhone, brevik, padeswood, lengfurt, ci4c, stegen, dalmia (non-European: see its batch) and other records not listed above.
+- European records not touched by this second pass (for example k6, c2b, anrav, olympus, gezero, go4zero, emrhone, brevik, padeswood, lengfurt, ci4c) still need dates, status and news re-checked.
 - Pending candidates: Carboneras, Gorazdze, Beckum, Rohrdorf full-scale, ERACLITUS, Ketton, Ribblesdale.
 - Coordinates of new records are town-level and not checked against GEM.
 
