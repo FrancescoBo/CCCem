@@ -40,9 +40,9 @@ Gaps:
 Done on 5 December 2026: 3 existing records refreshed, 9 added (fengkai, changjiang, beishui, niushan, hualien, dc-kawasaki, mucc-ube, mucc-kanda, aso-kanda), 12 Asian records in total.
 
 Gaps:
-- No official company release opened for the Chinese units; beishui has one source only.
-- niushan: nothing after 2022. fengkai and beishui: start dates not found.
-- Japan: two of the six JOGMEC ship-transport clusters of June 2026 not checked.
+- Chinese units (follow-up): company or government texts used for fengkai, changjiang, beishui and qingzhou (CNBM statement seen, undated); none found for baimashan and niushan. The Fengkai company page sits behind a bot check and was read only as a search excerpt.
+- niushan: nothing after 2022. fengkai: start date not found.
+- Japan: all six JOGMEC ship-transport clusters checked; cement only in Kawasaki, Ube and Kanda.
 - Ambuja Sanghi: pilot size not published.
 - Korea: no cement capture of 50 kt or more found. Southeast Asia: nothing with a named plant (Indonesia, Vietnam, Malaysia, Philippines included).
 - Coordinates of new records are approximate town positions.

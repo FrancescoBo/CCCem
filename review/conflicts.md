@@ -150,3 +150,11 @@ Ambuja Sanghi (not in the dataset): the "more than 1 Mt/yr" is a possible scale-
 - hualien: technology is oxyfuel in company announcements, calcium looping in the Global Cement list.
 - qingzhou: investment CNY 256 m (record) against about CNY 283 m (RMI 2026); commissioning 9 January 2024 (GCCSI) against 12 January 2024 (China Cement Net).
 
+### Asia follow-up: company releases and the six Japanese clusters
+
+- Cluster volumes (JOGMEC, Jun 2026) are not plant capacities: Kawasaki 540 kt, Ube 550 kt, Kanda 600 kt. dc-kawasaki keeps 0.5 (design report for the cement plant); the three Ube/Kanda records stay without capacity.
+- Assumption: Taiheiyo's seat in the Kawasaki cluster refers to the DC Co. plant already recorded; no separate record.
+- changjiang: completion February 2025 (Sep 2024) then August 2025 (Feb 2025); investment CNY 92.7 m against CNY 139 m.
+- beishui: planned July 2023; in operation by September 2024; one encyclopedia entry says commissioned in 2025 (not adopted: weaker source, and an earlier report already shows operation).
+- baimashan: investment over CNY 55 m (project profile) against CNY 60 m (Reuters, undated copy).
+

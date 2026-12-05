@@ -53,4 +53,3 @@ Europe batch, 5 December 2026. Non-European exclusions below come straight from 
 - Kjopsvik (Norway): appears only in the CO2 Hub-Nord hub study; no plant-level plan found. https://www.sintef.no/contentassets/6d9cbe40de0e4da9a69a5c2db629dbd5/final-public--report-v-1.00.pdf
 - Capitol Aggregates, San Antonio, Texas (Skyonic capture unit): an older trade-press item reports a commercial-scale unit; its status since 2020 and size were not checked.
 - Ambuja Sanghi with Leilac (India): pilot announced in 2026, its own size not published; the company says it could be scaled to more than 1 Mt/yr. https://www.gasworld.com/story/ambuja-explores-large-scale-carbon-capture-at-indian-cement-plant/2252670.article/
-- Japan, JOGMEC ship-transport clusters (June 2026, six selected): Kanda and Ube include cement; Sakai-Semboku and Mizushima announcements name none; the other two were not checked. https://www.jogmec.go.jp/news/release/release_01310.html
