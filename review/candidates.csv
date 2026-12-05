@@ -4,7 +4,7 @@ Akmenės,Akmenės Cementas,Lithuania,750 kt,"listed, 2030",Global Cement CemCCUS
 Southern Highlands,Boral,Australia,100 kt,"listed, 2023",Global Cement CemCCUS list,pending - rest of world batch
 Alcanar,CEMEX,Spain,500 kt,"listed, 2030",Global Cement CemCCUS list,somzero
 Rüdersdorf,CEMEX,Germany,40 kt,"listed, 2028",Global Cement CemCCUS list,co2llect (current figure 1.3 Mt)
-Hong Kong,China Resources Cement,China,100 kt,"listed, 2022",Global Cement CemCCUS list,pending - Asia batch
+Hong Kong,China Resources Cement,China,100 kt,"listed, 2022",Global Cement CemCCUS list,"added as fengkai (match assumed: China Resources, 100 kt, 2022)"
 "Qingzhou, Shandong",China United,China,200 kt,"listed, 2023",Global Cement CemCCUS list,qingzhou
 Lumbres,CRH (Eqiom),France,800 kt,"listed, 2028",Global Cement CemCCUS list,k6
 Deuna,Dyckerhoff (Buzzi),Germany,620 kt,"listed, 2029",Global Cement CemCCUS list,deuna
@@ -42,7 +42,7 @@ Wülfrath,Lhoist / Rheinkalk,Germany,930 kt,"listed, 2029",Global Cement CemCCUS
 Našice,NEXE,Croatia,700 kt,"listed, 2029",Global Cement CemCCUS list,nexe
 Brocēni,Schwenk,Latvia,750 kt,"listed, 2030",Global Cement CemCCUS list,broceni
 Mergelstetten,Schwenk (CI4C),Germany,150 kt,"listed, 2025",Global Cement CemCCUS list,ci4c
-Hualien,Taiwan Cement,Taiwan,100 kt,"listed, 2026",Global Cement CemCCUS list,pending - Asia batch
+Hualien,Taiwan Cement,Taiwan,100 kt,"listed, 2026",Global Cement CemCCUS list,added as hualien
 Kamari,Titan,Greece,1.9 Mt,"listed, 2029",Global Cement CemCCUS list,ifestos
 Montalieu-Vercieu,Vicat,France,1 Mt,"listed, 2027",Global Cement CemCCUS list,vaia
 Baimashan,Anhui Conch,China,50 kt,"announced, no timeline",Global Cement CemCCUS list,baimashan
@@ -50,8 +50,8 @@ Berrima,Boral,Australia,100 kt,"announced, no timeline",Global Cement CemCCUS li
 not named,Capsol Technologies,Germany,400 kt,"announced, no timeline",Global Cement CemCCUS list,excluded - no named plant
 Tamil Nadu,Dalmia,India,500 kt,"announced, no timeline",Global Cement CemCCUS list,dalmia
 Rezzato-Mazzano,Heidelberg Materials,Italy,n/a,"announced, no timeline",Global Cement CemCCUS list,dream
-Tomakomai,INPEX,Japan,1 Mt,"announced, no timeline",Global Cement CemCCUS list,pending - Asia batch (check it is a cement plant)
-Tohoku,ITOCHU + Nippon Steel,Japan,2 Mt,"announced, no timeline",Global Cement CemCCUS list,pending - Asia batch (check it is a cement plant)
+Tomakomai,INPEX,Japan,1 Mt,"announced, no timeline",Global Cement CemCCUS list,"excluded - refinery and power, no cement plant"
+Tohoku,ITOCHU + Nippon Steel,Japan,2 Mt,"announced, no timeline",Global Cement CemCCUS list,resolved as dc-kawasaki (cement share only)
 Rohrdorf,Rohrdorfer,Germany,500 kt,"announced, no timeline",Global Cement CemCCUS list,pending - only pilots found
 Kumagaya,Taiheiyo Cement,Japan,3.6 kt,"announced, no timeline",Global Cement CemCCUS list,excluded - below 50 kt
 Lebec,Vicat / National Cement,USA,950 kt,"announced, no timeline",Global Cement CemCCUS list,lebec
@@ -59,7 +59,7 @@ Hope (Peak District),Aggregate Industries / Peak Cluster,United Kingdom,n/a,"ann
 not specified,Mitsubishi Heavy Industries,Japan,n/a,"announced, no details",Global Cement CemCCUS list,excluded - no named plant
 Mississauga,Portland Cement Association (as listed),Canada,n/a,"announced, no details",Global Cement CemCCUS list,excluded - below 50 kt (taken to be the Ash Grove plant)
 not specified,Taisei,Japan,n/a,"announced, no details",Global Cement CemCCUS list,excluded - no named plant
-Heping,Taiwan Cement,Taiwan,n/a,"announced, no details",Global Cement CemCCUS list,pending - Asia batch
+Heping,Taiwan Cement,Taiwan,n/a,"announced, no details",Global Cement CemCCUS list,duplicate of hualien
 not specified,Votorantim Cementos + Enagás,Spain,n/a,"announced, no details",Global Cement CemCCUS list,excluded - no named plant
 Volos,Heracles (ORION),Greece,n/a,IF25 invited,EC Innovation Fund project list,excluded - no capture
 Latvia (new plant),RE-MENT,Latvia,n/a,IF25 invited,EC Innovation Fund project list,excluded - no capture
@@ -92,3 +92,11 @@ Charlevoix,St Marys (Votorantim) / MTR,USA,3 t/day,pilot,Web search (Dec 2026),e
 Victorville,Cemex,USA,n/a,research pilot,Web search (Dec 2026),excluded - pilot
 Bath (Ontario),Lafarge / Hyperion,Canada,1-10 kt,pilot,Web search (Dec 2026),excluded - below 50 kt
 Richmond (British Columbia),Lafarge / Svante,Canada,n/a,pilot,Web search (Dec 2026),excluded - pilot
+Changjiang,China Resources Cement,China,60 kt,operating,RMI China report (Jun 2026),added as changjiang
+"Beishui, Beijing",BBMG,China,100 kt,operating,RMI China report (Jun 2026),added as beishui
+"Niushan, Lincheng",Jidong Cement,China,100 kt,construction (2022),China Cement Net,added as niushan (current state unverified)
+Kawasaki,DC Co. (Taiheiyo),Japan,500 kt,design,JOGMEC / company releases,added as dc-kawasaki
+Yamaguchi (Ube),Mitsubishi UBE Cement,Japan,n/a,study,JOGMEC / company releases,added as mucc-ube
+Kyushu (Kanda),Mitsubishi UBE Cement,Japan,n/a,study,JOGMEC / company releases,added as mucc-kanda
+Kanda,Aso Cement,Japan,n/a,study,JOGMEC / company releases,added as aso-kanda
+Sanghi,Ambuja Cements,India,n/a,pilot (2026),trade press,pending - pilot size not published

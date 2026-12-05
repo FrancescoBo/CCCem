@@ -35,5 +35,18 @@ Gaps:
 - Edmonton: nothing after August 2026 searched.
 - Search budget was used up; CATF US data has no Canadian entries.
 
+## Asia: closed (China, Taiwan, Japan, Korea, India, Southeast Asia)
+
+Done on 5 December 2026: 3 existing records refreshed, 9 added (fengkai, changjiang, beishui, niushan, hualien, dc-kawasaki, mucc-ube, mucc-kanda, aso-kanda), 12 Asian records in total.
+
+Gaps:
+- No official company release opened for the Chinese units; beishui has one source only.
+- niushan: nothing after 2022. fengkai and beishui: start dates not found.
+- Japan: two of the six JOGMEC ship-transport clusters of June 2026 not checked.
+- Ambuja Sanghi: pilot size not published.
+- Korea: no cement capture of 50 kt or more found. Southeast Asia: nothing with a named plant (Indonesia, Vietnam, Malaysia, Philippines included).
+- Coordinates of new records are approximate town positions.
+- Search budget was used up.
+
 ## Not started
-Asia, rest of world (Latin America, Middle East & Africa, Oceania).
+Rest of world: Latin America (with Mexico), Middle East & Africa (with Turkiye), Oceania. Then the final consistency check.

@@ -121,3 +121,32 @@ The IEA public chart file (26 Mar 2026, no project names) has cement entries for
 - foreman and balcones are "development" on the same basis, but no recent news was found for either. For Foreman no cancellation was found; a leaked DOE list reported in October 2025 mentions cuts to Southern States Energy Board grants without naming the project in the coverage read.
 - edmonton: owner-side proposal to move to paused is still pending.
 
+## Asia batch (5 December 2026)
+
+### Capacity (cement plant only)
+
+| Record | Used | Other figures, not used and why |
+|---|---|---|
+| dc-kawasaki | 0.5 | Tohoku West Coast hub 1.5-1.9 Mt/yr, about 2 Mt (2023) and 2 Mt in the Global Cement list: whole multi-emitter hub |
+| mucc-ube | none | Southern Malay Peninsula hub about 5 Mt/yr: many emitters |
+| changjiang | 0.06 | 200 kt after a second phase: not committed |
+| fengkai | 0.1 | 50 kt/yr is the mineralisation line, not the capture size |
+
+Ambuja Sanghi (not in the dataset): the "more than 1 Mt/yr" is a possible scale-up, not the pilot.
+
+### Dates
+
+| Record | Original / current | Variants |
+|---|---|---|
+| hualien | 2026 / 2030 | Test line by end-2026 (2023); Global Cement list 2026; 100 kt by or before 2030 (2024, 2026) |
+| dc-kawasaki | 2030 / 2030 | Taiheiyo (2024) places the operation phase in 2031-50; Japan Cement Association (2025) demonstration from 2026 |
+| dalmia | none | Arthur D. Little wording "by 2040": logged, not adopted (undated, may be a company-wide roadmap) |
+| changjiang | 2025 / 2025 | Completion expected February 2025 (2024); exact commissioning date not found |
+
+### Status and other
+
+- fengkai: the automatic summary of the RMI report showed "under construction", while the report text gives 100 kt/yr captured and counts it among the five operating units (510 kt/yr in total, which matches the five records). Recorded as operating.
+- niushan: construction reported in 2022, absent from RMI's operating list in 2026. Kept as construction, unverified.
+- hualien: technology is oxyfuel in company announcements, calcium looping in the Global Cement list.
+- qingzhou: investment CNY 256 m (record) against about CNY 283 m (RMI 2026); commissioning 9 January 2024 (GCCSI) against 12 January 2024 (China Cement Net).
+

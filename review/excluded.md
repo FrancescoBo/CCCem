@@ -33,6 +33,14 @@ Europe batch, 5 December 2026. Non-European exclusions below come straight from 
 | Bath, Ontario (Lafarge / Hyperion) | Mineralisation pilot: 1,000 t/yr, next step 10,000 t/yr | https://canada.constructconnect.com/?p=429731 |
 | Richmond, British Columbia (Lafarge, CO2MENT) | Demonstration pilot; no capacity of 50 kt/yr or more published | https://www.cbc.ca/news/canada/calgary/cement-carbon-capture-1.6968299 |
 | Fortera + MLC (USA) | Capture from lime production only | https://www.gasworld.com/story/fortera-and-mlc-announce-300000-tonne-low-carbon-cement-plant-in-the-us/2259156.article.article/ |
+| Tomakomai area (INPEX and others, Japan) | Refinery and power; no cement plant | https://www.meti.go.jp/english/press/2024/0628_005.html |
+| Taiheiyo, Onoda (Japan) | 2023-25 demonstration step ahead of Kawasaki; not a separate capture project of 50 kt or more | https://www.taiheiyo-cement.co.jp/news/news/pdf/240403.pdf |
+| Sumitomo Osaka Cement artificial limestone (Japan) | R&D at a few kt at most | https://green-innovation.nedo.go.jp/article/artificial-limestone/ |
+| DST CCU testbeds, e.g. JK Cement Ballabhgarh (India) | Pilots (2 t/day) | https://globalcement.com/news/19397-india-launches-five-ccu-testbeds-for-cement-sector-decarbonisation |
+| SCG with Nippon Steel Engineering unit (Southeast Asia) | Agreement with no named plant or size | https://www.globalcement.com/news/15816-siam-cement-group-to-implement-new-carbon-capture-projects-at-southeast-asian-cement-plants |
+| Gangwon cement CCU demonstration, Halla and Sampyo (Korea) | ZDNet Korea (Oct 2024) gives about 4,000 t/yr for the demonstration programme, far below 50 kt | https://zdnet.co.kr/view/?no=20241022103609 |
+| Conch Yangtze Delta CCUS consortium (China) | A consortium, not a capture project | source URL not recorded |
+| Huaxin kiln-gas block curing (China) | Mineralisation without stack capture | source URL not recorded |
 
 - Ketton and Ribblesdale (checked again, closing pass): solvent trial and feasibility studies only; no capture project of 50 kt or more found.
 
@@ -44,3 +52,5 @@ Europe batch, 5 December 2026. Non-European exclusions below come straight from 
 - Rohrdorf full-scale (500 kt in the list): only pilots found.
 - Kjopsvik (Norway): appears only in the CO2 Hub-Nord hub study; no plant-level plan found. https://www.sintef.no/contentassets/6d9cbe40de0e4da9a69a5c2db629dbd5/final-public--report-v-1.00.pdf
 - Capitol Aggregates, San Antonio, Texas (Skyonic capture unit): an older trade-press item reports a commercial-scale unit; its status since 2020 and size were not checked.
+- Ambuja Sanghi with Leilac (India): pilot announced in 2026, its own size not published; the company says it could be scaled to more than 1 Mt/yr. https://www.gasworld.com/story/ambuja-explores-large-scale-carbon-capture-at-indian-cement-plant/2252670.article/
+- Japan, JOGMEC ship-transport clusters (June 2026, six selected): Kanda and Ube include cement; Sakai-Semboku and Mizushima announcements name none; the other two were not checked. https://www.jogmec.go.jp/news/release/release_01310.html
