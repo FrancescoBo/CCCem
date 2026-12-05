@@ -1,0 +1,76 @@
+plant,company,country,size,status_in_list,list_source,outcome
+Rørdal (Aalborg),Aalborg Portland,Denmark,400 kt,"listed, 2030",Global Cement CemCCUS list,accsion
+Akmenės,Akmenės Cementas,Lithuania,750 kt,"listed, 2030",Global Cement CemCCUS list,akmene
+Southern Highlands,Boral,Australia,100 kt,"listed, 2023",Global Cement CemCCUS list,pending - rest of world batch
+Alcanar,CEMEX,Spain,500 kt,"listed, 2030",Global Cement CemCCUS list,somzero
+Rüdersdorf,CEMEX,Germany,40 kt,"listed, 2028",Global Cement CemCCUS list,co2llect (current figure 1.3 Mt)
+Hong Kong,China Resources Cement,China,100 kt,"listed, 2022",Global Cement CemCCUS list,pending - Asia batch
+"Qingzhou, Shandong",China United,China,200 kt,"listed, 2023",Global Cement CemCCUS list,qingzhou
+Lumbres,CRH (Eqiom),France,800 kt,"listed, 2028",Global Cement CemCCUS list,k6
+Deuna,Dyckerhoff (Buzzi),Germany,620 kt,"listed, 2029",Global Cement CemCCUS list,deuna
+Airvault,Heidelberg Materials,France,1 Mt,"listed, 2030",Global Cement CemCCUS list,airvault
+Antoing,Heidelberg Materials,Belgium,800 kt,"listed, 2029",Global Cement CemCCUS list,anthemis
+Brevik,Heidelberg Materials,Norway,400 kt,"listed, 2024",Global Cement CemCCUS list,brevik
+Devnya,Heidelberg Materials,Bulgaria,800 kt,"listed, 2028",Global Cement CemCCUS list,anrav
+Ennigerloh,Heidelberg Materials,Germany,100 kt,"listed, 2026",Global Cement CemCCUS list,leilac2
+Geseke,Heidelberg Materials,Germany,700 kt,"listed, 2029",Global Cement CemCCUS list,gezero
+Mitchell,Heidelberg Materials,USA,2 Mt,"listed, 2030",Global Cement CemCCUS list,mitchell
+Padeswood,Heidelberg Materials,United Kingdom,800 kt,"listed, 2028",Global Cement CemCCUS list,padeswood
+Slite,Heidelberg Materials,Sweden,1.8 Mt,"listed, 2030",Global Cement CemCCUS list,slite
+Edmonton,Heidelberg Materials,Canada,1 Mt,"listed, 2026",Global Cement CemCCUS list,edmonton
+Lengfurt,Heidelberg Materials,Germany,70 kt,"listed, 2025",Global Cement CemCCUS list,lengfurt
+Beli Izvor,Holcim,Bulgaria,700 kt,"listed, 2030-32",Global Cement CemCCUS list,beliizvor
+Câmpulung,Holcim,Romania,1 Mt,"listed, 2030-32",Global Cement CemCCUS list,cpt01
+Carboneras,Holcim,Spain,0.8-1 Mt,"listed, 2030-32",Global Cement CemCCUS list,pending - not verified
+Cauldon,Holcim,United Kingdom,700 kt,"listed, 2030-32",Global Cement CemCCUS list,cauldon
+Exshaw,Holcim,Canada,1 Mt,"listed, 2030",Global Cement CemCCUS list,exshaw
+Höver,Holcim,Germany,700 kt / 0.8-1.3 Mt,listed twice,Global Cement CemCCUS list,hoever
+Koromačno,Holcim,Croatia,400 kt,"listed, 2028",Global Cement CemCCUS list,kodeco
+Kujawy,Holcim,Poland,1.2 Mt,"listed, 2027",Global Cement CemCCUS list,go4ecoplanet
+Lägerdorf,Holcim,Germany,1.2 Mt,"listed twice, 2029",Global Cement CemCCUS list,c2b
+Le Teil,Holcim,France,200 kt,"listed, 2028",Global Cement CemCCUS list,emrhone
+Mannersdorf,Holcim,Austria,700 kt,"listed, 2030-32",Global Cement CemCCUS list,c2pat
+Martres-Tolosane,Holcim,France,700 kt,"listed, 2030-35",Global Cement CemCCUS list,carboclear
+Obourg,Holcim,Belgium,1.1 Mt,"listed, 2028",Global Cement CemCCUS list,go4zero
+Portland (Colorado),Holcim,USA,1.3 Mt,"listed, 2032",Global Cement CemCCUS list,pending - North America batch
+Saint-Pierre-la-Cour,Holcim,France,1 Mt,"listed, 2030-32",Global Cement CemCCUS list,saintpierre
+Ste. Genevieve,Holcim,USA,2.75 Mt,"listed, 2028-29",Global Cement CemCCUS list,stegen
+Milaki,Holcim / Heracles,Greece,680 kt,"listed, 2029",Global Cement CemCCUS list,olympus
+Neau,Lhoist,France,150 kt,"listed, 2027",Global Cement CemCCUS list,excluded - lime
+Réty,Lhoist,France,600 kt,"listed, 2027",Global Cement CemCCUS list,excluded - lime
+Wülfrath,Lhoist / Rheinkalk,Germany,930 kt,"listed, 2029",Global Cement CemCCUS list,excluded - lime
+Našice,NEXE,Croatia,700 kt,"listed, 2029",Global Cement CemCCUS list,nexe
+Brocēni,Schwenk,Latvia,750 kt,"listed, 2030",Global Cement CemCCUS list,broceni
+Mergelstetten,Schwenk (CI4C),Germany,150 kt,"listed, 2025",Global Cement CemCCUS list,ci4c
+Hualien,Taiwan Cement,Taiwan,100 kt,"listed, 2026",Global Cement CemCCUS list,pending - Asia batch
+Kamari,Titan,Greece,1.9 Mt,"listed, 2029",Global Cement CemCCUS list,ifestos
+Montalieu-Vercieu,Vicat,France,1 Mt,"listed, 2027",Global Cement CemCCUS list,vaia
+Baimashan,Anhui Conch,China,50 kt,"announced, no timeline",Global Cement CemCCUS list,baimashan
+Berrima,Boral,Australia,100 kt,"announced, no timeline",Global Cement CemCCUS list,pending - rest of world batch
+not named,Capsol Technologies,Germany,400 kt,"announced, no timeline",Global Cement CemCCUS list,excluded - no named plant
+Tamil Nadu,Dalmia,India,500 kt,"announced, no timeline",Global Cement CemCCUS list,dalmia
+Rezzato-Mazzano,Heidelberg Materials,Italy,n/a,"announced, no timeline",Global Cement CemCCUS list,dream
+Tomakomai,INPEX,Japan,1 Mt,"announced, no timeline",Global Cement CemCCUS list,pending - Asia batch (check it is a cement plant)
+Tohoku,ITOCHU + Nippon Steel,Japan,2 Mt,"announced, no timeline",Global Cement CemCCUS list,pending - Asia batch (check it is a cement plant)
+Rohrdorf,Rohrdorfer,Germany,500 kt,"announced, no timeline",Global Cement CemCCUS list,pending - not verified
+Kumagaya,Taiheiyo Cement,Japan,3.6 kt,"announced, no timeline",Global Cement CemCCUS list,excluded - below 50 kt
+Lebec,Vicat / National Cement,USA,950 kt,"announced, no timeline",Global Cement CemCCUS list,lebec
+Hope (Peak District),Aggregate Industries / Peak Cluster,United Kingdom,n/a,"announced, no details",Global Cement CemCCUS list,pending - check against hope / cauldon
+not specified,Mitsubishi Heavy Industries,Japan,n/a,"announced, no details",Global Cement CemCCUS list,excluded - no named plant
+Mississauga,Portland Cement Association (as listed),Canada,n/a,"announced, no details",Global Cement CemCCUS list,pending - North America batch
+not specified,Taisei,Japan,n/a,"announced, no details",Global Cement CemCCUS list,excluded - no named plant
+Heping,Taiwan Cement,Taiwan,n/a,"announced, no details",Global Cement CemCCUS list,pending - Asia batch
+not specified,Votorantim Cementos + Enagás,Spain,n/a,"announced, no details",Global Cement CemCCUS list,excluded - no named plant
+Volos,Heracles (ORION),Greece,n/a,IF25 invited,EC Innovation Fund project list,excluded - no capture
+Latvia (new plant),RE-MENT,Latvia,n/a,IF25 invited,EC Innovation Fund project list,excluded - no capture
+Austria (plant not checked),KI-ZERO,Austria,9.1 kt,IF25 invited,EC Innovation Fund project list,excluded - below 50 kt
+not checked,Leopard,Belgium,n/a,IF24 grant signed,EC Innovation Fund project list,pending - not verified
+not checked,MECACLAY,Lithuania,n/a,IF24 grant signed,EC Innovation Fund project list,pending - not verified
+not checked,LCSCM,France,n/a,IF24 grant signed,EC Innovation Fund project list,pending - not verified
+not checked,Reprocover5.0,Belgium,n/a,IF24 grant signed,EC Innovation Fund project list,pending - not verified
+not checked,ERACLITUS,Spain,n/a,small-scale grant signed,EC Innovation Fund project list,pending - not verified
+Ketton,Heidelberg Materials UK,United Kingdom,n/a,feasibility,Heidelberg Materials UK web pages,excluded for now - see excluded.md
+Ribblesdale,Heidelberg Materials UK,United Kingdom,n/a,feasibility,Heidelberg Materials UK web pages,excluded for now - see excluded.md
+Tunstead,Tarmac,United Kingdom,n/a,not checked,analyst note (Peak Cluster member to confirm),pending - not verified
+Gmunden,Rohrdorfer (CryoCEM),Austria,n/a,listed,CEMBUREAU innovation projects,pending - not verified
+Carboneras / Sagunto,LafargeHolcim (older CCU projects),Spain,n/a,listed,CEMBUREAU innovation projects,pending - not verified
