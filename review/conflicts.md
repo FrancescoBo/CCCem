@@ -172,3 +172,12 @@ Ambuja Sanghi (not in the dataset): the "more than 1 Mt/yr" is a possible scale-
 - `duocap`: capacity and year from CATF only; the other two sources are regional context.
 - `gladstone-meoh`: archived by CSIRO (2025); a third-party database says cancelled. Kept announced; proposal P-2026-12-05-6.
 - `carboclear`: 2032 (Nov 2026 consultation) replaces 2030. €600 m is the whole chain, so capexM stays empty.
+
+## Final consistency check (5 Dec 2026)
+
+- `eco2fly`: moved to selected (IF25, 19 Oct 2026). The EC project table shows no Cement & lime row for it; the evidence is Holcim's release and press. Start 2032 (commercial, press) over 2031 (CATF).
+- `saintpierre`: 0.9 Mt/yr (company, "avoided") replaces 1.0; start 2032 (CATF annex) over 2030, with 2031 for the GOCO2 network in press.
+- `nexe`: CATF layer 2028, IOGP map 2029 (both Jun-Jul 2026). Kept 2029.
+- `hoever`: CATF 1.3 Mt/yr and 2026 not adopted (only a 10 kt demonstration exists).
+- `hope`, `tunstead`: capacity left empty; CATF gives 1.0 and 0.61 Mt/yr. Open decision.
+- `florence`: kept 0.73 Mt/yr (cement plant only). Open decision.

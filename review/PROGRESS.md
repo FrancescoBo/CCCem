@@ -71,3 +71,10 @@ Final consistency check across all blocks (dates, capacities, statuses, sources)
 - Added in Europe (missed in the earlier Europe pass): `ccbenetzero`, `eco2fly`, `carboneras`, `duocap`. Updated `carboclear`.
 - Not verified: DuoCap beyond CATF; Holcim ECO2FLY PDF read only as a search excerpt; Gladstone after 2022; Adbri and New Zealand (no capture project surfaced, not searched exhaustively).
 - For the final check: re-run the whole CATF layer against the dataset by plant, since four entries had been missed.
+
+## Final consistency check done (5 Dec 2026)
+
+- CATF cement layer: all 55 entries match a record or a logged exclusion.
+- EC Innovation Fund table (first 100k characters, IF25 to part of 2022): cement CCS rows all covered; ECO2FLY found selected in IF25 from company and press.
+- Automated checks: enums, news order and duplicates, status against dates, hubs, coordinates.
+- Not done: link-by-link check of all source URLs; record-by-record re-reading of sources.
