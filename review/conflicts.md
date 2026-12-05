@@ -158,3 +158,8 @@ Ambuja Sanghi (not in the dataset): the "more than 1 Mt/yr" is a possible scale-
 - beishui: planned July 2023; in operation by September 2024; one encyclopedia entry says commissioned in 2025 (not adopted: weaker source, and an earlier report already shows operation).
 - baimashan: investment over CNY 55 m (project profile) against CNY 60 m (Reuters, undated copy).
 
+## Rest of world (5 December 2026)
+
+- boral-highlands: two Boral figures of 100,000 t/yr must not be mixed: the 2022 Calix capture target (recorded) and the 2025 Berrima kiln-feed optimisation (emission cut, no capture).
+- boral-highlands: the 2022 announcement names "cement and lime facilities"; if the capture turns out to be at the lime works only, the record falls out of scope.
+

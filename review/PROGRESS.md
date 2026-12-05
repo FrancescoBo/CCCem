@@ -48,5 +48,17 @@ Gaps:
 - Coordinates of new records are approximate town positions.
 - Search budget was used up.
 
-## Not started
-Rest of world: Latin America (with Mexico), Middle East & Africa (with Turkiye), Oceania. Then the final consistency check.
+## Rest of world: first pass done (Latin America, Middle East & Africa, Oceania)
+
+Done on 5 December 2026: 1 record added (boral-highlands). No other capture project of 50 kt/yr or more with a named cement plant was found.
+
+This pass is thin, about one search per area:
+- Not opened: the MENA tab of the CATF database; GCCSI or IEA lists for these regions.
+- Mexico, Colombia, Peru, Argentina, Chile, Brazil: nothing with a named plant.
+- Turkiye: only research items found. Saudi Arabia, Oman, Qatar: nothing at cement plants of the required size.
+- Africa: nothing found (an algae project in Morocco appears only in a weak source, not verified).
+- Australia: Cement Australia and Adbri not searched separately; New Zealand returned nothing.
+- boral-highlands: no news after 2022 checked from Boral or Calix.
+
+## Next
+Final consistency check across all blocks (dates, capacities, statuses, sources).

@@ -686,6 +686,16 @@
  "partners":["Mitsubishi UBE Cement"],"capexM":null,"capexNote":"n/a",
  "opOriginal":null,"opCurrent":null,"opNote":"No start year published",
  "sources":[{"t":"MUCC – Kanda cluster study (Sep 2026)","u":"https://www.mu-cc.com/information/20260914_01.html"},{"t":"JOGMEC – cluster selection (Jun 2026)","u":"https://www.jogmec.go.jp/news/release/release_01310.html"},{"t":"JOGMEC release – six clusters (Jun 2026)","u":"https://prtimes.jp/main/html/rd/p/000000880.000012624.html"}],
- "news":[{"d":"2026-09","k":"milestone","t":"Kanda cluster study: Aso Cement to capture CO₂ at its Kanda plant","u":"https://www.mu-cc.com/information/20260914_01.html"},{"d":"2026-06","k":"milestone","t":"JOGMEC selects the Kanda emitter cluster","u":"https://www.jogmec.go.jp/news/release/release_01310.html"},{"d":"2026-06","k":"change","t":"Capacity check – JOGMEC Kanda cluster: 600 kt/yr shared with Mitsubishi UBE Cement","u":"https://prtimes.jp/main/html/rd/p/000000880.000012624.html"}],"coordPrecision":"town"}
+ "news":[{"d":"2026-09","k":"milestone","t":"Kanda cluster study: Aso Cement to capture CO₂ at its Kanda plant","u":"https://www.mu-cc.com/information/20260914_01.html"},{"d":"2026-06","k":"milestone","t":"JOGMEC selects the Kanda emitter cluster","u":"https://www.jogmec.go.jp/news/release/release_01310.html"},{"d":"2026-06","k":"change","t":"Capacity check – JOGMEC Kanda cluster: 600 kt/yr shared with Mitsubishi UBE Cement","u":"https://prtimes.jp/main/html/rd/p/000000880.000012624.html"}],"coordPrecision":"town"},
+
+{"id":"boral-highlands","name":"Boral Southern Highlands CCUS","company":"Boral + Calix","plant":"Southern Highlands cement and lime works (Berrima area), New South Wales","country":"Australia","region":"Oceania","lat":-34.5,"lon":150.33,
+ "program":"CCUS Hubs and Technologies Program","fundingM":null,"fundingNote":"A$30 m federal grant (2022)","scale":"Commercial","scope":"CCS + CCU",
+ "status":"announced","statusNote":"2022 grant for a phased project starting with feasibility; no later progress found. The exact site (cement or lime works) is not confirmed.",
+ "tech":"Calix LEILAC indirect calcination","family":"Indirect calcination","supplier":"Calix","capacityMt":0.1,"capacityNote":"targets 100 kt/yr (2022)",
+ "transport":"n/a","fate":"Storage or use (not defined)","hub":null,
+ "partners":["Boral","Calix"],"capexM":null,"capexNote":"n/a",
+ "opOriginal":null,"opCurrent":null,"opNote":"No start date found",
+ "sources":[{"t":"Boral ASX announcement (Aug 2022)","u":"https://announcements.asx.com.au/asxpdf/20220823/pdf/45d4hzmszzwpn7.pdf"},{"t":"Aggregates Business – Boral and Calix (2022)","u":"https://www.aggbusiness.com/boral-and-calix-link-ccus-cement-project"},{"t":"RenewEconomy (2022)","u":"https://reneweconomy.com.au/morrison-buries-more-funds-in-ccs-projects-in-late-pre-election-splurge/"}],
+ "news":[{"d":"2022","k":"funding","t":"A$30 m federal grant; Boral and Calix target 100 kt/yr in three phases","u":"https://www.aggbusiness.com/boral-and-calix-link-ccus-cement-project"},{"d":"2022","k":"funding","t":"Funding awarded under the CCUS Hubs and Technologies Program to study capture and storage","u":"https://reneweconomy.com.au/morrison-buries-more-funds-in-ccs-projects-in-late-pre-election-splurge/"}],"coordPrecision":"town"}
 ]
 }

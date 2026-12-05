@@ -41,6 +41,11 @@ Europe batch, 5 December 2026. Non-European exclusions below come straight from 
 | Gangwon cement CCU demonstration, Halla and Sampyo (Korea) | ZDNet Korea (Oct 2024) gives about 4,000 t/yr for the demonstration programme, far below 50 kt | https://zdnet.co.kr/view/?no=20241022103609 |
 | Conch Yangtze Delta CCUS consortium (China) | A consortium, not a capture project | source URL not recorded |
 | Huaxin kiln-gas block curing (China) | Mineralisation without stack capture | source URL not recorded |
+| Boral Berrima recarbonation unit (Australia) | Pilot that carbonates recycled aggregate; no capacity of 50 kt or more published | https://www.boral.com.au/media-centre/media-releases/recarbonated-concrete-trial |
+| Boral Berrima kiln-feed optimisation (Australia) | Cuts up to 100,000 t/yr of emissions without capturing CO2 | https://www.boral.com.au/berrima-kiln-grant |
+| Holcim UAE and 44.01, Fujairah (UAE) | Pilot of 4-4.5 t/day | https://www.utilities-me.com/news/holcim-commissions-carbon-pilot |
+| Cimsa and Akcansa carbon-use research (Turkiye) | Research with no named plant capacity | https://www.cnbce.com/cop31-iklim-zirvesi/dunyayi-kurtaran-haber-cimento-sektorunde-yesil-donusum-hizlaniyor-h41726 |
+| Votorantim Cimentos and other studies (Brazil) | Studies with no named plant | https://www.tradexa.com.br/blog/captura-armazenamento-carbono-ccs-tecnologia |
 
 - Ketton and Ribblesdale (checked again, closing pass): solvent trial and feasibility studies only; no capture project of 50 kt or more found.
 

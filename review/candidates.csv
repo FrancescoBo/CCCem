@@ -1,7 +1,7 @@
 plant,company,country,size,status_in_list,list_source,outcome
 Rørdal (Aalborg),Aalborg Portland,Denmark,400 kt,"listed, 2030",Global Cement CemCCUS list,accsion
 Akmenės,Akmenės Cementas,Lithuania,750 kt,"listed, 2030",Global Cement CemCCUS list,akmene
-Southern Highlands,Boral,Australia,100 kt,"listed, 2023",Global Cement CemCCUS list,pending - rest of world batch
+Southern Highlands,Boral,Australia,100 kt,"listed, 2023",Global Cement CemCCUS list,added as boral-highlands (site not confirmed)
 Alcanar,CEMEX,Spain,500 kt,"listed, 2030",Global Cement CemCCUS list,somzero
 Rüdersdorf,CEMEX,Germany,40 kt,"listed, 2028",Global Cement CemCCUS list,co2llect (current figure 1.3 Mt)
 Hong Kong,China Resources Cement,China,100 kt,"listed, 2022",Global Cement CemCCUS list,"added as fengkai (match assumed: China Resources, 100 kt, 2022)"
@@ -46,7 +46,7 @@ Hualien,Taiwan Cement,Taiwan,100 kt,"listed, 2026",Global Cement CemCCUS list,ad
 Kamari,Titan,Greece,1.9 Mt,"listed, 2029",Global Cement CemCCUS list,ifestos
 Montalieu-Vercieu,Vicat,France,1 Mt,"listed, 2027",Global Cement CemCCUS list,vaia
 Baimashan,Anhui Conch,China,50 kt,"announced, no timeline",Global Cement CemCCUS list,baimashan
-Berrima,Boral,Australia,100 kt,"announced, no timeline",Global Cement CemCCUS list,pending - rest of world batch
+Berrima,Boral,Australia,100 kt,"announced, no timeline",Global Cement CemCCUS list,"excluded - recarbonation pilot; the 2025 100 kt figure is kiln-feed optimisation, not capture"
 not named,Capsol Technologies,Germany,400 kt,"announced, no timeline",Global Cement CemCCUS list,excluded - no named plant
 Tamil Nadu,Dalmia,India,500 kt,"announced, no timeline",Global Cement CemCCUS list,dalmia
 Rezzato-Mazzano,Heidelberg Materials,Italy,n/a,"announced, no timeline",Global Cement CemCCUS list,dream
