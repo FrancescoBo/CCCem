@@ -24,9 +24,11 @@ Europe batch, 5 December 2026. Non-European exclusions below come straight from 
 | Vernasca CLEANKER (Italy) | Calcium-looping pilot | https://www.buzziunicem.it/vernasca |
 | PT Carbon Link (Portugal) | Transport and storage network; no plant-level capture project | https://eco.sapo.pt/2026/01/23/cimenteiras-tem-plano-de-22-mil-milhoes-de-euros-para-armazenar-carbono/ |
 
+- Ketton and Ribblesdale (checked again, closing pass): solvent trial and feasibility studies only; no capture project of 50 kt or more found.
+
 ## Not excluded, still unconfirmed (not in the dataset)
 
 - Carboneras ECCO2 (Spain): 2021 announcement, no tonnage and no recent news. https://www.holcim.es/nace-ecco2-joint-venture-planta-captura-co2-para-uso-agricola-almeria-carboneras
-- Gorazdze (Poland): 2023 investment plan including capture, size not disclosed. https://www.globalcement.com/news/17048-gorazdze-cement-to-invest-euro261m-in-carbon-capture-and-waste-concrete-recycling-at-gorazdze-cement-plant
+- Gorazdze (Poland): only the ACCSESS pilot found in operation; the 2023 plan gives no capture size. https://www.globalcement.com/news/17048-gorazdze-cement-to-invest-euro261m-in-carbon-capture-and-waste-concrete-recycling-at-gorazdze-cement-plant
 - Beckum (Holcim) and Erwitte-Geseke region (Germany): capture mentioned, no named capture size. https://spenner-gruppe.de/die-spenner-unternehmen/news/klimaneutrale-zementregion-erwitte-geseke-abschluss-von-projektphase-ii/
 - Rohrdorf full-scale (500 kt in the list): only pilots found.

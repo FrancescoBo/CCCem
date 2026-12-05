@@ -25,6 +25,21 @@ Europe batch, 5 December 2026. "List" = Global Cement CemCCUS project list (http
 | mokra | capacity | null | up to 800 kt/yr stored from 2034, while the plant's verified 2025 emissions are listed as about 455 kt | https://cnbm.eu/plants/eutl-cz-324 |
 | anthemis | technology | oxyfuel + cryogenic purification (project site, EC) | oxyfuel + amine hybrid (2022 announcement, CCSA briefing) | https://www.globalcement.com/news/15789-cbr-to-install-carbon-capture-system-at-antoing-cement-plant |
 
+## Europe, closing pass
+
+| Record | Field | Value kept | Other value | Links |
+|---|---|---|---|---|
+| lengfurt | start | 2027 (company project page, undated) | 2026 (press, May 2026) | https://www.heidelbergmaterials.de/de/zement/zementwerke/lengfurt/cap2u-projekt |
+| anthemis | original start | 2029 (2024 announcement), replaces 2030 | 2030 (CINEA entry into operation, kept as current) | https://www.globalcement.com/news/17684-heidelberg-materials-benelux-to-invest-450m-in-antoing-cement-plant-carbon-capture-project |
+| go4ecoplanet | start | unchanged | likely after 2030 (CATF) | https://www.catf.us/resource/strengthening-lead-markets-in-the-industrial-accelerator-act/ |
+| k6 | start | 2028 | likely after 2029 (CATF) | https://www.catf.us/resource/strengthening-lead-markets-in-the-industrial-accelerator-act/ |
+| ifestos | start | 2030 (CINEA) | 2029 (CATF) | https://www.catf.us/resource/strengthening-lead-markets-in-the-industrial-accelerator-act/ |
+| cpt01 | start | 2032 | 2031 (CATF) | https://www.catf.us/resource/strengthening-lead-markets-in-the-industrial-accelerator-act/ |
+| airvault | start | 2030 | 2031 (CATF) | https://www.catf.us/resource/strengthening-lead-markets-in-the-industrial-accelerator-act/ |
+| dream | start | none | 2031 (CATF) | https://www.catf.us/resource/strengthening-lead-markets-in-the-industrial-accelerator-act/ |
+| saintpierre | start | none | 2032 (CATF) | https://www.catf.us/resource/strengthening-lead-markets-in-the-industrial-accelerator-act/ |
+| mokra | capacity | null | more than 700 kt/yr (Czech paper, Oct 2026) | https://archiv.hn.cz/c1-67951910-heidelberg-pozastavil-obri-projekt-ukladani-oxidu-uhliciteho-v-severnim-mori-pro-podobny-plan-na-morave-neziskal-dotaci |
+
 ## Existing records vs. the list (not changed; `opOriginal` to be checked against primary sources)
 
 | Record | In dataset | In list |

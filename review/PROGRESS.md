@@ -2,40 +2,19 @@
 
 Full world build, prompt in `prompts/PROMPT_full_world_build.md`.
 
-## Batch 1 - Europe (5 December 2026): first pass done, not complete
+## Europe: closed (5 December 2026)
 
-Stopped because the web-research budget of the session turn was used up (about 20 searches / page reads).
+Three passes. Added: somzero, broceni, akmene, hoever, beliizvor, nexe, saintpierre, tunstead, mokra, ruegen.
 
-Added: somzero, broceni, akmene, hoever, beliizvor, nexe, saintpierre. Updated: lengfurt, mosusol (source). News re-ordered newest first in all records.
+Closing pass: leilac2 set to paused; lengfurt start moved to 2027; anthemis original start 2029 and capex added; mokra, ruegen, c2b, nexe, anrav, k6 strengthened; two new proposals (anrav, k6). All 20 projects in CATF's cement annex are in the dataset.
 
-Caveats on this batch
-- Most facts come from search-result extracts; few pages were opened in full.
-- Coordinates of the seven new records are town-level (`coordPrecision: town`), from general knowledge, not checked against GEM.
-- NEXE: no news from the last 12 months found.
-- akmene, beliizvor, saintpierre: capacity comes from the third-party list.
-
-Still to do in Europe
-- Re-verify the existing records not touched by this pass (dates, status, news), starting with k6, leilac2, c2b, go4ecoplanet, exshaw-type "announced" ones (deuna, c2pat).
-- Check pending candidates in `candidates.csv`: Carboneras, Rohrdorf, Gmunden, Tunstead, Leopard, MECACLAY and other small IF entries.
-- Searches not yet run: Norway (other than Brevik), Sweden, Italy (Buzzi, others), Switzerland, Portugal, Czechia, Slovakia, Hungary, other Polish and Romanian plants. Türkiye: one search, no commercial-scale project found.
-- Open the other aggregators: LeadIT tracker, IEA database, CATF map, GCCA pages.
-- Bring every record to 2-4 sources.
-
-## Europe, second pass (5 December 2026)
-
-Added: tunstead, mokra, ruegen. Updated: cauldon, hope, slite, anthemis, cpt01, vaia, ifestos, kodeco, co2llect, carboclear, leilac2, deuna, c2pat, accsion, hoever. This replaces most of the "still to do" list above.
-
-Caveats
-- Facts come from search-result extracts; few pages were opened.
-- mokra and ruegen rest on trade and general press only: no official company release was opened.
-- tunstead: status `announced` is a conservative choice (no plant-level FEED found), unlike cauldon and hope.
-- No news dated December 2025 or later in: anthemis, leilac2 (commissioning was due in 2026), deuna (construction was due from end-2025), c2pat, beliizvor, nexe.
-
-Still open in Europe
-- The other aggregators (LeadIT, IEA database, CATF map, GCCA) have not been opened, so more projects may be missing.
-- European records not touched by this second pass (for example k6, c2b, anrav, olympus, gezero, go4zero, emrhone, brevik, padeswood, lengfurt, ci4c) still need dates, status and news re-checked.
-- Pending candidates: Carboneras, Gorazdze, Beckum, Rohrdorf full-scale, ERACLITUS, Ketton, Ribblesdale.
-- Coordinates of new records are town-level and not checked against GEM.
+Known gaps, accepted at closing
+- Not opened: IEA CCUS database, the LeadIT/GCCA tracker itself, CaptureMap.
+- Facts come mostly from search-result extracts; few pages were opened in full.
+- No official company release opened for mokra and ruegen.
+- Unconfirmed candidates (not in the data): Carboneras, Gorazdze, Beckum, Erwitte-Geseke, Rohrdorf full-scale, ERACLITUS.
+- Not re-checked in detail in this pass: olympus, gezero, go4zero, brevik, padeswood, ci4c, emrhone, mosusol, somzero, broceni, akmene, hoever, c2pat, deuna, beliizvor.
+- Coordinates of the records added here are town-level and not checked against GEM.
 
 ## Not started
 North America, Asia, rest of world (Latin America, Middle East & Africa, Oceania).
