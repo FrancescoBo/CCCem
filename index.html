@@ -295,6 +295,7 @@ function tipBind(m,html,gap){
 }
 function drawMap(world){
   map=L.map('mapbox',{zoomSnap:.25,scrollWheelZoom:false,worldCopyJump:true,minZoom:1.5}).fitBounds(ZOOM.Europe);
+  needFit=!map.getContainer().clientWidth;
   L.geoJSON(world,{style:{className:'land'},interactive:false}).addTo(map);
   map.attributionControl.addAttribution('Borders: Natural Earth');
   const hubIcon=L.divIcon({className:'',html:'<div class="hubi"></div>',iconSize:[10,10]});
@@ -392,7 +393,10 @@ const VIEWS=['map','register','news','review','method'];
 function route(){const v=VIEWS.includes(location.hash.slice(1))?location.hash.slice(1):'map';
   VIEWS.forEach(k=>$('#v-'+k).classList.toggle('on',k===v));
   document.querySelectorAll('nav.tabs a').forEach(a=>{if(a.dataset.v===v)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
-  if(v==='map'&&map)setTimeout(()=>map.invalidateSize(),0);}
+  if(v==='map'&&map)setTimeout(fixMap,0);}
+// A map created while its tab is hidden has size 0 and fits to the minimum zoom (the whole world); refit to the selected region once it is visible.
+let needFit=false;
+function fixMap(){map.invalidateSize();const el=map.getContainer();if(needFit&&el.clientWidth){needFit=false;const b=document.querySelector('#zoomseg [aria-pressed=true]');map.fitBounds(ZOOM[b?b.dataset.z:'Europe'],{animate:false})}}
 addEventListener('hashchange',route);route();
 function openP(id){location.hash='map';const p=P.find(x=>x.id===id);if(!p)return;if(!show(p)){src='all';offSt.clear();syncLegend();document.querySelectorAll('#srcseg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s==='all'));applySrc()}setTimeout(()=>{map.invalidateSize();map.setView([p.lat,p.lon],6);detail(p);markers[id].openTooltip()},30)}
 
