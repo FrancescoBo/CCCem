@@ -19,10 +19,7 @@
  {"id":"tohoku","name":"Tohoku west coast offshore storage (Japan)","lat":39.9,"lon":139.6,"kind":"Storage"}
 ],
 "proposals": [
- {"id":"P-2026-12-06-1","project":"c2pat","field":"status","from":"announced","to":"development","why":"Austria's industry-transformation scheme lists the C2PATplus capture plant at Mannersdorf among its funded projects (info sheet 06/2026); a public grant is now tied to the project. No final investment decision found.","u":"https://www.umweltfoerderung.at/fileadmin/user_upload/umweltfoerderung/betriebe/Transformation_der_Industrie/UFI_Ausschreibung_TDI_5.pdf"},
- {"id":"P-2026-12-06-2","project":"boral-highlands","field":"status","from":"announced","to":"cancelled","why":"The €20 m (A$30 m) federal grant was lost when the CCUS Hubs and Technologies Program was closed (2022) and no company statement or news on the capture project was found since.","u":"https://themarketonline.com.au/?p=581721"},
- {"id":"P-2026-12-06-3","project":"ci4c","field":"capacityMt","from":0.15,"to":null,"why":"The 0.15 comes from a trade list. The inauguration release (8 Jul 2026) gives only the kiln size, 450 t/day of clinker (about 150 kt a year of clinker), and no annual CO2 figure, so the number may be clinker, not captured CO2.","u":"https://www.heidelbergmaterials.com/en/pr-2026-07-08"},
- {"id":"P-2026-12-06-4","project":"gezero","field":"status","from":"paused","to":"cancelled","why":"CINEA's project page marks the EUR 190.9 m grant as TERMINATED (no date or reason stated), while Heidelberg Materials only says the project is paused in its current form (22 Oct 2026). Decide whether the funder's wording is enough.","u":"https://ec.europa.eu/assets/cinea/project_fiches/innovation_fund/101133005.pdf"}
+ 
 ],
 "projects": [
 {"id":"k6","name":"K6 Program","company":"EQIOM (CRH)","plant":"Lumbres","country":"France","region":"Europe","lat":50.7,"lon":2.11,
@@ -298,7 +295,7 @@
 {"id":"ci4c","name":"catch4climate (CI4C)","company":"CI4C (Buzzi/Dyckerhoff, Heidelberg Materials, Schwenk, Vicat)","plant":"Mergelstetten","country":"Germany","region":"Europe","lat":48.65,"lon":10.16,
  "program":"Private (no public funding)","fundingM":null,"fundingNote":"No public funding; >€120 m invested","fundingActive":false,"scale":"Demonstration (R&D)","scope":"Capture (fate n/a)",
  "status":"operating","statusNote":"R&D kiln line (450 t/day clinker) inaugurated 8 Jul 2026; first high-purity CO₂ captured 23 Jul 2026.",
- "tech":"Pure Oxyfuel kiln + CPU","family":"Oxyfuel","supplier":"thyssenkrupp Polysius","capacityMt":0.15,"capacityNote":"~150 kt/yr (Global Cement list; R&D plant)",
+ "tech":"Pure Oxyfuel kiln + CPU","family":"Oxyfuel","supplier":"thyssenkrupp Polysius","capacityMt":null,"capacityNote":"Not disclosed: the 450 t/day clinker line (about 150 kt/yr of clinker) is a kiln size, not an annual CO₂ capture figure. R&D plant.",
  "transport":"n/a","fate":"n/a (R&D)","hub":null,
  "partners":["thyssenkrupp Polysius"],"capexM":120,"capexNote":">€120 m",
  "opOriginal":2025,"opCurrent":2026,"opNote":"2025 in 2024 lists; inaugurated July 2026","official":true,
@@ -377,7 +374,7 @@
 
 {"id":"c2pat","name":"C2PATplus","company":"Holcim Austria","plant":"Mannersdorf","country":"Austria","region":"Europe","lat":47.98,"lon":16.61,
  "program":"Austria – Transformation der Industrie (Transformationszuschuss)","fundingM":null,"fundingNote":"Funded under the Austrian industry-transformation scheme (amount for this project not published; €247.3 m for four projects)","fundingActive":true,"scale":"Commercial","scope":"CCU",
- "status":"announced","statusNote":"Demo planning completed end-2023; Holcim takes over C2PAT to build a full-scale plant by 2030.",
+ "status":"development","statusNote":"Demo planning completed end-2023; Holcim takes over C2PAT to build a full-scale plant by 2030. Listed among the projects funded under Austria's industry-transformation scheme (info sheet 06/2026); no final investment decision found.",
  "tech":"Adsorption + cryogenic capture (95% of plant CO₂)","family":"Adsorption + cryogenic","supplier":"n/a","capacityMt":0.75,"capacityNote":"~750 kt/yr",
  "transport":"n/a","fate":"Use: synthetic fuels, plastics (with OMV, Borealis, Verbund)","hub":null,
  "partners":["OMV","Borealis","Verbund"],"capexM":null,"capexNote":"n/a",
@@ -700,7 +697,7 @@
 
 {"id":"boral-highlands","name":"Boral Southern Highlands CCUS","company":"Boral","plant":"Southern Highlands cement and lime works (Berrima area), New South Wales","country":"Australia","region":"Oceania","lat":-34.51,"lon":150.34,
  "program":"CCUS Hubs and Technologies Program","fundingM":null,"fundingNote":"€20 m (A$30 m) federal grant (2022), lost when the CCUS Hubs and Technologies Program was closed","fundingActive":false,"scale":"Commercial","scope":"CCS + CCU",
- "status":"announced","statusNote":"2022 grant for a phased project starting with feasibility; no later progress found. The exact site (cement or lime works) is not confirmed.",
+ "status":"cancelled","statusNote":"The €20 m (A$30 m) federal grant of 2022 was lost when the CCUS Hubs and Technologies Program was closed; no company statement or news on the capture project since. Treated as cancelled (decision of 6 Dec 2026). The exact site (cement or lime works) is not confirmed.",
  "tech":"Calix LEILAC indirect calcination","family":"Indirect calcination","supplier":"Calix","capacityMt":0.1,"capacityNote":"targets 100 kt/yr (2022)",
  "transport":"n/a","fate":"Storage or use (not defined)","hub":null,
  "partners":["Calix"],"capexM":null,"capexNote":"n/a",
