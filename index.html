@@ -87,6 +87,8 @@ nav.tabs a[aria-current=page]{color:var(--ink);border-color:var(--ink)}
 .plist{list-style:none;padding:0!important;margin:8px 0 0!important;max-height:62vh;overflow:auto}.plist li{border-bottom:1px solid var(--line)}
 .plist button{all:unset;cursor:pointer;display:flex;gap:8px;align-items:center;width:100%;min-height:38px;font-size:14px}.plist button:focus-visible{outline:3px solid var(--s-construction)}
 .plist .mute{margin-left:auto;font-size:12px;white-space:nowrap}
+.ok{color:var(--s-operating);font-weight:800;margin-left:4px}.stale{font-size:11px;font-weight:700;padding:1px 6px;border-radius:3px;border:1px dashed var(--mute);color:var(--mute);margin-left:6px;white-space:nowrap}
+.tg{min-height:38px;padding:6px 12px;border:1px solid var(--line);border-radius:6px;background:var(--bg);cursor:pointer;font-size:14px}.tg[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 .back{all:unset;cursor:pointer;font-size:13px;color:var(--mute);min-height:32px;display:inline-block}
 .q{font-size:12px;background:var(--bg);border:1px solid var(--line);padding:6px 8px;display:block}
 </style>
@@ -95,11 +97,12 @@ nav.tabs a[aria-current=page]{color:var(--ink);border-color:var(--ink)}
   <div class="bar">
     <div class="seg" id="zoomseg" aria-label="Zoom to region"><button type="button" data-z="World">World</button><button type="button" data-z="Europe" aria-pressed="true">Europe</button><button type="button" data-z="North America">North America</button><button type="button" data-z="Asia">Asia</button><button type="button" data-z="Oceania">Oceania</button></div>
     <div class="seg" id="srcseg" aria-label="Filter by funding source"><button type="button" data-s="all" aria-pressed="true">All projects</button><button type="button" data-s="if">Innovation Fund</button><button type="button" data-s="other">Other</button></div>
+    <button type="button" class="tg" id="hidev" aria-pressed="false">Hide vague projects</button>
   </div>
   <div class="mapgrid">
     <div><div id="mapbox" role="img" aria-label="Map of cement plants with carbon capture projects"></div>
       <div class="legend" id="legend"></div>
-      <p class="small mute">Dot area ∝ planned CO₂ capture (dashed outline: size not disclosed). Dashed lines: where the CO₂ goes, as the crow flies. ◆ hubs, export ports, stores, users. Coordinates indicative.</p>
+      <p class="small mute"><span class="ok">✓</span> confirmed by the company or an official body. «Vague» = announced only, no active public funding and no news for 24 months. Dot area ∝ planned CO₂ capture (dashed outline: size not disclosed). Dashed lines: where the CO₂ goes, as the crow flies. ◆ hubs, export ports, stores, users. Coordinates indicative.</p>
     </div>
     <aside id="detail" aria-live="polite"></aside>
   </div>
@@ -126,6 +129,7 @@ tr.click{cursor:pointer}tr.click:hover{background:var(--panel)}
     <select id="fs" aria-label="Filter by status"><option value="">All statuses</option></select>
     <select id="fr" aria-label="Filter by region"><option value="">All regions</option></select>
     <select id="fp" aria-label="Filter by scope"><option value="">CCS and CCU</option><option value="CCS">Storage (CCS)</option><option value="CCU">Use (CCU)</option></select>
+    <button type="button" class="tg" id="hidev2" aria-pressed="false">Hide vague projects</button>
     <span class="small mute" id="cnt"></span>
   </div>
   <div class="tw"><table id="tbl"><thead><tr></tr></thead><tbody></tbody></table></div>
@@ -229,29 +233,37 @@ const chip=s=>`<span class="chip c-${s}">${esc(ST[s])}</span>`;
 const query=p=>`"${p.name.replace(/ \(.*\)/,'')}" ${p.plant.split(/[ ,(]/)[0]} ${p.company.split(/[ (]/)[0]} carbon capture`;
 const cap=p=>p.capacityMt==null?'n/a':fmt(p.capacityMt,2)+' Mt CO₂/yr';
 
-function tip(p){return `<div class="tt"><b>${esc(p.name)}</b><br><span class="mute">${esc(p.company)} · ${esc(p.plant)}, ${esc(p.country)}</span>
-<dl><dt>Status</dt><dd>${esc(ST[p.status])}</dd><dt>Capture</dt><dd>${esc(p.family)} · ${esc(p.scope)}</dd><dt>Supplier</dt><dd>${esc(p.supplier)}</dd><dt>Size</dt><dd>${cap(p)}</dd><dt>Funding</dt><dd>${esc(p.fundingNote)}</dd><dt>Capex</dt><dd>${esc(p.capexNote)}</dd><dt>Start</dt><dd>${esc(yrs(p))}</dd></dl></div>`}
+function tip(p){return `<div class="tt"><b>${esc(p.name)}</b>${okm(p)}${stl(p)}<br><span class="mute">${esc(p.company)} · ${esc(p.plant)}, ${esc(p.country)}</span>
+<dl><dt>Status</dt><dd>${esc(ST[p.status])}</dd><dt>Capture</dt><dd>${esc(p.family)} · ${esc(p.scope)}</dd><dt>Supplier</dt><dd>${esc(p.supplier)}</dd><dt>Size</dt><dd>${cap(p)}</dd><dt>Funding</dt><dd>${esc(p.fundingNote)}</dd><dt>Capex</dt><dd>${esc(p.capexNote)}</dd><dt>Start</dt><dd>${esc(yrs(p))}</dd><dt>Reliability</dt><dd>${esc(rel(p))}</dd></dl></div>`}
 
 function plist(){
   const vis=P.filter(show);
-  $('#detail').innerHTML=`<b>${vis.length} projects</b> <span class="small mute">· by planned capture</span><ul class="plist">${[...vis].sort((a,b)=>(b.capacityMt??0)-(a.capacityMt??0)).map(p=>`<li><button type="button" data-id="${esc(p.id)}"><i class="dot c-${p.status}"></i>${esc(p.name)} <span class="mute">${esc(p.country)} · ${p.capacityMt==null?'n/a':fmt(p.capacityMt,1)+' Mt'}</span></button></li>`).join('')}</ul>`;
+  $('#detail').innerHTML=`<b>${vis.length} projects</b> <span class="small mute">· by planned capture</span><ul class="plist">${[...vis].sort((a,b)=>(b.capacityMt??0)-(a.capacityMt??0)).map(p=>`<li><button type="button" data-id="${esc(p.id)}"><i class="dot c-${p.status}"></i>${esc(p.name)}${okm(p)} <span class="mute">${esc(p.country)} · ${p.capacityMt==null?'n/a':fmt(p.capacityMt,1)+' Mt'}</span></button></li>`).join('')}</ul>`;
   if(sel)markers[sel]?.getElement()?.classList.remove('sel');sel=null;
 }
 function detail(p){
   const hub=p.hub&&H[p.hub];
   $('#detail').innerHTML=`<button type="button" class="back">← all projects</button><br>${chip(p.status)} <span class="small mute">${esc(p.scale)} · ${esc(p.scope)}</span>
-<h3>${esc(p.name)}</h3><div class="mute">${esc(p.company)} · ${esc(p.plant)}, ${esc(p.country)}</div>
+<h3>${esc(p.name)}${okm(p)}</h3><div class="mute">${esc(p.company)} · ${esc(p.plant)}, ${esc(p.country)}</div>
 <p style="font-size:14px">${esc(p.statusNote)}</p>
 <dl><dt>Capture</dt><dd>${esc(p.tech)}</dd><dt>Supplier</dt><dd>${esc(p.supplier)}</dd><dt>Size</dt><dd>${cap(p)} · ${esc(p.capacityNote)}</dd>
 <dt>Transport</dt><dd>${esc(p.transport)}</dd><dt>CO₂ goes to</dt><dd>${esc(p.fate)}${hub?' · '+esc(hub.name):''}</dd>
 <dt>Partners</dt><dd>${esc(p.partners.join(', '))}</dd><dt>Programme</dt><dd>${esc(p.program)}</dd><dt>Funding</dt><dd>${esc(p.fundingNote)}</dd>
-<dt>Capex</dt><dd>${esc(p.capexNote)}</dd><dt>Start</dt><dd>${esc(yrs(p))}<br><span class="small mute">${esc(p.opNote)}</span></dd></dl>
+<dt>Capex</dt><dd>${esc(p.capexNote)}</dd><dt>Reliability</dt><dd>${esc(rel(p))}${stl(p)}<br><span class="small mute">Active public funding: ${p.fundingActive===undefined?"not assessed":p.fundingActive?"yes":"no"}${isVague(p)?" · counted as vague":""}</span></dd><dt>Start</dt><dd>${esc(yrs(p))}<br><span class="small mute">${esc(p.opNote)}</span></dd></dl>
 <h4>News</h4><ul>${[...p.news].sort((a,b)=>b.d.localeCompare(a.d)).map(n=>`<li><span class="k k-${esc(n.k)}">${esc(n.k)}</span><span class="mute small">${esc(n.d)}</span> <a href="${esc(n.u)}">${esc(n.t)}</a></li>`).join('')||'<li class="mute">none logged yet</li>'}</ul>
 <h4>Sources</h4><ul>${p.sources.map(s=>`<li><a href="${esc(s.u)}">${esc(s.t)}</a></li>`).join('')}</ul>
 <h4>Monitoring query</h4><code class="q">${esc(query(p))}</code>`;
   if(sel)markers[sel]?.getElement()?.classList.remove('sel');sel=p.id;markers[p.id]?.getElement()?.classList.add('sel');
 }
-const show=p=>src==='all'||(src==='if')===isIF(p);
+const STALE_MONTHS=24;let hideVague=false;
+const mnum=d=>{const [y,m]=String(d).split('-');return +y*12+(+(m||6))-1};
+const lastNews=p=>p.news.length?p.news.map(n=>n.d).sort().pop():null;
+const isStale=p=>{const l=lastNews(p);return !l||mnum(D.updated.slice(0,7))-mnum(l)>STALE_MONTHS};
+const isVague=p=>p.status==='announced'&&!p.fundingActive&&isStale(p);
+const okm=p=>p.official?'<span class="ok" title="Confirmed by the company or an official body">✓</span>':'';
+const stl=p=>isStale(p)?`<span class="stale" title="No news logged for more than ${STALE_MONTHS} months">no news since ${esc(lastNews(p)||'n/a')}</span>`:'';
+const rel=p=>p.official===undefined?'not assessed':(p.official?'Confirmed by company / official body':'Third-party sources only');
+const show=p=>(src==='all'||(src==='if')===isIF(p))&&!(hideVague&&isVague(p));
 
 function kpis(){
   const live=P.filter(p=>!['cancelled','paused'].includes(p.status));
@@ -286,17 +298,18 @@ function applySrc(){P.forEach(p=>{const on=show(p);[markers[p.id],lines[p.id]].f
 
 // register
 const COLS=[
- ['Project','name',p=>`<b>${esc(p.name)}</b><br><span class="mute small">${esc(p.company)}</span>`],
+ ['Project','name',p=>`<b>${esc(p.name)}</b>${okm(p)}${stl(p)}<br><span class="mute small">${esc(p.company)}</span>`],
  ['Plant','plant',p=>esc(p.plant)],['Country','country',p=>esc(p.country)],['Status','status',p=>chip(p.status)],
  ['Scope','scope',p=>esc(p.scope)],['Capture technology','tech',p=>esc(p.tech)],['Technology supplier','supplier',p=>esc(p.supplier)],
  ['Mt CO₂/yr','capacityMt',p=>p.capacityMt==null?'n/a':fmt(p.capacityMt,2),'n'],['Transport','transport',p=>esc(p.transport)],['CO₂ goes to','fate',p=>esc(p.fate)],
  ['Partners','partners',p=>esc(p.partners.join(', '))],['Programme','program',p=>esc(p.program)],['Public funding','fundingM',p=>esc(p.fundingNote)],
  ['Capex','capexM',p=>esc(p.capexNote)],['Start (first → now)','opCurrent',p=>{const s=slip(p);return esc(yrs(p))+(s>0?` <span class="slip">+${s}</span>`:'')}],
+ ['Reliability','official',p=>esc(rel(p))+(p.fundingActive?'<br><span class="small mute">active public funding</span>':'')],
  ['Sources','sources',p=>`<div class="src">${p.sources.map(s=>`<a href="${esc(s.u)}">${esc(s.t)}</a>`).join('')}</div>`]];
 let sortK='capacityMt',sortD=-1;
 function table(){
   const q=$('#q').value.trim().toLowerCase(),fs=$('#fs').value,fr=$('#fr').value,fp=$('#fp').value;
-  const rows=P.filter(p=>(!fs||p.status===fs)&&(!fr||p.region===fr)&&(!fp||p.scope.includes(fp))&&(!q||JSON.stringify([p.name,p.company,p.plant,p.tech,p.supplier,p.partners,p.fate,p.program]).toLowerCase().includes(q)))
+  const rows=P.filter(p=>!(hideVague&&isVague(p))&&(!fs||p.status===fs)&&(!fr||p.region===fr)&&(!fp||p.scope.includes(fp))&&(!q||JSON.stringify([p.name,p.company,p.plant,p.tech,p.supplier,p.partners,p.fate,p.program]).toLowerCase().includes(q)))
    .sort((a,b)=>{const x=a[sortK],y=b[sortK];if(x==null)return 1;if(y==null)return -1;return(typeof x==='number'?x-y:String(x).localeCompare(String(y),'en'))*sortD});
   $('#tbl thead tr').innerHTML=COLS.map(([h,k])=>`<th data-k="${k}" ${k===sortK?`aria-sort="${sortD>0?'ascending':'descending'}"`:''}>${h}</th>`).join('');
   $('#tbl tbody').innerHTML=rows.map(p=>`<tr class="click" data-id="${esc(p.id)}">${COLS.map(c=>`<td class="${c[3]||''}">${c[2](p)}</td>`).join('')}</tr>`).join('');
@@ -369,6 +382,9 @@ Promise.all(['data/projects.json','data/world.geo.json','data/europe.geo.json'].
   $('#nf').innerHTML=KIND.map(k=>`<button type="button" aria-pressed="true" data-k="${k}">${k}</button>`).join('');
   $('#nf').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const on=b.getAttribute('aria-pressed')==='true';b.setAttribute('aria-pressed',!on);on?kOn.delete(b.dataset.k):kOn.add(b.dataset.k);feed()});
   $('#np').addEventListener('input',feed);
+  const nv=P.filter(isVague).length;
+  const setV=v=>{hideVague=v;['#hidev','#hidev2'].forEach(s=>{$(s).setAttribute('aria-pressed',v);$(s).textContent=(v?'Show':'Hide')+` vague projects (${nv})`});applySrc();table()};
+  ['#hidev','#hidev2'].forEach(s=>$(s).addEventListener('click',()=>setV(!hideVague)));setV(false);
   table();timeline();feed();review();route();
 }).catch(err=>{$('#stamp').textContent='Could not load data: '+err.message});
 }

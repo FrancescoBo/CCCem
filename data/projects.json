@@ -18,17 +18,11 @@
  {"id":"klaipeda","name":"Port of Klaipėda (CCS Baltic)","lat":55.69,"lon":21.14,"kind":"Export hub / port"},
  {"id":"tohoku","name":"Tohoku west coast offshore storage (Japan)","lat":39.9,"lon":139.6,"kind":"Storage"}
 ],
-"proposals": [
- {"id":"P-2026-12-05-1","project":"gezero","field":"status","from":"paused","to":"cancelled","why":"CINEA project factsheet (updated 26 Nov 2026) marks the IF grant as TERMINATED. Heidelberg still calls it a pause «in its current form».","u":"https://ec.europa.eu/assets/cinea/project_fiches/innovation_fund/101133005.pdf"},
- {"id":"P-2026-12-05-2","project":"edmonton","field":"status","from":"development","to":"paused","why":"Heidelberg delayed the project (Aug 2026): low carbon prices weakened the business case; capex could reach CAD 2 bn; no new date.","u":"https://www.cemnet.com/News/story/181909/heidelberg-materials-delays-edmonton-ccs-project.html"},
- {"id":"P-2026-12-05-4","project":"anrav","field":"status","from":"cancelled","to":"announced","why":"CINEA marks the grant TERMINATED, but no Heidelberg cancellation was found: before that, the company signed a term sheet for onshore storage (Dec 2025) and moved to storage near the plant (2026).","u":"https://www.globalcement.com/news/item/19575-enearth-to-handle-co-storage-for-heidelberg-materials-devnya-ccus-project"},
- {"id":"P-2026-12-05-5","project":"k6","field":"status","from":"construction","to":"development","why":"What is under construction is the new kiln. For the capture phase the sources found show permits, not an investment decision or works.","u":"https://cap-decarbonation.fr/fr/"},
- {"id":"P-2026-12-05-6","project":"gladstone-meoh","field":"status","from":"announced","to":"cancelled","why":"No news since 2022 and the CSIRO database archived it; the companies have not announced a cancellation.","u":"https://research.csiro.au/hyresource/green-methanol-feasibility-study/"}
-],
+"proposals": [],
 "projects": [
 {"id":"k6","name":"K6 Program","company":"EQIOM (CRH)","plant":"Lumbres","country":"France","region":"Europe","lat":50.7,"lon":2.12,
  "program":"EU Innovation Fund – IF20 large-scale","fundingM":153.4,"fundingNote":"€153.4 m IF grant","scale":"Commercial","scope":"CCS + CCU",
- "status":"construction","statusNote":"New K6 kiln was due to start in summer 2026; no confirmation of start-up found (checked 5 Dec 2026). Capture follows. One third-party database lists it as cancelled – not confirmed by official sources.",
+ "status":"development","statusNote":"The new K6 kiln is the part under construction (start-up due summer 2026, not yet confirmed as of 5 Dec 2026); the capture phase has permits but no works or investment decision found. One third-party database lists it as cancelled – not confirmed by official sources.",
  "tech":"Oxyfuel-ready kiln + Cryocap™ Oxy","family":"Oxyfuel","supplier":"Air Liquide (capture, O₂)","capacityMt":0.8,"capacityNote":"~8.1 Mt over first 10 years",
  "transport":"Liquefied CO₂ shipped via Dunkirk","fate":"North Sea storage + share used in building materials","hub":"dunkerque",
  "partners":["EQIOM","Air Liquide","VDZ"],"capexM":200,"capexNote":"~€200 m (local press, incl. new kiln)",
@@ -238,7 +232,7 @@
 
 {"id":"edmonton","name":"Edmonton CCUS","company":"Heidelberg Materials North America","plant":"Edmonton, Alberta","country":"Canada","region":"North America","lat":53.59,"lon":-113.37,
  "program":"Canada – Strategic Innovation Fund + Alberta","fundingM":null,"fundingNote":"CAD 49 m phase 1; up to CAD 226 m phase 2, conditional on FID","scale":"Commercial","scope":"CCS",
- "status":"development","statusNote":"FEED by Technip Energies (2024). Storage at Enbridge Wabamun hub.",
+ "status":"paused","statusNote":"Delayed by Heidelberg in Aug 2026 (low carbon prices, capex up to CAD 2 bn), no new date. FEED by Technip Energies (2024); storage planned at the Enbridge Wabamun hub.",
  "tech":"Amine – Cansolv","family":"Amine","supplier":"Shell Cansolv / Technip Energies (FEED)","capacityMt":1.0,"capacityNote":"More than 1 Mt/yr (95%). MHI (2023) says the figure covers the cement plant and the combined heat and power unit that serves the capture process, so it is not kiln CO₂ alone.",
  "transport":"Pipeline","fate":"Storage, Enbridge Open Access Wabamun Carbon Hub","hub":"wabamun",
  "partners":["Heidelberg Materials","Technip Energies","Enbridge","WSP (owner's engineer)"],"capexM":null,"capexNote":"CAD 1.36 bn (2023), possibly up to CAD 2 bn",
