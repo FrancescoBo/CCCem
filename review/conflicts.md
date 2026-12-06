@@ -196,3 +196,6 @@ Kept as third-party only (no official year found after a second look): `arrigorr
 Kept at None (no current official date): `anrav` and `gezero` (grants terminated; the last CINEA dates, 31 Oct 2029 and 30 Apr 2030, are in `news`), `edmonton`, `mitchell`, `lebec`, `slite`, `leilac2`.
 
 Wording only: notes of `k6`, `go4ecoplanet`, `c2b`, `ifestos`, `kodeco`, `anthemis`, `hope` now name the official source of the date.
+
+## Round 2, Task 4: beishui cost figures (6 Dec 2026)
+- EPC tender (Beijing Zhuzong Group award, jiemian.com, Jan 2023): contract CNY 134.99 m for the 100 kt/yr unit. The earlier "CNY 183.3 m" line (tender page on bjx.com.cn, now behind a bot wall) is a different, larger figure and could not be re-read; RMI gives CNY 200–300 m for the whole project. `capexM` not changed.

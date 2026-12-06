@@ -88,3 +88,6 @@ Final consistency check across all blocks (dates, capacities, statuses, sources)
 - 50 records re-pointed to plant-level coordinates (GEM exact points for 15, CATF project points for 35); table in `review/coordinates.md`. Moved more than 20 km: fengkai (22.7 km) and baimashan (22.4 km).
 - `coordPrecision: "town"` removed from 23 records. Still town-level (plant not located): niushan (only an unconfirmed GEM candidate), changjiang, toral, beckum, duocap, eco2fly, carboneras, ruegen (greenfield), dc-kawasaki, ccbenetzero; dalmia flagged too because the plant is not identified.
 - Open: 16 hub coordinates (terminals / storage sites) were not re-verified one by one; records without a flag that were not compared with a plant-level source are listed in `coordinates.md` (e.g. qingzhou, edmonton, exshaw, stegen, lengfurt, c2b, beremend, mosusol, cauldon, hope).
+
+## Round 2, Task 4 done in part (6 Dec 2026): links
+- 275 unique URLs; ~60 re-opened by risk (see `review/links.md`); 1 replaced (lebec), 0 dead found, 10 could not be verified (bot walls, robots.txt, redirect loops). ~215 URLs were not re-opened in this pass: still open.
