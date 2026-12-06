@@ -14,7 +14,7 @@
    COLOUR and TYPE: white, ink #101418, one yellow slab on the key figure; status scale teal→blue→grey→amber→red; Manrope
    LAYOUT: finding title, key figures, tabs Map / Register / News & timeline / Review / Method */
 :root{color-scheme:light dark;--bg:light-dark(#fff,#101418);--ink:light-dark(#101418,#e9edf1);--mute:light-dark(#56616d,#9aa6b2);--line:light-dark(#dde3e9,#2a323b);--panel:light-dark(#f4f6f8,#171d23);--sea:light-dark(#b7d0e4,#0a1118);--land:light-dark(#f6f3ea,#24303a);--landl:light-dark(#a8a28f,#53616e);--hi:#ffd84a;
---s-operating:light-dark(#0e6e63,#4cc3b2);--s-construction:light-dark(#0d4f7c,#62b0e6);--s-development:light-dark(#4f86c6,#93b9e2);--s-announced:light-dark(#ffffff,#3e4853);--s-paused:light-dark(#d98a00,#f0b23c);--s-cancelled:light-dark(#c0392b,#ef6a5c)}
+--s-operating:light-dark(#1a9a4a,#4cd07d);--s-construction:light-dark(#1b49a6,#5c8ff0);--s-development:light-dark(#8a52c8,#b99aea);--s-announced:light-dark(#ffffff,#3e4853);--s-paused:light-dark(#d98a00,#f0b23c);--s-cancelled:light-dark(#c0392b,#ef6a5c)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
@@ -73,7 +73,7 @@ nav.tabs a[aria-current=page]{color:var(--ink);border-color:var(--ink)}
 .lg{display:inline-flex;align-items:center;min-height:32px;padding:3px 10px;border:1px solid var(--line);border-radius:99px;background:var(--bg);color:var(--ink);font-size:13px;cursor:pointer}.lg[aria-pressed=false]{color:var(--mute);background:transparent;text-decoration:line-through}.lg[aria-pressed=false] .dot{opacity:.25}
 .dot{display:inline-block;width:11px;height:11px;border-radius:50%;vertical-align:-1px;margin-right:5px}
 .chip{display:inline-block;font-size:12px;font-weight:700;padding:2px 8px;border-radius:99px;color:#fff;white-space:nowrap}
-.c-operating{background:var(--s-operating)}.c-construction{background:var(--s-construction)}.c-development{background:var(--s-development);color:#101418}.c-announced{background:var(--s-announced);color:var(--ink);box-shadow:inset 0 0 0 1px var(--mute)}.c-paused{background:var(--s-paused);color:#101418}.c-cancelled{background:var(--s-cancelled)}
+.c-operating{background:var(--s-operating)}.c-construction{background:var(--s-construction)}.c-development{background:var(--s-development);color:light-dark(#fff,#101418)}.c-announced{background:var(--s-announced);color:var(--ink);box-shadow:inset 0 0 0 1px var(--mute)}.c-paused{background:var(--s-paused);color:#101418}.c-cancelled{background:var(--s-cancelled)}
 #detail{background:var(--panel);padding:18px;border:1px solid var(--line)}
 #detail h3{font-size:24px;margin:6px 0 2px}
 #detail dl{display:grid;grid-template-columns:8.5em 1fr;gap:6px 12px;font-size:14px;margin:14px 0}
