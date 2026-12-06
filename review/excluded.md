@@ -50,10 +50,14 @@ Europe batch, 5 December 2026. Non-European exclusions below come straight from 
 
 - Ketton and Ribblesdale (checked again, closing pass): solvent trial and feasibility studies only; no capture project of 50 kt or more found.
 
-## Not excluded, still unconfirmed (not in the dataset)
+## Decided in Round 2, Task 5 (6 Dec 2026)
 
-- Gorazdze (Poland): only the ACCSESS pilot found in operation; the 2023 plan gives no capture size. https://www.globalcement.com/news/17048-gorazdze-cement-to-invest-euro261m-in-carbon-capture-and-waste-concrete-recycling-at-gorazdze-cement-plant
-- Rohrdorf full-scale (500 kt in the list): only pilots found.
-- Kjopsvik (Norway): appears only in the CO2 Hub-Nord hub study; no plant-level plan found. https://www.sintef.no/contentassets/6d9cbe40de0e4da9a69a5c2db629dbd5/final-public--report-v-1.00.pdf
-- Capitol Aggregates, San Antonio, Texas (Skyonic capture unit): an older trade-press item reports a commercial-scale unit; its status since 2020 and size were not checked.
-- Ambuja Sanghi with Leilac (India): pilot announced in 2026, its own size not published; the company says it could be scaled to more than 1 Mt/yr. https://www.gasworld.com/story/ambuja-explores-large-scale-carbon-capture-at-indian-cement-plant/2252670.article/
+| Candidate | Reason for exclusion | Source |
+|---|---|---|
+| Górażdże / HuCCSar (Poland) | The 51 kt figure is the total over the project life, not per year; the 2023 EUR 261 m plan gives no capture size | https://www.globalcement.com/news/17048-gorazdze-cement-to-invest-euro261m-in-carbon-capture-and-waste-concrete-recycling-at-gorazdze-cement-plant |
+| Rohrdorf (Germany / Austria) | Pilot of 2 t/day; Gmunden CryoCEM is 30 kt/yr, below 50 kt; no full-scale plan found | source URL not recorded |
+| Kjøpsvik (Norway) | Appears only in the CO2 Hub-Nord hub study; no capture plan at the plant found (the Norcem project is Brevik) | https://www.sintef.no/contentassets/6d9cbe40de0e4da9a69a5c2db629dbd5/final-public--report-v-1.00.pdf |
+| Capitol Aggregates, San Antonio (USA) | Skyonic unit of 75-83 kt/yr dates from 2014-16; no status since 2020 found, and trade press in Oct 2025 speaks of it in the past tense | source URL not recorded |
+| Ketton and Ribblesdale (UK) | Solvent trial and enforced-carbonation trial; no capture project of 50 kt or more | see the earlier entry above |
+
+Included instead: **Ambuja Sanghi with Leilac** (`ambuja-sanghi`, India). Partnership signed 22 Jun 2026, official company release; unit size not stated, so `capacityMt` is null and the note says that a 1 Mt/yr scale-up is only the company's aim.

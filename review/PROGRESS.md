@@ -91,3 +91,12 @@ Final consistency check across all blocks (dates, capacities, statuses, sources)
 
 ## Round 2, Task 4 done in part (6 Dec 2026): links
 - 275 unique URLs; ~60 re-opened by risk (see `review/links.md`); 1 replaced (lebec), 0 dead found, 10 could not be verified (bot walls, robots.txt, redirect loops). ~215 URLs were not re-opened in this pass: still open.
+
+## Round 2, Task 5 done (6 Dec 2026): open verifications
+- 5a: the fifteen records listed as not re-checked were re-read; findings in `conflicts.md`. Changes: `mosusol` official false; two new proposals (ci4c capacity, gezero status).
+- 5b: Ambuja Sanghi added as `ambuja-sanghi`; Gorazdze, Rohrdorf, Kjopsvik, Capitol Aggregates, Ketton/Ribblesdale moved to `excluded.md` with reasons.
+- 5c: dalmia plant could not be identified; statusNote says so.
+- Still open: ~215 of 275 source URLs not re-opened; 16 hub coordinates not re-verified; 10 coordinates still town-level; `somzero` Mintur page not re-opened; WebFetch may serve stored copies, so "loads" is not a live check.
+
+## Round 2 final counts
+- 72 records; official 61 true / 11 false; fundingActive 36 true / 36 false; vague on the page: see final reply; coordinates moved >20 km: 2; links replaced 1, dead 0; proposals filed: 4.

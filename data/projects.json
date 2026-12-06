@@ -20,7 +20,9 @@
 ],
 "proposals": [
  {"id":"P-2026-12-06-1","project":"c2pat","field":"status","from":"announced","to":"selected","why":"Austria's industry-transformation scheme lists the C2PATplus capture plant at Mannersdorf among its funded projects (info sheet 06/2026); a public grant is now tied to the project. No final investment decision found.","u":"https://www.umweltfoerderung.at/fileadmin/user_upload/umweltfoerderung/betriebe/Transformation_der_Industrie/UFI_Ausschreibung_TDI_5.pdf"},
- {"id":"P-2026-12-06-2","project":"boral-highlands","field":"status","from":"announced","to":"cancelled","why":"The A$30 m federal grant was lost when the CCUS Hubs and Technologies Program was closed (2022) and no company statement or news on the capture project was found since.","u":"https://themarketonline.com.au/?p=581721"}
+ {"id":"P-2026-12-06-2","project":"boral-highlands","field":"status","from":"announced","to":"cancelled","why":"The A$30 m federal grant was lost when the CCUS Hubs and Technologies Program was closed (2022) and no company statement or news on the capture project was found since.","u":"https://themarketonline.com.au/?p=581721"},
+ {"id":"P-2026-12-06-3","project":"ci4c","field":"capacityMt","from":0.15,"to":null,"why":"The 0.15 comes from a trade list. The inauguration release (8 Jul 2026) gives only the kiln size, 450 t/day of clinker (about 150 kt a year of clinker), and no annual CO2 figure, so the number may be clinker, not captured CO2.","u":"https://www.heidelbergmaterials.com/en/pr-2026-07-08"},
+ {"id":"P-2026-12-06-4","project":"gezero","field":"status","from":"paused","to":"cancelled","why":"CINEA's project page marks the EUR 190.9 m grant as TERMINATED (no date or reason stated), while Heidelberg Materials only says the project is paused in its current form (22 Oct 2026). Decide whether the funder's wording is enough.","u":"https://ec.europa.eu/assets/cinea/project_fiches/innovation_fund/101133005.pdf"}
 ],
 "projects": [
 {"id":"k6","name":"K6 Program","company":"EQIOM (CRH)","plant":"Lumbres","country":"France","region":"Europe","lat":50.7,"lon":2.11,
@@ -209,7 +211,7 @@
  "tech":"Oxy-combustion with ASU + capture","family":"Oxyfuel","supplier":"Linde","capacityMt":1.0,"capacityNote":"~1 Mt/yr incl. biogenic",
  "transport":"Enagás CO₂ pipeline network","fate":"Storage and use (e-fuels)","hub":null,
  "partners":["Molins","Enagás","Linde"],"capexM":590,"capexNote":"~€590 m (2025 estimate)",
- "opOriginal":2031,"opCurrent":2031,"opNote":"Plant neutrality by 2031","official":true,
+ "opOriginal":2031,"opCurrent":2031,"opNote":"Plant neutrality by 2031","official":false,
  "sources":[{"t":"Global Cement – IF25 selection","u":"https://globalcement.com/news/21409-molins-enagas-and-linde-selected-to-receive-eu-funding-for-mosusol-netco-project"},{"t":"European Commission – Innovation Fund project list","u":"https://climate.ec.europa.eu/areas-action/eu-funding-climate-action/innovation-fund/innovation-fund-projects_en"}],
  "news":[{"d":"2026-10","k":"funding","t":"Selected (IF25) with Enagás and Linde","u":"https://www.cemnet.com/News/story/182315/molins-ccs-project-selected-for-eu-funding.html"},{"d":"2025-02","k":"milestone","t":"Molins–Enagás agreement; €590 m estimate","u":"https://globalcement.com/news/item/18437-molins-and-enagas-to-present-mosusol-netco2-ccs-project-to-innovation-fund"}]},
 
@@ -385,13 +387,23 @@
 
 {"id":"dalmia","name":"Dalmia–Carbon Clean CCU","company":"Dalmia Cement (Bharat)","plant":"Tamil Nadu (Dalmiapuram area)","country":"India","region":"Asia","lat":11.0,"lon":78.95,"coordPrecision":"town",
  "program":"n/a","fundingM":null,"fundingNote":"n/a","fundingActive":false,"scale":"Commercial","scope":"CCU",
- "status":"announced","statusNote":"MoU with Carbon Clean for a 500 kt/yr facility; no construction reported. Exact plant to verify.",
+ "status":"announced","statusNote":"MoU (Sep 2019) with Carbon Clean for a 500 kt/yr facility; no construction reported. Plant not identified: the company release names only 'its cement plant in Tamil Nadu'; the point shown is the Dalmiapuram area and is an assumption.",
  "tech":"Solvent post-combustion (liquid sorbent)","family":"Amine","supplier":"Carbon Clean","capacityMt":0.5,"capacityNote":"500 kt/yr",
  "transport":"n/a","fate":"Use (CCU)","hub":null,
  "partners":["Dalmia Cement","Carbon Clean"],"capexM":null,"capexNote":"n/a",
  "opOriginal":null,"opCurrent":null,"opNote":"No firm start date; one Arthur D. Little text places the 500 kt facility 'by 2040'","official":true,
  "sources":[{"t":"Dalmia Bharat – 500 kt/yr capture plant with Carbon Clean (Sep 2019)","u":"https://www.dalmiabharat.com/press_release/dalmia-cement-bharat-limited-and-carbon-clean-solutions-team-up-to-build-cement-industrys-largest-carbon-capture-plant/"},{"t":"Arthur D. Little – Indian cement","u":"https://www.adlittle.com/en/insights/viewpoints/green-cement-next-frontier-indian-cement-industry"},{"t":"Arthur D. Little India – 'by 2040' wording","u":"https://www.adlittle.com/in-en/insights/viewpoints/green-cement-next-frontier-indian-cement-industry"},{"t":"Indian Cement Review (Nov 2025)","u":"https://indiancementreview.com/2025/11/the-3cs-of-decarbonisation-2/"}],
  "news":[{"d":"2025-11","k":"milestone","t":"Indian Cement Review still describes the 500 kt/yr facility as planned","u":"https://indiancementreview.com/2025/11/the-3cs-of-decarbonisation-2/"},{"d":"2019-09","k":"milestone","t":"Dalmia announces a 500 kt/yr capture facility at a Tamil Nadu cement plant with Carbon Clean (MoU); no start year, plant not named","u":"https://www.dalmiabharat.com/press_release/dalmia-cement-bharat-limited-and-carbon-clean-solutions-team-up-to-build-cement-industrys-largest-carbon-capture-plant/"}]},
+
+{"id":"ambuja-sanghi","name":"Ambuja–Leilac Sanghipuram","company":"Ambuja Cements (Adani Group) + Leilac","plant":"Sanghipuram (Hothiay), Kutch, Gujarat","country":"India","region":"Asia","lat":23.5,"lon":68.58,
+ "program":"n/a","fundingM":null,"fundingNote":"No public grant found","fundingActive":false,"scale":"Demonstration","scope":"Capture (fate n/a)",
+ "status":"announced","statusNote":"Partnership signed 22 Jun 2026 to develop a commercial-scale demonstration at the 6.6 Mt/yr cement plant; the release says the project «will evaluate» Leilac capture with hybrid electric heating. No FEED, investment decision or grant reported.",
+ "tech":"Leilac direct-separation calcination with hybrid electric heating (process CO₂)","family":"Indirect calcination","supplier":"Leilac","capacityMt":null,"capacityNote":"Unit size not stated. The company says a successful demonstration could be scaled up 7–8 times to capture more than 1 Mt/yr; by simple division the demonstration would be roughly 125 kt/yr or more (derived, not stated).",
+ "transport":"n/a","fate":"n/a","hub":null,
+ "partners":["Ambuja Cements (Adani Group)","Leilac"],"capexM":null,"capexNote":"n/a",
+ "opOriginal":null,"opCurrent":null,"opNote":"No date given","official":true,
+ "sources":[{"t":"Adani – Ambuja and Leilac release (22 Jun 2026)","u":"https://adani.com/newsroom/media-releases/ambuja-cements-and-leilac-partner-to-develop-commercial-scale-low-carbon-cement"},{"t":"S&P Global – Ambuja partners with Leilac (23 Jun 2026)","u":"https://www.spglobal.com/energy/en/news-research/latest-news/metals/062326-indias-ambuja-partners-with-uks-leilac-for-low-carbon-cement-production"},{"t":"CemNet – Ambuja and Leilac","u":"https://www.cemnet.com/News/story/181558/ambuja-cements-partners-with-leilac-for-green-production.html"}],
+ "news":[{"d":"2026-06","k":"milestone","t":"Ambuja and Leilac agree to develop a commercial-scale demonstration at the Sanghi plant; scale-up to over 1 Mt/yr named as the aim","u":"https://adani.com/newsroom/media-releases/ambuja-cements-and-leilac-partner-to-develop-commercial-scale-low-carbon-cement"}]},
 
 {"region":"Europe","fundingM":200,"scale":"Commercial","scope":"CCS","supplier":"n/a","family":"n/a",
  "tech":"Capture technology not named","hub":null,"capexM":450,"capexNote":"More than €450 m initial investment",

@@ -199,3 +199,15 @@ Wording only: notes of `k6`, `go4ecoplanet`, `c2b`, `ifestos`, `kodeco`, `anthem
 
 ## Round 2, Task 4: beishui cost figures (6 Dec 2026)
 - EPC tender (Beijing Zhuzong Group award, jiemian.com, Jan 2023): contract CNY 134.99 m for the 100 kt/yr unit. The earlier "CNY 183.3 m" line (tender page on bjx.com.cn, now behind a bot wall) is a different, larger figure and could not be re-read; RMI gives CNY 200–300 m for the whole project. `capexM` not changed.
+
+## Round 2, Task 5 (6 Dec 2026): re-reading of records not checked before
+- `gezero`: record says 2029 (2023 source); CINEA project page says 30 Apr 2030 and the grant TERMINATED; company says only "paused in its current form". Status left at paused; change to cancelled filed as proposal P-2026-12-06-4.
+- `ci4c`: 0.15 Mt/yr cannot be matched to a stated CO2 figure; the Heidelberg and Dyckerhoff pages give only 450 t/day of clinker (about 150 kt/yr of clinker). Proposal P-2026-12-06-3 (capacityMt to null).
+- `c2pat`: Holcim Austria page says funding is still being sought and there is no investment decision; the Austrian funding info sheet (06/2026) lists C2PATplus as funded. `fundingActive` stays true; status change already proposed (P-2026-12-06-1).
+- `emrhone`: the EDF page names neither Le Teil nor the capture volume; the plant link rests on the EC France factsheet. Kept.
+- `hoever`: the 800 kt/yr figure comes from a partner estimate relayed by Top Africa News; no company page gives it. Kept, flagged.
+- `akmene`: 0.75 Mt stays third-party only.
+- `beliizvor`: CORDIS names the Beli Izvor plant but gives no volumes; `official` stays false.
+- `somzero`: the Mintur PERTE page could not be opened; not re-checked.
+- `mosusol`: `official` set to false (see reliability.md).
+- `dalmia`: plant not identified; the Sep 2019 release says only "its cement plant in Tamil Nadu". The point shown is the Dalmiapuram area (the GEM Dalmiapuram plant is 3.6 km away) and is an assumption; statusNote says so.
