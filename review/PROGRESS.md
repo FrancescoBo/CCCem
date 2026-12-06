@@ -90,13 +90,21 @@ Final consistency check across all blocks (dates, capacities, statuses, sources)
 - Open: 16 hub coordinates (terminals / storage sites) were not re-verified one by one; records without a flag that were not compared with a plant-level source are listed in `coordinates.md` (e.g. qingzhou, edmonton, exshaw, stegen, lengfurt, c2b, beremend, mosusol, cauldon, hope).
 
 ## Round 2, Task 4 done in part (6 Dec 2026): links
-- 275 unique URLs; ~60 re-opened by risk (see `review/links.md`); 1 replaced (lebec), 0 dead found, 10 could not be verified (bot walls, robots.txt, redirect loops). ~215 URLs were not re-opened in this pass: still open.
+- 275 unique URLs; ~60 re-opened by risk (see `review/links.md`); 1 replaced (lebec), 0 dead found, 10 could not be verified (bot walls, robots.txt, redirect loops). The remaining ~215 were closed in Round 3, Task 4 (below).
 
 ## Round 2, Task 5 done (6 Dec 2026): open verifications
 - 5a: the fifteen records listed as not re-checked were re-read; findings in `conflicts.md`. Changes: `mosusol` official false; two new proposals (ci4c capacity, gezero status).
 - 5b: Ambuja Sanghi added as `ambuja-sanghi`; Gorazdze, Rohrdorf, Kjopsvik, Capitol Aggregates, Ketton/Ribblesdale moved to `excluded.md` with reasons.
 - 5c: dalmia plant could not be identified; statusNote says so.
-- Still open: ~215 of 275 source URLs not re-opened; 16 hub coordinates not re-verified; 10 coordinates still town-level; `somzero` Mintur page not re-opened; WebFetch may serve stored copies, so "loads" is not a live check.
+- Still open (as of Round 2; the URL item was closed in Round 3, Task 4): ~215 of 275 source URLs not re-opened; 16 hub coordinates not re-verified; 10 coordinates still town-level; `somzero` Mintur page not re-opened; WebFetch may serve stored copies, so "loads" is not a live check.
 
 ## Round 2 final counts
 - 72 records; official 61 true / 11 false; fundingActive 36 true / 36 false; vague on the page: see final reply; coordinates moved >20 km: 2; links replaced 1, dead 0; proposals filed: 4.
+
+## Round 3 (6 Dec 2026): map fixes and leftovers
+- Task 1 (done): tooltips choose top/bottom/left/right and shift along the edge so they stay inside the map (plants and hub diamonds); tested at 1300x900 and 390x800, zoom 2-8, eight edge positions per marker: no clipping, no console errors.
+- Task 2 (done): rings with a longitude jump above 180 degrees (Russia, Fiji) continued past 180 E in both geo files; no such ring is left.
+- Task 3 (done): single `data/world.geo.json` rebuilt from Natural Earth 1:50m (world-atlas@2), Antarctica left out, 2-decimal coordinates, 1.39 MB; `europe.geo.json` removed and no longer loaded.
+- Task 4 (done): `mosusol` set back to `official: true` on the Enagas release (13 Feb 2025; names the Molins plant, the Mosusol netCO2 project and 1 Mt/yr). Link check completed: 271 URLs opened in this pass, 1 dead and replaced (c2b), 23 not verifiable (listed in `links.md`), 0 marked " (link dead)".
+- Counts now: official 62 true / 10 false; fundingActive 36 / 36; 72 records; 4 proposals.
+- Still open: hubs' coordinates not re-verified one by one; 10 coordinates still town-level; WebFetch may serve stored copies, so a "loads" result is not a live check; 23 + 9 URLs could not be opened at all.

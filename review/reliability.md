@@ -22,7 +22,7 @@
 | dream | true | EC – IF country factsheet Italy | true | €216 m IF grant |
 | cpt01 | true | EC – IF country factsheet Romania | true | €146.4 m IF grant |
 | vaia | true | Vicat – IF grant | true | €150 m IF grant; ~€340 m total grants incl. GPID |
-| mosusol | false | EC Innovation Fund list names the project and sector, not the plant; no company or partner page re-opened (Task 5a) | true | IF25 grant amount not disclosed |
+| mosusol | true | Enagás (named partner) press release, 13 Feb 2025: names the Molins plant at Sant Vicenç dels Horts, the Mosusol netCO₂ project and 1 Mt/yr of CO₂; capture process not specified | true | IF25 grant amount not disclosed |
 | brevik | true | GCCSI – Brevik facility profile | true | State support via Longship (≈NOK 22 bn for the whole chain incl. Northern Lights and Oslo) |
 | padeswood | true | Heidelberg – FID | true | UK government CfD-type agreement (value not disclosed) |
 | edmonton | true | Government of Canada – 2025 | true | CAD 49 m phase 1; up to CAD 226 m phase 2, conditional on FID |
@@ -79,7 +79,7 @@
 ## Notes
 
 - Second search for an official source on records first flagged false: found for `somzero` (Cemex/PERTE: ministry award), `toral` (ministry award), `deuna` (Dyckerhoff page), `dalmia` (Dalmia press release, Sep 2019), `c2pat` (Austrian funding sheet), `beckum` (Holcim flyer), `qingzhou` (PKU Pioneer, technology partner). Not found: baimashan, mokra, ruegen, arrigorriaga, beliizvor, niushan, beremend, augusta, florence, carboneras.
-- Task 5a: `mosusol` changed to false (the EC list does not name the plant). `akmene` (CCS Baltic page) and `ccbenetzero` (EC Representation page, which names capture only as a long-term goal and not the plant of Gaurain-Ramecroix) kept as true.
+- Task 5a: `mosusol` first set to false (the EC list does not name the plant); round 3 Task 4: back to true on the Enagás release (partner document naming plant, project and volume). `akmene` (CCS Baltic page) and `ccbenetzero` (EC Representation page, which names capture only as a long-term goal and not the plant of Gaurain-Ramecroix) kept as true.
 - New record `ambuja-sanghi`: official true (Adani release), fundingActive false (no grant).
 - `fundingActive` false for the US FEED studies (`foreman`, `balcones`, `stegen`, `florence`): the agreements were for studies of 18–24 months that have run out; no later award found. `leilac2`: the Horizon 2020 grant ended on 30 Nov 2026. `boral-highlands`: A$30 m grant lost in 2022.
 - `fundingActive` true for `cauldon`, `hope`, `tunstead` rests on the National Wealth Fund money for the Peak Cluster design, which covers the three capture sites together; `edmonton` rests on the signed CAD 49 m phase-1 contribution agreement (phase 2 is conditional on a final investment decision); the Japanese clusters rest on JOGMEC selection and study contracts.
