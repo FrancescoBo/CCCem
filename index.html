@@ -340,7 +340,7 @@ let sortK='capacityMt',sortD=-1;
 function table(){
   const q=$('#q').value.trim().toLowerCase(),fs=$('#fs').value,fr=$('#fr').value,fp=$('#fp').value;
   const rows=P.filter(p=>!(hideVague&&isVague(p))&&(!fs||p.status===fs)&&(!fr||p.region===fr)&&(!fp||p.scope.includes(fp))&&(!q||JSON.stringify([p.name,p.company,p.plant,p.tech,p.supplier,p.partners,p.fate,p.program]).toLowerCase().includes(q)))
-   .sort((a,b)=>{const x=a[sortK],y=b[sortK];if(x==null)return 1;if(y==null)return -1;return(typeof x==='number'?x-y:String(x).localeCompare(String(y),'en'))*sortD});
+   .sort((a,b)=>{if(sortK==='status'){const SO=Object.keys(ST);return(SO.indexOf(a.status)-SO.indexOf(b.status))*sortD||(b.capacityMt??0)-(a.capacityMt??0)}const x=a[sortK],y=b[sortK];if(x==null)return 1;if(y==null)return -1;return(typeof x==='number'?x-y:String(x).localeCompare(String(y),'en'))*sortD});
   $('#tbl thead tr').innerHTML=COLS.map(([h,k])=>`<th data-k="${k}" ${k===sortK?`aria-sort="${sortD>0?'ascending':'descending'}"`:''}>${h}</th>`).join('');
   $('#tbl tbody').innerHTML=rows.map(p=>`<tr class="click" data-id="${esc(p.id)}">${COLS.map(c=>`<td class="${c[3]||''}">${c[2](p)}</td>`).join('')}</tr>`).join('');
   $('#cnt').textContent=`${rows.length} of ${P.length} projects`;
@@ -406,7 +406,7 @@ Promise.all(['data/projects.json','data/world.geo.json'].map(u=>fetch(u).then(r=
   [...new Set(P.map(p=>p.region))].sort().forEach(c=>$('#fr').insertAdjacentHTML('beforeend',`<option>${esc(c)}</option>`));
   P.forEach(p=>$('#np').insertAdjacentHTML('beforeend',`<option value="${esc(p.id)}">${esc(p.name)}</option>`));
   ['#q','#fs','#fr','#fp'].forEach(s=>$(s).addEventListener('input',table));
-  $('#tbl thead').addEventListener('click',e=>{const k=e.target.closest('th')?.dataset.k;if(!k||k==='sources')return;sortD=k===sortK?-sortD:(['name','country','plant'].includes(k)?1:-1);sortK=k;table()});
+  $('#tbl thead').addEventListener('click',e=>{const k=e.target.closest('th')?.dataset.k;if(!k||k==='sources')return;sortD=k===sortK?-sortD:(['name','country','plant','status'].includes(k)?1:-1);sortK=k;table()});
   $('#tbl tbody').addEventListener('click',e=>{if(e.target.closest('a'))return;const r=e.target.closest('tr');if(r)openP(r.dataset.id)});
   $('#tl').addEventListener('click',e=>{const r=e.target.closest('.tlr');if(r)openP(r.dataset.id)});
   $('#nf').innerHTML=KIND.map(k=>`<button type="button" aria-pressed="true" data-k="${k}">${k}</button>`).join('');
