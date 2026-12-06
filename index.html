@@ -89,21 +89,25 @@ nav.tabs a[aria-current=page]{color:var(--ink);border-color:var(--ink)}
 .q{font-size:12px;background:var(--bg);border:1px solid var(--line);padding:6px 8px;display:block}
 </style>
 <style>
-:root{--lv-prep:light-dark(#cfe8e4,#3a6f69);--lv-low:light-dark(#8fd0c6,#4f9d92);--lv-medium:light-dark(#2f8f80,#6cc9ba);--lv-high:light-dark(#0a5f55,#b4f5ea);--bd:light-dark(#c2410c,#ff9f6b)}
+:root{--lv-prep-line:light-dark(#3a9a8b,#6fc9ba);--lv-low:light-dark(#a3dad0,#3e8c82);--lv-medium:light-dark(#3a9a8b,#6fc9ba);--lv-high:light-dark(#0b4a43,#c4f8ef);--bd:light-dark(#c2410c,#ff9f6b)}
 #cmapbox{height:clamp(340px,56vh,620px);background:var(--sea);border:1px solid var(--line)}
-.cp-lv-prep{fill:var(--lv-prep)}.cp-lv-low{fill:var(--lv-low)}.cp-lv-medium{fill:var(--lv-medium)}.cp-lv-high{fill:var(--lv-high)}
+.cp-lv-prep{fill:url(#cp-hatch)}.cp-lv-low{fill:var(--lv-low)}.cp-lv-medium{fill:var(--lv-medium)}.cp-lv-high{fill:var(--lv-high)}
 .land.cp-lv-prep,.land.cp-lv-low,.land.cp-lv-medium,.land.cp-lv-high{cursor:pointer;stroke:var(--landl)}
-.land.hov{stroke:var(--ink);stroke-width:1.6;fill-opacity:.88}.land.csel{stroke:var(--ink);stroke-width:2.6}
-.cp-ol{fill:none;pointer-events:none}.cp-ol-f{stroke:var(--bd);stroke-width:2.4;stroke-linejoin:round}.cp-ol-p{stroke:var(--bd);stroke-width:1.8;stroke-dasharray:5 3}
-.cl-prep{background:var(--lv-prep);color:light-dark(#0b3a34,#e6f6f3)}.cl-low{background:var(--lv-low);color:light-dark(#0b3a34,#f1fbf9)}.cl-medium{background:var(--lv-medium);color:light-dark(#fff,#0b2a26)}.cl-high{background:var(--lv-high);color:light-dark(#fff,#06302a)}
-i.dot.cl-prep,i.dot.cl-low,i.dot.cl-medium,i.dot.cl-high{box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--ink) 25%,transparent)}
+.land.hov{fill-opacity:.88}.cp-hl{fill:none;pointer-events:none;stroke:var(--ink);stroke-linejoin:round}.cp-hl-h{stroke-width:1.8}.cp-hl-s{stroke-width:2.8}
+.cp-ol{fill:none;pointer-events:none;stroke-linejoin:round}.cp-ol-halo{stroke:var(--bg);stroke-width:4.6;stroke-opacity:.8}.cp-ol-f{stroke:var(--bd);stroke-width:2}.cp-ol-p{stroke:var(--bd);stroke-width:2.4;stroke-dasharray:9 5}
+.cl-prep{background:var(--land);color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--lv-prep-line)}.cl-low{background:var(--lv-low);color:light-dark(#073a33,#fff)}.cl-medium{background:var(--lv-medium);color:light-dark(#fff,#06302a)}.cl-high{background:var(--lv-high);color:light-dark(#fff,#06302a)}
+i.dot.cl-prep,i.dot.cl-low,i.dot.cl-medium,i.dot.cl-high{box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--ink) 25%,transparent)}i.dot.cl-prep{background:repeating-linear-gradient(135deg,var(--lv-prep-line) 0 2px,var(--land) 2px 5px)}
 .cleg{display:grid;gap:6px;margin:12px 0 0;font-size:13px}.cleg .r{display:grid;grid-template-columns:34px minmax(0,1fr);gap:10px;align-items:start}.cleg .r span{color:var(--mute)}
 .sw{display:block;width:30px;height:16px;border:1px solid var(--landl);margin-top:2px;background:var(--land)}
-.sw.prep{background:var(--lv-prep)}.sw.low{background:var(--lv-low)}.sw.medium{background:var(--lv-medium)}.sw.high{background:var(--lv-high)}
-.sw.of{border:3px solid var(--bd)}.sw.op{border:2px dashed var(--bd)}
-#cptbl{width:max-content;min-width:100%}#cptbl th.ns{cursor:default}
-#cptbl .k-jur{width:150px;min-width:150px}#cptbl .k-name{width:190px;min-width:190px}#cptbl .k-type{width:150px;min-width:150px}#cptbl .k-status{width:150px;min-width:150px}#cptbl .k-cement{width:110px;min-width:110px}#cptbl .k-level{width:120px;min-width:120px}#cptbl .k-support{width:340px;min-width:340px}#cptbl .k-border{width:300px;min-width:300px}#cptbl .k-dates{width:260px;min-width:260px}#cptbl .k-src{width:110px;min-width:110px}
-#cptbl ul{margin:0;padding-left:16px;font-size:13px}.tv{font-size:11px;font-weight:700;padding:1px 6px;border-radius:3px;border:1px dashed var(--mute);color:var(--mute);white-space:nowrap}
+.sw.prep{background:repeating-linear-gradient(135deg,var(--lv-prep-line) 0 2px,var(--land) 2px 6px)}.sw.low{background:var(--lv-low)}.sw.medium{background:var(--lv-medium)}.sw.high{background:var(--lv-high)}
+.sw.of{border:2px solid var(--bd)}.sw.op{border:2px dashed var(--bd)}
+#cptbl{width:100%;table-layout:fixed}#cptbl th.ns{cursor:default}
+#cptbl .k-jur{width:17%}#cptbl .k-name{width:22%}#cptbl .k-level{width:9%}#cptbl .k-status{width:14%}#cptbl .k-cement{width:10%}#cptbl .k-border{width:9%}#cptbl .k-price{width:19%}
+#cptbl td{padding:8px 10px;font-size:13.5px;overflow-wrap:anywhere}#cptbl tr.sel{background:var(--panel);box-shadow:inset 4px 0 0 var(--bd)}
+.clamp2{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.k-name .sub{display:none}
+@media(max-width:760px){#cptbl .k-status,#cptbl .k-cement,#cptbl .k-price{display:none}#cptbl .k-jur{width:25%}#cptbl .k-name{width:31%}#cptbl .k-level{width:22%}#cptbl .k-border{width:22%}#cptbl td,#cptbl th{padding:8px 5px}#cptbl td.k-border,#cptbl td.k-level{overflow-wrap:normal;font-size:12.5px}#cptbl .chip{padding:2px 6px;font-size:11.5px}.k-name .sub{display:block}}
+.tv{font-size:11px;font-weight:700;padding:1px 6px;border-radius:3px;border:1px dashed var(--mute);color:var(--mute);white-space:nowrap}
 .srcn a{display:inline-block;min-width:24px;text-align:center;border:1px solid var(--line);border-radius:4px;margin:0 3px 3px 0;padding:0 5px;font-size:12px;text-decoration:none}
 .fut::marker{color:var(--bd)}.fut>b{color:var(--bd)}
 .cptl{list-style:none;margin:10px 0 0;padding:0;max-width:900px}.cptl li{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:4px 14px;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px}
@@ -484,7 +488,8 @@ const LVR={prep:1,low:2,medium:3,high:4},LVK=['high','medium','low','prep'];
 const CPST={in_force:'In force',pilot:'Pilot',development:'In development'};
 const CPCEM={yes:'Included',planned:'Planned',noplant:'In scope, no operating plant'};
 const CPBD={in_force:'In force',scheduled:'Scheduled',proposed:'Proposed',none:'None'};
-const cpLayers={};
+const cpLayers={};let cselGrp=null;
+function cpHl(ls,cls){return L.featureGroup(ls.map(l=>L.geoJSON(l.feature,{style:{className:'cp-hl '+cls,noClip:true},interactive:false}))).addTo(cmap)}
 const cpS=id=>CP.schemes.find(s=>s.id===id);
 const lvChip=l=>`<span class="chip cl-${esc(l)}">${esc(CP.levels[l]?.label||l)}</span>`;
 const firstBit=t=>{t=String(t||'');const m=t.match(/^(.{20,150}?)(?:[;.](?:\s|$)|$)/);return(m?m[1]:t.slice(0,150)).trim()};
@@ -513,38 +518,55 @@ function cpDetail(){
 }
 function cpSelect(id,fly){
   cSelId=id;
-  Object.entries(cpLayers).forEach(([k,ls])=>ls.forEach(l=>{const e=l.getElement();if(e)e.classList.toggle('csel',k===id)}));
+  if(cselGrp){cselGrp.remove();cselGrp=null}
+  if(id&&cmap&&cpLayers[id])cselGrp=cpHl(cpLayers[id],'cp-hl-s');
   cpDetail();
+  document.querySelectorAll('#cptbl tbody tr').forEach(r=>r.classList.toggle('sel',r.dataset.id===id));
   if(id&&fly&&cmap){const ls=cpLayers[id]||[];if(ls.length){const b=L.featureGroup(ls).getBounds();if(b.isValid())cmap.fitBounds(b,{maxZoom:5,padding:[30,30],animate:false})}
-    $('#cmapbox').scrollIntoView({block:'nearest',behavior:'smooth'})}
+    // side panel beside the map on wide screens (scroll to the map), under it on narrow ones (scroll to the panel)
+    (matchMedia('(max-width:900px)').matches?$('#cpdetail'):$('#cmapbox')).scrollIntoView({block:'start',behavior:'smooth'})}
 }
 // Dates are YYYY, YYYY-MM or YYYY-MM-DD; a year-only date sorts after every dated item of that year.
 const cpKey=d=>d+(d.length===4?'-13-00':d.length===7?'-32':'');
 const cpToday=()=>new Date().toISOString().slice(0,10);
 const cpFut=d=>d>cpToday().slice(0,d.length);
-function cpMap(world,states){
-  cmap=L.map('cmapbox',{zoomSnap:.25,scrollWheelZoom:false,worldCopyJump:true,minZoom:1.5}).fitBounds(ZOOM.World);
+function cpMap(world,states,borders){
+  // Large renderer padding and noClip: the default clip to the view left straight edges on the hovered outline (Canada, Brazil).
+  const rend=L.svg({padding:1});
+  cmap=L.map('cmapbox',{zoomSnap:.25,scrollWheelZoom:false,worldCopyJump:true,minZoom:1.5,renderer:rend}).fitBounds(ZOOM.World);
   cneedFit=!cmap.getContainer().clientWidth;
   const byC={},byS={};
   CP.schemes.forEach(s=>{(s.geo?.countries||[]).forEach(c=>(byC[c]=byC[c]||[]).push(s));(s.geo?.usStates||[]).forEach(c=>(byS[c]=byS[c]||[]).push(s))});
-  const mk=(data,idx)=>{
-    const lay=L.geoJSON(data,{style:f=>{const l=idx[f.properties.n];return{className:'land'+(l?' cp-lv-'+cpPrimary(l).level:'')}},
+  const bl=[];
+  const mk=(data,idx)=>L.geoJSON(data,{style:f=>{const l=idx[f.properties.n];return{className:'land'+(l?' cp-lv-'+cpPrimary(l).level:''),noClip:true}},
       onEachFeature:(f,l)=>{const list=idx[f.properties.n];if(!list){l.options.interactive=false;return}
         const p=cpPrimary(list);(cpLayers[p.id]=cpLayers[p.id]||[]).push(l);
         list.forEach(s=>{if(s!==p)(cpLayers[s.id]=cpLayers[s.id]||[]).push(l)});
         polyTip(l,cpTip(list),cmap);
-        l.on('mouseover',()=>l.getElement()?.classList.add('hov'));l.on('mouseout',()=>l.getElement()?.classList.remove('hov'));
+        // The highlight is a separate non-interactive clone drawn on top: reordering the hovered path itself (bringToFront) loses mouseout in the browser.
+        let hv=null;
+        l.on('mouseover',()=>{l.getElement()?.classList.add('hov');if(!hv)hv=cpHl([l],'cp-hl-h')});
+        l.on('mouseout',()=>{l.getElement()?.classList.remove('hov');if(hv){hv.remove();hv=null}});
         l.on('click',()=>cpSelect(p.id,false))}}).addTo(cmap);
-    L.geoJSON(data,{filter:f=>idx[f.properties.n]&&cpBorderOf(idx[f.properties.n]),style:f=>({className:'cp-ol '+(cpBorderOf(idx[f.properties.n])==='f'?'cp-ol-f':'cp-ol-p')}),interactive:false}).addTo(cmap);
-    return lay};
   mk(world,byC);if(states)mk(states,byS);
+  // Outlines: one merged outer perimeter per scheme (data/cp-borders.geo.json); a scheme missing from that file gets per-country outlines.
+  const have=new Set((borders?.features||[]).map(f=>f.properties.id)),feats=[...(borders?.features||[])];
+  CP.schemes.filter(s=>s.borderStatus!=='none'&&!have.has(s.id)).forEach(s=>{
+    const b=['in_force','scheduled'].includes(s.borderStatus)?'f':'p';
+    [[world,s.geo?.countries],[states,s.geo?.usStates]].forEach(([d,n])=>(d?.features||[]).filter(f=>(n||[]).includes(f.properties.n)).forEach(f=>feats.push({type:'Feature',properties:{id:s.id,b},geometry:f.geometry})))});
+  [['cp-ol cp-ol-halo',()=>1],['',f=>f.properties.b]].forEach(([cls,k],i)=>{
+    const sel=i?x=>x:()=>true;
+    ['f','p'].forEach(b=>{const fs=feats.filter(f=>f.properties.b===b);if(!fs.length)return;
+      bl.push(L.geoJSON({type:'FeatureCollection',features:fs},{style:()=>({className:i?'cp-ol cp-ol-'+b:'cp-ol cp-ol-halo'}),interactive:false}).addTo(cmap))})});
+  // Diagonal hatch used for "In preparation" (colours come from CSS variables, so it follows light / dark).
+  rend._container.insertAdjacentHTML('afterbegin','<defs><pattern id="cp-hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" style="fill:var(--land)"/><rect width="2.4" height="6" style="fill:var(--lv-prep-line)"/></pattern></defs>');
   cmap.attributionControl.addAttribution('Borders: Natural Earth');
   wheelZoom(cmap);
 }
 function cpLegend(){
   $('#cpleg').innerHTML=LVK.slice().reverse().map(l=>`<div class="r"><i class="sw ${l}"></i><div><b>${esc(CP.levels[l].label)}</b> <span>${esc(CP.levels[l].desc)}</span></div></div>`).join('')
    +`<div class="r"><i class="sw"></i><div><b>No scheme found</b> <span>No cement-covering scheme identified, or country not screened.</span></div></div>`
-   +`<div class="r"><i class="sw of"></i><div><b>Thick orange outline</b> <span>Border carbon measure in force or scheduled.</span></div></div>`
+   +`<div class="r"><i class="sw of"></i><div><b>Solid orange outline</b> <span>Border carbon measure in force or scheduled.</span></div></div>`
    +`<div class="r"><i class="sw op"></i><div><b>Dashed orange outline</b> <span>Border measure proposed (recommended or under official evaluation, not enacted).</span></div></div>`
    +`<p class="small mute" style="margin:6px 0 0;max-width:80ch">${esc(CP.levelNote||'')} The highest level wins where two schemes overlap. Hover for the basics, click for the full record. Ctrl + scroll zooms the map.</p>`;
 }
@@ -553,11 +575,11 @@ function cpRows(){
   const rows=CP.schemes.filter(s=>(!fl||s.level===fl)&&(!fb||s.borderStatus===fb)&&(!fs||s.status===fs)&&(!q||JSON.stringify([s.name,s.jurisdiction,s.type,s.support,s.border,s.priceNote]).toLowerCase().includes(q)));
   return rows.sort((a,b)=>cpSortK==='jur'?a.jurisdiction.localeCompare(b.jurisdiction,'en')*cpSortD:((LVR[a.level]-LVR[b.level])*cpSortD||a.jurisdiction.localeCompare(b.jurisdiction,'en')));
 }
-const CPCOLS=[['Jurisdiction','jur','k-jur',true],['Scheme','name','k-name'],['Type','type','k-type'],['Status / start','status','k-status'],['Cement','cement','k-cement'],['Level','level','k-level',true],['Support mechanisms','support','k-support'],['Border protection','border','k-border'],['Key dates','dates','k-dates'],['Sources','src','k-src']];
+const CPCOLS=[['Jurisdiction','jur','k-jur',true],['Scheme','name','k-name'],['Level','level','k-level',true],['Status / start','status','k-status'],['Cement','cement','k-cement'],['Border','border','k-border'],['Price note','price','k-price']];
 function cpTable(){
   const rows=cpRows();
   $('#cptbl thead tr').innerHTML=CPCOLS.map(([h,k,c,srt])=>`<th class="${c}${srt?'':' ns'}" ${srt?`data-k="${k}"`:''} ${srt&&k===cpSortK?`aria-sort="${cpSortD>0?'ascending':'descending'}"`:''}>${h}</th>`).join('');
-  $('#cptbl tbody').innerHTML=rows.map(s=>`<tr class="click" data-id="${esc(s.id)}"><td class="k-jur">${esc(s.jurisdiction)}</td><td class="k-name"><b>${esc(s.name)}</b>${s.needsVerification?' <span class="tv">to verify</span>':''}${s.priceNote?`<div class="small mute">${esc(s.priceNote)}</div>`:''}</td><td class="k-type">${esc(s.type)}</td><td class="k-status">${esc(startTxt(s))}</td><td class="k-cement">${esc(CPCEM[s.cement]||s.cement)}</td><td class="k-level">${lvChip(s.level)}</td><td class="k-support">${esc(s.support||'')}</td><td class="k-border"><b>${esc(CPBD[s.borderStatus])}</b>${s.borderStatus==='none'?'':'. '+esc(s.border||'')}</td><td class="k-dates"><ul>${[...s.keyDates].sort((a,b)=>cpKey(a.d).localeCompare(cpKey(b.d))).map(k=>`<li class="${cpFut(k.d)?'fut':''}"><b>${esc(k.d)}</b> ${esc(k.t)}</li>`).join('')}</ul></td><td class="k-src srcn">${s.sources.map((x,i)=>`<a href="${esc(x.u)}" rel="noopener" title="${esc(x.t)}" aria-label="Source ${i+1}: ${esc(x.t)}">${i+1}</a>`).join('')}</td></tr>`).join('');
+  $('#cptbl tbody').innerHTML=rows.map(s=>`<tr class="click${s.id===cSelId?' sel':''}" data-id="${esc(s.id)}" tabindex="0"><td class="k-jur">${esc(s.jurisdiction)}</td><td class="k-name"><b>${esc(s.name)}</b>${s.needsVerification?' <span class="tv">to verify</span>':''}<span class="sub small mute">${esc(startTxt(s))}</span></td><td class="k-level">${lvChip(s.level)}</td><td class="k-status">${esc(startTxt(s))}</td><td class="k-cement">${esc(CPCEM[s.cement]||s.cement)}</td><td class="k-border">${esc(CPBD[s.borderStatus])}</td><td class="k-price"><span class="clamp2" title="${esc(s.priceNote||'')}">${esc(s.priceNote||'–')}</span></td></tr>`).join('');
   $('#cpcnt').textContent=`${rows.length} of ${CP.schemes.length} schemes`;
 }
 function cpTimeline(){
@@ -568,16 +590,17 @@ function cpTimeline(){
   $('#cptl').innerHTML=h;
 }
 function cpFix(){cmap.invalidateSize();const el=cmap.getContainer();if(cneedFit&&el.clientWidth){cneedFit=false;const b=document.querySelector('#czoomseg [aria-pressed=true]');cmap.fitBounds(ZOOM[b?b.dataset.z:'World'],{animate:false})}}
-function carbon(world,states){
+function carbon(world,states,borders){
   if(!CP){$('#v-carbon .wrap').insertAdjacentHTML('beforeend','<p class="mute">Could not load the carbon pricing data.</p>');return}
   $('#cpupd').textContent=new Date(CP.updated+'T12:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'});
-  cpMap(world,states);cpLegend();cpDetail();
+  cpMap(world,states,borders);cpLegend();cpDetail();
   LVK.forEach(l=>$('#cplv').insertAdjacentHTML('beforeend',`<option value="${l}">${esc(CP.levels[l].label)}</option>`));
   Object.entries(CPBD).forEach(([k,v])=>$('#cpbd').insertAdjacentHTML('beforeend',`<option value="${k}">${esc(v)}</option>`));
   Object.entries(CPST).forEach(([k,v])=>$('#cpst').insertAdjacentHTML('beforeend',`<option value="${k}">${esc(v)}</option>`));
   ['#cpq','#cplv','#cpbd','#cpst'].forEach(s=>$(s).addEventListener('input',cpTable));
   $('#cptbl thead').addEventListener('click',e=>{const k=e.target.closest('th')?.dataset.k;if(!k)return;cpSortD=k===cpSortK?-cpSortD:(k==='jur'?1:-1);cpSortK=k;cpTable()});
-  $('#cptbl tbody').addEventListener('click',e=>{if(e.target.closest('a'))return;const r=e.target.closest('tr');if(r)cpSelect(r.dataset.id,true)});
+  $('#cptbl tbody').addEventListener('click',e=>{const r=e.target.closest('tr');if(r)cpSelect(r.dataset.id,true)});
+  $('#cptbl tbody').addEventListener('keydown',e=>{if(e.key!=='Enter'&&e.key!==' ')return;const r=e.target.closest('tr');if(r){e.preventDefault();cpSelect(r.dataset.id,true)}});
   $('#cptl').addEventListener('click',e=>{const b=e.target.closest('button');if(b)cpSelect(b.dataset.id,true)});
   $('#cpdetail').addEventListener('click',e=>{if(e.target.closest('.back'))return cpSelect(null);const b=e.target.closest('.plist button');if(b)cpSelect(b.dataset.id,true)});
   $('#czoomseg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;document.querySelectorAll('#czoomseg button').forEach(x=>x.setAttribute('aria-pressed',x===b));cmap.fitBounds(ZOOM[b.dataset.z])});
@@ -627,7 +650,7 @@ function fixMap(){map.invalidateSize();const el=map.getContainer();if(needFit&&e
 addEventListener('hashchange',route);route();
 function openP(id){location.hash='map';const p=P.find(x=>x.id===id);if(!p)return;if(!show(p)){src='all';offSt.clear();syncLegend();document.querySelectorAll('#srcseg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s==='all'));applySrc()}setTimeout(()=>{map.invalidateSize();map.setView([p.lat,p.lon],6);detail(p);markers[id].openTooltip()},30)}
 
-Promise.all(['data/projects.json','data/world.geo.json'].map(u=>fetch(u).then(r=>r.json())).concat(['data/carbon_pricing.json','data/us-states.geo.json'].map(u=>fetch(u).then(r=>r.ok?r.json():null).catch(()=>null)))).then(([d,world,cp,states])=>{
+Promise.all(['data/projects.json','data/world.geo.json'].map(u=>fetch(u).then(r=>r.json())).concat(['data/carbon_pricing.json','data/us-states.geo.json','data/cp-borders.geo.json'].map(u=>fetch(u).then(r=>r.ok?r.json():null).catch(()=>null)))).then(([d,world,cp,states,borders])=>{
   D=d;CP=cp;P=d.projects;d.hubs.forEach(h=>H[h.id]=h);
   $('#stamp').textContent=`Data as of ${new Date(d.updated+'T12:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'})}`;
   drawMap(world);plist();outlook();$('#cchart').addEventListener('click',e=>{const r=e.target.closest('rect[data-s]'),l=e.target.closest('[data-yr]');if(r)cSel={y:+r.dataset.y,st:r.dataset.s};else if(l)cSel={y:+l.dataset.yr,st:null};else return;outlook()});$('#cdetail').addEventListener('click',e=>{const b=e.target.closest('.plist button');if(b)openP(b.dataset.id)});$('#cseg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cKey=b.dataset.o;document.querySelectorAll('#cseg button').forEach(x=>x.setAttribute('aria-pressed',x===b));outlook()});
@@ -648,7 +671,7 @@ Promise.all(['data/projects.json','data/world.geo.json'].map(u=>fetch(u).then(r=
   const nv=P.filter(isVague).length;
   const setV=v=>{hideVague=v;['#hidev','#hidev2'].forEach(s=>{$(s).setAttribute('aria-pressed',v);$(s).textContent=(v?'Show':'Hide')+` vague projects (${nv})`});applySrc();table()};
   ['#hidev','#hidev2'].forEach(s=>$(s).addEventListener('click',()=>setV(!hideVague)));setV(false);
-  table();timeline();feed();try{carbon(world,states)}catch(err){console.error('carbon tab',err)}review();route();
+  table();timeline();feed();try{carbon(world,states,borders)}catch(err){console.error('carbon tab',err)}review();route();
 }).catch(err=>{$('#stamp').textContent='Could not load data: '+err.message});
 }
 </script>

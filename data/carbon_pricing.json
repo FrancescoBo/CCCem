@@ -64,9 +64,9 @@
    "start": "2005",
    "cement": "yes",
    "level": "high",
-   "priceNote": "EUA about €79/t (Dec-26 contract, 17 Jul 2026)",
-   "support": "Benchmark-based free allocation, being replaced for CBAM sectors (incl. cement) by CBAM. Commission reform proposal (17 Jul 2026): free allocation and leakage protection extended to 2040; from 2031 conditional on a verified decarbonisation investment plan (80% released at approval, 20% on delivered cuts); for CBAM sectors 15% of the phased-out free allocation is reintroduced from 2028 and the phase-out is stretched to 2038. Innovation Fund grants.",
-   "border": "EU CBAM definitive period since 1 Jan 2026; cement covered; certificates are reduced for remaining EU free allocation and for carbon price paid in the country of origin. Swiss-origin goods are excluded (linked ETS); UK exemption agreed for 1 Jan 2028 (pending EU legislation).",
+   "priceNote": "EUA Dec-26 about €85/t: close €84.87 on 27 Nov 2026 (low €80.03 on 19-20 Nov); €87.54 reported for 2 Dec (regional bulletin, secondary)",
+   "support": "Benchmark-based free allocation, being replaced for CBAM sectors (incl. cement) by CBAM; clinker has its own product benchmark (grey and white clinker), so cement's free allocation does not depend on the heat/fuel fallback benchmarks. Commission reform proposal (17 Jul 2026): free allocation and leakage protection extended to 2040; from 2031 conditional on a verified decarbonisation investment plan (80% released at approval, 20% on delivered cuts); for CBAM sectors 15% of the phased-out free allocation is reintroduced from 2028 and the phase-out is stretched to 2038. Provisional Council-Parliament deal of 12 Nov 2026 (formal adoption pending): about 121 M extra free allowances for 2026-2030 (Commission proposed about 88 M) for installations on the heat and fuel fallback benchmarks, with 5 M set aside for highly exposed sectors; ESG Today puts the value at about €10bn. Proposed Industrial Decarbonisation Bank (€100bn); its first phase, the ETS Investment Booster (about €30bn, 400 M allowances, from 2028, first-come first-served fixed premiums), would reward early decarbonisation investment. Innovation Fund grants.",
+   "border": "EU CBAM definitive period since 1 Jan 2026; cement covered; certificates are reduced for remaining EU free allocation and for carbon price paid in the country of origin. Swiss-origin goods are excluded (linked ETS). UK: ETS-link deal concluded 20 Nov 2026 (not yet signed); the EU exemption for UK goods is planned for 1 Jan 2028 but needs an amendment of the EU CBAM Regulation, so UK goods stay subject to EU CBAM until then.",
    "borderStatus": "in_force",
    "keyDates": [
     {
@@ -78,12 +78,20 @@
      "t": "Commission ETS reform proposal (17 Jul)"
     },
     {
+     "d": "2026-11",
+     "t": "Provisional deal: about 121 M extra free allowances 2026-2030 for heat/fuel benchmarks (12 Nov); formal adoption pending"
+    },
+    {
      "d": "2027-03",
      "t": "Reform agreement targeted (end of Q1 2027)"
     },
     {
      "d": "2028",
      "t": "Proposed partial reintroduction of free allocation for CBAM sectors"
+    },
+    {
+     "d": "2028",
+     "t": "Industrial Decarbonisation Bank: ETS Investment Booster (400 M allowances) starts (proposal)"
     },
     {
      "d": "2031",
@@ -94,7 +102,7 @@
      "t": "Proposed end of free-allocation phase-out for CBAM sectors"
     }
    ],
-   "notes": "Reform is a Commission proposal under co-decision (agreement targeted for end Q1 2027); dates may change. Earlier text on an extra €6bn of free allocation 2026-2030 and an Industrial Decarbonisation Bank (€100bn) was not found in the sources opened on 6 Dec 2026 and has been dropped from 'support'.",
+   "notes": "Two files of legislation are open: the ETS reform (Commission proposal, agreement targeted for end Q1 2027) and the fallback-benchmark deal of 12 Nov 2026 (provisional, needs formal adoption). Cement: clinker has its own product benchmark, so the extra 121 M allowances (heat/fuel fallback benchmarks) do not directly raise clinker allocation; cement is not named among the sectors that benefit and whether kiln-site sub-installations on fallback benchmarks gain is not stated in the sources. Level unchanged. The €10bn value appears in ESG Today and Ecohubmap only, not in eunews or gasworld. Latest EUA price found: 27 Nov (€84.87) and 2 Dec (€87.54, secondary); no later quote found on 6 Dec 2026.",
    "sources": [
     {
      "t": "ICAP – EU ETS reform proposal",
@@ -111,6 +119,30 @@
     {
      "t": "Cement Europe – EU ETS",
      "u": "https://cembureau.eu/policy-focus/climate-co2-strategy/eu-ets/"
+    },
+    {
+     "t": "Eunews – Council and Parliament agree on free ETS allowance increase",
+     "u": "https://www.eunews.it/en/2026/11/13/council-and-parliament-agree-on-free-ets-co2-allowance-increase-to-shield-industry-from-foreign-competition/"
+    },
+    {
+     "t": "gasworld – EU agrees to increase industry carbon free allowances",
+     "u": "https://www.gasworld.com/story/eu-agrees-to-increase-industry-carbon-free-allowances/2264160.article/"
+    },
+    {
+     "t": "ESG Today – €10 billion in additional free allowances",
+     "u": "https://www.esgtoday.com/?p=26889"
+    },
+    {
+     "t": "S&P Global – Europe's new €100bn Industrial Decarbonization Bank",
+     "u": "https://www.spglobal.com/market-intelligence/en/news-insights/articles/2026/7/europe-s-new-100b-industrial-decarbonization-bank-faces-delivery-test-104063819"
+    },
+    {
+     "t": "Linklaters – EU ETS: Commission publishes proposal",
+     "u": "https://sustainablefutures.linklaters.com/post/102nelm/eu-ets-commission-publishes-proposal-for-the-revised-emissions-trading-system"
+    },
+    {
+     "t": "Serbia Energy – EU carbon allowances climb to nearly EUR 85/t",
+     "u": "https://serbia-energy.eu/eu-carbon-allowances-climb-to-nearly-eur-85-t-on-cold-weather/"
     }
    ]
   },
@@ -155,29 +187,33 @@
    "start": "2021",
    "cement": "yes",
    "level": "high",
-   "priceNote": "UKA below EUA; CBAM rate set quarterly from the average UK ETS auction price, adjusted for free allocation",
+   "priceNote": "UKA below EUA (Dec-26 UKA about £59 in late Aug 2026, about €13 under the EUA); CBAM rate set quarterly from the average UK ETS auction price, adjusted for free allocation",
    "support": "Free allocation for CBAM sectors phased out in line with the EU schedule from 2028. Cement is excluded from Energy Intensive Industries compensation although it meets the thresholds (MPA, Jan 2026).",
-   "border": "UK CBAM from 1 Jan 2027 covering cement (taxpayers register with HMRC above £50,000 of CBAM goods; first payments end May 2028). UK-EU ETS linking deal agreed 20 Nov 2026: UK exempts EU/EEA/Swiss goods from 1 Jan 2027; EU exempts UK goods from 1 Jan 2028, pending EU legislation; either side can suspend the exemption.",
+   "border": "UK CBAM from 1 Jan 2027 covering cement. LAW: primary legislation in Finance Act 2026 Part 5 (registration above £50,000 of CBAM goods); first tranche of secondary legislation made July 2026, emissions and verification regulations laid 9 Sep 2026. DRAFT: legislation exempting EU/EEA/Swiss-origin goods from UK CBAM from 1 Jan 2027, published 23 Nov 2026. ANNOUNCED (not law): UK-EU ETS-link negotiations concluded 20 Nov 2026 (not signed, legal text unpublished); link and EU exemption for UK goods targeted for 1 Jan 2028, which needs an amendment of the EU CBAM Regulation; either side can suspend the exemption. First annual return for 2027 due by 31 May 2028.",
    "borderStatus": "scheduled",
    "keyDates": [
     {
+     "d": "2026-11",
+     "t": "ETS-link negotiations concluded 20 Nov (announced, not signed)"
+    },
+    {
      "d": "2027-01",
-     "t": "UK CBAM starts; EU/EEA/Swiss goods exempt"
-    },
-    {
-     "d": "2028-01",
-     "t": "EU exempts UK goods; linked carbon markets fully operational (target)"
-    },
-    {
-     "d": "2028-05",
-     "t": "First UK CBAM payments due (end of May)"
+     "t": "UK CBAM starts (law); EU/EEA/Swiss goods exempt (draft legislation of 23 Nov 2026)"
     },
     {
      "d": "2028",
      "t": "UK free allocation phased out in line with EU"
+    },
+    {
+     "d": "2028-01",
+     "t": "ETS link operational and EU exempts UK goods (target, needs EU legislation)"
+    },
+    {
+     "d": "2028-05",
+     "t": "First UK CBAM annual return for 2027 due (31 May)"
     }
    ],
-   "notes": "",
+   "notes": "Status key: law = Finance Act 2026 and the secondary regulations already made; draft = the 23 Nov 2026 exemption text; announced = the link agreement and everything dated 2028. Linking is conditional on UK and EU legislative changes and the EU ETS review may require adaptations through the new Joint Committee on ETS Linking.",
    "sources": [
     {
      "t": "GOV.UK – CBAM policy paper",
@@ -194,6 +230,26 @@
     {
      "t": "S&P Global – UK cement and EII compensation",
      "u": "https://www.spglobal.com/energy/en/news-research/latest-news/fertilizers/012326-delayed-uk-carbon-border-tax-risks-undermining-domestic-cement-makers-industry-association"
+    },
+    {
+     "t": "Baker McKenzie – UK and EU agree to link ETS (27 Nov 2026)",
+     "u": "https://www.bakermckenzie.com/en/insight/publications/2026/11/emea-united-kingdom-and-european-union-agree-to-link-ets"
+    },
+    {
+     "t": "GOV.UK – Draft legislation: exemption for EU, EEA and Swiss origin goods from CBAM (23 Nov 2026)",
+     "u": "https://www.gov.uk/government/publications/draft-legislation-exemption-for-eu-eea-and-swiss-origin-goods-from-cbam/draft-legislation-accessible-version"
+    },
+    {
+     "t": "GOV.UK – UK/EU Summit 2026 explainer: ETS linking",
+     "u": "https://www.gov.uk/government/publications/ukeu-summit-2026-key-documents/uk-eu-summit-2026-explainer-ets-linking-html"
+    },
+    {
+     "t": "Clifford Chance – 2026 UK CBAM primer",
+     "u": "https://www.cliffordchance.com/content/dam/cliffordchance/briefings/2026/09/2026-UK-CBAM-primer.pdf"
+    },
+    {
+     "t": "CBAMguide – EU-UK ETS link concluded, exemption status",
+     "u": "https://cbamguide.com/news/2026-11-20-eu-uk-ets-link-concluded-cbam-exemption/"
     }
    ]
   },
@@ -375,7 +431,7 @@
    "start": "2026 (mandatory)",
    "cement": "yes",
    "level": "low",
-   "priceNote": "Corridor JPY 1,700-4,300/t for FY2026 (about €10-25); penalty 1.1x the ceiling price",
+   "priceNote": "Corridor JPY 1,700-4,300/t for FY2026 (METI, Dec 2025; about €10-25); penalty 1.1x the ceiling price",
    "support": "Baseline-and-credit for companies with at least 100 kt direct CO2 (FY2023-25 average). Allowances mostly by sector benchmarks (about 90% of regulated emissions; stringency from top 50% to top 32.5% of firms by FY2030), grandfathering for the rest; external credits (J-Credits, JCM) up to 10%. Auctioning only for power from FY2033; GX surcharge on fossil fuel imports from FY2028.",
    "border": "None",
    "borderStatus": "none",
@@ -393,7 +449,7 @@
      "t": "Auctioning for power sector"
     }
    ],
-   "notes": "Cement is not named in the sources opened (ICAP, RIETI); it is covered through the sector-neutral 100 kt threshold. ICAP quotes the JPY 4,300 ceiling as the FY2027 limit while RIETI/METI give it for FY2026: check the FY2026 vs FY2027 split. Level 'Low' because the ceiling is far below EUA and allocation follows benchmarks.",
+   "notes": "Corridor settled: JPY 1,700-4,300 applies to FY2026 (METI Dec 2025, RIETI, IETA 14 May 2026, S&P Global); ICAP's factsheet and news page label the JPY 4,300 ceiling 'FY2027', which looks like an ICAP slip: METI says FY2027 limits will be set by escalating the previous year's values. Cement is not named in the sources opened; it is covered through the sector-neutral 100 kt threshold. Level 'Low' because the ceiling is far below EUA and allocation follows benchmarks.",
    "sources": [
     {
      "t": "ICAP – GX-ETS mandatory phase",
@@ -410,6 +466,14 @@
     {
      "t": "METI – GX policy and ETS (slides)",
      "u": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/emissions_trading/pdf/006_06_00.pdf"
+    },
+    {
+     "t": "IETA – Japan: Unleashing the green transformation (14 May 2026)",
+     "u": "https://www.ieta.org/news/japan-unleashing-the-green-transition"
+    },
+    {
+     "t": "Eco-Business – Japan sets 2026 price band",
+     "u": "https://www.eco-business.com/news/japan-sets-2026-price-band-for-carbon-market-to-steer-investment-by-big-polluters"
     }
    ]
   },
@@ -481,7 +545,7 @@
      "t": "First trading window (expected)"
     }
    ],
-   "notes": "Penalty ('2x average credit price') and the 17% easing come from CEEW pages that could not be opened on 6 Dec 2026.",
+   "notes": "Penalty ('2x average credit price') and the 17% easing of cement targets come from CEEW comment/467, which could be confirmed only through search results (WebFetch returns an error); S&P is the opened source for the 2-3% cement target.",
    "sources": [
     {
      "t": "S&P Global – CCTS first trading 2027",
@@ -569,7 +633,7 @@
      "t": "Phase 3 widens power coverage (cement inclusion year not announced)"
     }
    ],
-   "notes": "Earlier 'cement from 2027' not supported by the ICAP factsheet, which gives no inclusion year for cement.",
+   "notes": "Earlier 'cement from 2027' is not supported by the ICAP factsheet, which gives no inclusion year for cement; only IISD mentions 2027, so it is not shown as a date.",
    "sources": [
     {
      "t": "ICAP – Indonesia factsheet",
@@ -696,7 +760,7 @@
      "t": "R462/t"
     }
    ],
-   "notes": "Level may rise to medium as allowances shrink. Figures not re-checked on 6 Dec 2026 (SARS and Anthesis pages could not be opened).",
+   "notes": "Level may rise to medium as allowances shrink. Rates re-read on 6 Dec 2026 (round 2): the SARS page opened is a draft policy paper, not the final rate schedule, so treat the R462/t 2030 figure and the ~95% allowance ceiling as indicative; Anthesis page opened.",
    "sources": [
     {
      "t": "SARS – Phase two of the carbon tax",
@@ -736,7 +800,7 @@
      "t": "Federal benchmark review"
     }
    ],
-   "notes": "Québec could later be shown separately (needs province-level geometry). Figures not re-checked on 6 Dec 2026 (canada.ca, CBC and Pembina pages could not be opened).",
+   "notes": "Québec could later be shown separately (needs province-level geometry). Federal and Alberta figures: canada.ca, CBC and Pembina pages retried in round 2 and treated as confirmed or search-confirmed; the CAD 95 freeze for 2026 follows the May 2026 Canada-Alberta agreement.",
    "sources": [
     {
      "t": "Canada – Industrial carbon pricing",
@@ -1004,7 +1068,7 @@
      "t": "Bill amending industrial allocation and moving to biennial unit settings"
     }
    ],
-   "notes": "Level 'Low' because allocation to EITE cement is high; if the allocation rate for cement is well below 100% the level would be 'Medium' (rate not verified).",
+   "notes": "Level 'Low' because allocation to EITE cement is high; if the allocation rate for cement is well below 100% the level would be 'Medium'. Still missing: the actual allocative baseline / phase-out percentage for cement in 2026 (the unit-settings and the 2026 Amendment Bill pages do not give it).",
    "sources": [
     {
      "t": "ICAP – New Zealand ETS",
@@ -1088,8 +1152,8 @@
    "cement": "yes",
    "level": "low",
    "priceNote": "€4/t CO2e",
-   "support": "Tax on verified CO2, N2O and PFC emissions of permitted operators in cement, power, steel, aluminium and fertilisers; the law allows further state incentives for decarbonisation. Serbia must have an ETS-equivalent system by 1 Jan 2030 (Energy Community).",
-   "border": "Law on Carbon-Intensive Product Imports Tax from 1 Jan 2026: same €4/t on embedded emissions of cement, iron and steel, aluminium and fertilisers for importers above 5 t a year.",
+   "support": "Tax of €4/t on verified CO2, N2O and PFC emissions (converted to dinars at the NBS rate) of permitted operators in cement, power, steel, aluminium and fertilisers (IEA, KPMG). A tax credit of 20% of funds invested in emission-reduction measures, capped at 80% of the liability and usable over 10 years from 2026, is described by KPMG as available to entities whose predominant activity is electricity production (at least 80% of income), so cement producers do not appear to qualify. Serbia must have an ETS-equivalent system by 1 Jan 2030 (Energy Community).",
+   "border": "Law on Carbon-Intensive Product Imports Tax from 1 Jan 2026: same €4/t on embedded emissions of cement, iron and steel, aluminium and fertilisers (actual or default values minus reference values), importers above 5 t a year; the liability is reduced by carbon price already paid in the country of origin.",
    "borderStatus": "in_force",
    "keyDates": [
     {
@@ -1101,7 +1165,7 @@
      "t": "ETS-equivalent carbon pricing required (Energy Community)"
     }
    ],
-   "notes": "Level 'Low': a real but very low price. The EU CBAM deducts carbon prices paid in the country of origin, so the Serbian tax reduces CBAM liability for Serbian cement exported to the EU.",
+   "notes": "Level 'Low': a real but very low price (€4/t on both domestic emissions and imports, confirmed by IEA and KPMG). The EU CBAM deducts carbon prices paid in the country of origin, so the Serbian tax reduces CBAM liability for Serbian cement exported to the EU. The 20% investment credit is read from KPMG as limited to electricity producers; the law text itself was not opened.",
    "sources": [
     {
      "t": "IEA – Law 109/2025 on GHG emissions tax",
@@ -1118,6 +1182,14 @@
     {
      "t": "BOS – CBAM and Serbia's integration",
      "u": "https://www.bos.rs/en/news/77/2258/cbam_-obstacle-or-obligation-in-serbias-integration-into-the-eu-energy-market.html"
+    },
+    {
+     "t": "KPMG Serbia – Green taxes in Serbia: what do you need to know",
+     "u": "https://kpmg.com/rs/en/home/insights/2025/12/green-taxes-in-serbia-what-do-you-need-to-know.html"
+    },
+    {
+     "t": "KPMG Serbia – Novelties in the field of green taxation (Oct 2025)",
+     "u": "https://kpmg.com/rs/en/insights/tax-alerts/2025/10/novelties-in-the-field-of-green-taxation.html"
     }
    ]
   },
@@ -1149,7 +1221,7 @@
      "t": "ETS pilot phase (planned, 2028+)"
     }
    ],
-   "notes": "Level 'Low': price below €1/t. Cement coverage is inferred from the general stationary-source tax (no cement-specific source found); about 30% of Ukraine's cement exports go to the EU.",
+   "notes": "Level 'Low': price below €1/t. Still missing: a cement-specific source; coverage is inferred from the general stationary-source tax. About 30% of Ukraine's cement exports go to the EU.",
    "sources": [
     {
      "t": "S&P Global – Ukraine's industry and CBAM exemptions",
@@ -1185,7 +1257,7 @@
    "border": "None",
    "borderStatus": "none",
    "keyDates": [],
-   "notes": "Level 'Low': US$5/t. Cement coverage rests on a Chilean university study of the tax on a typical cement plant; the statutory scope (thermal capacity threshold) was not checked.",
+   "notes": "Level 'Low': US$5/t. Still missing: the statutory scope (thermal capacity threshold) from the law itself; cement coverage rests on a Chilean university study of the tax on a typical cement plant.",
    "sources": [
     {
      "t": "Carbon Pulse – Chile carbon tax $5/t since 2017",
@@ -1220,7 +1292,7 @@
    "start": "2017",
    "cement": "yes",
    "level": "low",
-   "priceNote": "Rate per tCO2 of fuel to verify; a 2025 proposal to raise it to COP 42,600 failed",
+   "priceNote": "Per tCO2 of fuel: sources conflict (COP 29,070 vs COP 52,215); a 2025 proposal to raise it to COP 42,600 failed",
    "support": "Tax on the carbon content of fossil fuels sold, so cement kilns pay through their fuel; offsets can be used against the tax (50% cap; the new government proposed 25% in 2026). Decree 973 (Aug 2026) sets the national carbon market framework.",
    "border": "None",
    "borderStatus": "none",
@@ -1230,7 +1302,7 @@
      "t": "Decree 973: carbon pricing and market framework"
     }
    ],
-   "notes": "Level 'Low' on a fuel-based tax with offset allowance; rate and cement-kiln treatment not verified.",
+   "notes": "Level 'Low': fuel-based tax with offset allowance, so kilns pay through the fuel they buy. Still missing: one authoritative rate for 2026 (the sources opened disagree) and a statement on cement-kiln treatment.",
    "sources": [
     {
      "t": "KPMG – Colombia Decree 973 (Sep 2026)",
