@@ -67,7 +67,8 @@ nav.tabs a[aria-current=page]{color:var(--ink);border-color:var(--ink)}
 .pt.sel{stroke:var(--ink);stroke-width:3}
 .hubi{width:10px;height:10px;background:var(--bg);border:2px solid var(--mute);transform:rotate(45deg)}
 .leaflet-tooltip{background:var(--bg);color:var(--ink);border:1px solid var(--line);box-shadow:0 6px 20px rgba(0,0,0,.18);border-radius:4px;padding:10px 12px;font-size:13px;line-height:1.4;white-space:normal;width:280px}
-.leaflet-tooltip-top:before{border-top-color:var(--bg)}
+.leaflet-tooltip-top:before{border-top-color:var(--bg)}.leaflet-tooltip-bottom:before{border-bottom-color:var(--bg)}.leaflet-tooltip-left:before{border-left-color:var(--bg)}.leaflet-tooltip-right:before{border-right-color:var(--bg)}
+.leaflet-tooltip-top:before,.leaflet-tooltip-bottom:before{margin-left:calc(-6px + var(--ax,0px))}.leaflet-tooltip-left:before,.leaflet-tooltip-right:before{margin-top:calc(-6px + var(--ay,0px))}
 .tt b{font-size:15px}.tt dl{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;margin:6px 0 0}.tt dt{color:var(--mute)}.tt dd{margin:0}
 .leaflet-control-zoom a{background:var(--bg);color:var(--ink);border-color:var(--line)}
 .leaflet-control-attribution{background:color-mix(in srgb,var(--bg) 80%,transparent)!important;color:var(--mute)!important}
@@ -281,17 +282,40 @@ function kpis(){
 }
 
 const ZOOM={World:[[-45,-130],[65,150]],Europe:[[36,-10],[62,30]],'North America':[[28,-125],[56,-75]],Asia:[[5,65],[45,125]],Oceania:[[-47,112],[-9,179]]};
+// Tooltips: choose top / bottom / left / right (and shift along the edge) so the box stays inside the map container.
+function tipSize(html){const e=document.createElement('div');e.className='leaflet-tooltip';e.style.cssText='visibility:hidden;left:0;top:0;opacity:0';e.innerHTML=html;map.getContainer().appendChild(e);const r={w:e.offsetWidth||280,h:e.offsetHeight||300};e.remove();return r}
+function tipPlace(m,html,gap){
+  const t=m.getTooltip();if(!t)return;
+  const {w,h}=tipSize(html),W=map.getSize().x,H=map.getSize().y-20,M=6,g=gap+8,pt=map.latLngToContainerPoint(m.getLatLng());
+  const fitR=pt.x+g+w<=W-M,fitL=pt.x-g-w>=M,fitT=pt.y-g-h>=M,fitB=pt.y+g+h<=H-M;
+  const needSide=pt.x-w/2<M||pt.x+w/2>W-M;
+  let dir;
+  if(needSide)dir=fitR?'right':fitL?'left':null;
+  if(!dir)dir=fitT&&!needSide?'top':fitB&&!needSide?'bottom':null;
+  if(!dir)dir=fitR?'right':fitL?'left':fitT?'top':fitB?'bottom':(pt.x<W/2?'right':'left');
+  let ox=0,oy=0;
+  if(dir==='top'||dir==='bottom'){oy=dir==='top'?-g:g;const lo=M-(pt.x-w/2),hi=(W-M)-(pt.x+w/2);ox=hi<lo?lo:Math.min(Math.max(0,lo),hi)}
+  else{ox=dir==='right'?g:-g;const lo=M-(pt.y-h/2),hi=(H-M)-(pt.y+h/2);oy=hi<lo?lo:Math.min(Math.max(0,lo),hi)}
+  t.options.direction=dir;t.options.offset=L.point(ox,oy);
+  const side=dir==='left'||dir==='right';
+  m._tipArrow=side?['',Math.max(-h/2+12,Math.min(h/2-12,-oy))]:[Math.max(-w/2+12,Math.min(w/2-12,-ox)),''];
+}
+function tipBind(m,html,gap){
+  m.on('mouseover click',()=>tipPlace(m,html,gap));            // registered before bindTooltip, so it runs before the tooltip opens
+  m.bindTooltip(html,{direction:'top',offset:[0,-(gap+8)],opacity:1});
+  m.on('tooltipopen',e=>{const el=e.tooltip.getElement(),a=m._tipArrow||['',''];el.style.setProperty('--ax',(a[0]||0)+'px');el.style.setProperty('--ay',(a[1]||0)+'px')});
+}
 function drawMap(world,eu){
   map=L.map('mapbox',{zoomSnap:.25,scrollWheelZoom:false,worldCopyJump:true,minZoom:1.5}).fitBounds(ZOOM.Europe);
   L.geoJSON(world,{style:{className:'land'},interactive:false}).addTo(map);
   L.geoJSON(eu,{style:{className:'land'},interactive:false}).addTo(map);
   map.attributionControl.addAttribution('Borders: Natural Earth');
   const hubIcon=L.divIcon({className:'',html:'<div class="hubi"></div>',iconSize:[10,10]});
-  D.hubs.forEach(h=>L.marker([h.lat,h.lon],{icon:hubIcon,keyboard:false}).bindTooltip(`<b>${esc(h.name)}</b><br><span class="mute">${esc(h.kind)}</span>`,{direction:'top'}).addTo(map));
+  D.hubs.forEach(h=>{const m=L.marker([h.lat,h.lon],{icon:hubIcon,keyboard:false});tipBind(m,`<b>${esc(h.name)}</b><br><span class="mute">${esc(h.kind)}</span>`,8);m.addTo(map)});
   P.forEach(p=>{const h=p.hub&&H[p.hub];if(h)lines[p.id]=L.polyline([[p.lat,p.lon],[h.lat,h.lon]],{className:'lk',interactive:false}).addTo(map)});
   [...P].sort((a,b)=>(b.capacityMt??.05)-(a.capacityMt??.05)).forEach(p=>{
     const m=L.circleMarker([p.lat,p.lon],{radius:4+10*Math.sqrt(p.capacityMt??.1),className:'pt st-'+p.status+(p.capacityMt==null?' nocap':'')});
-    m.bindTooltip(tip(p),{direction:'top',offset:[0,-6],opacity:1});m.on('click',()=>detail(p));m.addTo(map);markers[p.id]=m;});
+    tipBind(m,tip(p),m.options.radius+4);m.on('click',()=>detail(p));m.addTo(map);markers[p.id]=m;});
   $('#legend').innerHTML=Object.keys(ST).map(s=>`<span><i class="dot c-${s}"></i>${esc(ST[s])} (${P.filter(p=>p.status===s).length})</span>`).join('');
 }
 function applySrc(){P.forEach(p=>{const on=show(p);[markers[p.id],lines[p.id]].forEach(l=>{if(!l)return;on?l.addTo(map):l.remove()})});plist()}
