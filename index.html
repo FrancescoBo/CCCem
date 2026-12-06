@@ -113,7 +113,7 @@ th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px soli
 th{position:sticky;top:0;background:var(--panel);font-size:13px;white-space:nowrap;cursor:pointer;user-select:none;z-index:1}
 th[aria-sort=ascending]::after{content:" ▲"}th[aria-sort=descending]::after{content:" ▼"}
 td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
-#tbl{min-width:2050px}#tbl td{max-width:250px}
+#tbl{width:max-content;min-width:100%}#tbl .c-name{width:200px;min-width:200px}#tbl .c-company{width:230px;min-width:230px}#tbl .c-plant{width:150px;min-width:150px}#tbl .c-country{width:100px;min-width:100px}#tbl .c-status{width:150px;min-width:150px}#tbl .c-scope{width:110px;min-width:110px}#tbl .c-tech{width:230px;min-width:230px}#tbl .c-supplier{width:180px;min-width:180px}#tbl .c-capacityMt{width:90px;min-width:90px}#tbl .c-transport{width:180px;min-width:180px}#tbl .c-fate{width:210px;min-width:210px}#tbl .c-partners{width:250px;min-width:250px}#tbl .c-program{width:230px;min-width:230px}#tbl .c-fundingM{width:320px;min-width:320px}#tbl .c-capexM{width:300px;min-width:300px}#tbl .c-opCurrent{width:150px;min-width:150px}#tbl .c-official{width:180px;min-width:180px}#tbl .c-sources{width:340px;min-width:340px}
 .tw{max-height:75vh;overflow:auto;border:1px solid var(--line)}
 tr.click{cursor:pointer}tr.click:hover{background:var(--panel)}
 .src a{display:block;font-size:12px}.slip{font-weight:700;color:var(--s-paused)}
@@ -341,8 +341,8 @@ function table(){
   const q=$('#q').value.trim().toLowerCase(),fs=$('#fs').value,fr=$('#fr').value,fp=$('#fp').value;
   const rows=P.filter(p=>!(hideVague&&isVague(p))&&(!fs||p.status===fs)&&(!fr||p.region===fr)&&(!fp||p.scope.includes(fp))&&(!q||JSON.stringify([p.name,p.company,p.plant,p.tech,p.supplier,p.partners,p.fate,p.program]).toLowerCase().includes(q)))
    .sort((a,b)=>{if(sortK==='status'){const SO=Object.keys(ST);return(SO.indexOf(a.status)-SO.indexOf(b.status))*sortD||(b.capacityMt??0)-(a.capacityMt??0)}const x=a[sortK],y=b[sortK];if(x==null)return 1;if(y==null)return -1;return(typeof x==='number'?x-y:String(x).localeCompare(String(y),'en'))*sortD});
-  $('#tbl thead tr').innerHTML=COLS.map(([h,k])=>`<th data-k="${k}" ${k===sortK?`aria-sort="${sortD>0?'ascending':'descending'}"`:''}>${h}</th>`).join('');
-  $('#tbl tbody').innerHTML=rows.map(p=>`<tr class="click" data-id="${esc(p.id)}">${COLS.map(c=>`<td class="${c[3]||''}">${c[2](p)}</td>`).join('')}</tr>`).join('');
+  $('#tbl thead tr').innerHTML=COLS.map(([h,k])=>`<th class="c-${k}" data-k="${k}" ${k===sortK?`aria-sort="${sortD>0?'ascending':'descending'}"`:''}>${h}</th>`).join('');
+  $('#tbl tbody').innerHTML=rows.map(p=>`<tr class="click" data-id="${esc(p.id)}">${COLS.map(c=>`<td class="c-${c[1]} ${c[3]||''}">${c[2](p)}</td>`).join('')}</tr>`).join('');
   $('#cnt').textContent=`${rows.length} of ${P.length} projects`;
 }
 
