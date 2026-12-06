@@ -81,6 +81,7 @@ nav.tabs a[aria-current=page]{color:var(--ink);border-color:var(--ink)}
 #detail ul{padding-left:18px;margin:6px 0;font-size:14px}#detail h4{margin:16px 0 4px;font-size:14px}
 .plist{list-style:none;padding:0!important;margin:8px 0 0!important;max-height:62vh;overflow:auto}.plist li{border-bottom:1px solid var(--line)}
 .plist button{all:unset;cursor:pointer;display:flex;gap:8px;align-items:center;width:100%;min-height:38px;font-size:14px}.plist button:focus-visible{outline:3px solid var(--s-construction)}
+.sortseg{float:right}.sortseg button{min-height:30px;padding:3px 10px;font-size:13px}.plist .grp{font-size:12px;font-weight:700;color:var(--mute);text-transform:uppercase;letter-spacing:.04em;padding:10px 0 4px}
 .plist .mute{margin-left:auto;font-size:12px;white-space:nowrap}
 .ok{color:var(--s-operating);font-weight:800;margin-left:4px}.stale{font-size:11px;font-weight:700;padding:1px 6px;border-radius:3px;border:1px dashed var(--mute);color:var(--mute);margin-left:6px;white-space:nowrap}
 .tg{min-height:38px;padding:6px 12px;border:1px solid var(--line);border-radius:6px;background:var(--bg);cursor:pointer;font-size:14px}.tg[aria-pressed=true]{background:var(--ink);color:var(--bg)}
@@ -231,9 +232,15 @@ const cap=p=>p.capacityMt==null?'n/a':fmt(p.capacityMt,2)+' Mt CO₂/yr';
 function tip(p){return `<div class="tt"><b>${esc(p.name)}</b>${okm(p)}${stl(p)}<br><span class="mute">${esc(p.company)} · ${esc(p.plant)}, ${esc(p.country)}</span>
 <dl><dt>Status</dt><dd>${esc(ST[p.status])}</dd><dt>Capture</dt><dd>${esc(p.family)} · ${esc(p.scope)}</dd><dt>Supplier</dt><dd>${esc(p.supplier)}</dd><dt>Size</dt><dd>${cap(p)}</dd><dt>Funding</dt><dd>${esc(p.fundingNote)}</dd><dt>Capex</dt><dd>${esc(p.capexNote)}</dd><dt>Start</dt><dd>${esc(yrs(p))}</dd><dt>Reliability</dt><dd>${esc(rel(p))}</dd></dl></div>`}
 
+let plSort='size';
 function plist(){
-  const vis=P.filter(show);
-  $('#detail').innerHTML=`<b>${vis.length} projects</b> <span class="small mute">· by planned capture</span><ul class="plist">${[...vis].sort((a,b)=>(b.capacityMt??0)-(a.capacityMt??0)).map(p=>`<li><button type="button" data-id="${esc(p.id)}"><i class="dot c-${p.status}"></i>${esc(p.name)}${okm(p)} <span class="mute">${esc(p.country)} · ${p.capacityMt==null?'n/a':fmt(p.capacityMt,1)+' Mt'}</span></button></li>`).join('')}</ul>`;
+  const vis=P.filter(show),SO=Object.keys(ST),cap=p=>p.capacityMt??0;
+  const srt=plSort==='stage'?(a,b)=>SO.indexOf(a.status)-SO.indexOf(b.status)||cap(b)-cap(a):(a,b)=>cap(b)-cap(a);
+  let last='';
+  const rows=[...vis].sort(srt).map(p=>{
+    const g=plSort==='stage'&&p.status!==last?`<li class="grp">${esc(ST[p.status])} (${vis.filter(x=>x.status===p.status).length})</li>`:'';last=p.status;
+    return g+`<li><button type="button" data-id="${esc(p.id)}"><i class="dot c-${p.status}"></i>${esc(p.name)}${okm(p)} <span class="mute">${esc(p.country)} · ${p.capacityMt==null?'n/a':fmt(p.capacityMt,1)+' Mt'}</span></button></li>`}).join('');
+  $('#detail').innerHTML=`<b>${vis.length} projects</b> <span class="seg sortseg" aria-label="Sort projects"><button type="button" class="sortb" data-o="size" aria-pressed="${plSort==='size'}">By size</button><button type="button" class="sortb" data-o="stage" aria-pressed="${plSort==='stage'}">By stage</button></span><ul class="plist">${rows}</ul>`;
   if(sel)markers[sel]?.getElement()?.classList.remove('sel');sel=null;
 }
 function detail(p){
@@ -313,8 +320,8 @@ function drawMap(world){
 }
 function syncLegend(){document.querySelectorAll('#legend .lg').forEach(b=>b.setAttribute('aria-pressed',!offSt.has(b.dataset.s)))}
 // Dot size follows the zoom: full size from the Europe view upwards, shrinking linearly down to MINF at the world view.
-const MINF=.45;
-function dotScale(){const zE=map.getBoundsZoom(ZOOM.Europe),zW=map.getBoundsZoom(ZOOM.World);if(zE<=zW)return 1;return Math.max(MINF,Math.min(1,MINF+(1-MINF)*(map.getZoom()-zW)/(zE-zW)))}
+const MINF=.45,KE=.78;   // dot scale at the world view / from the Europe view upwards
+function dotScale(){const zE=map.getBoundsZoom(ZOOM.Europe),zW=map.getBoundsZoom(ZOOM.World);if(zE<=zW)return KE;return Math.max(MINF,Math.min(KE,MINF+(KE-MINF)*(map.getZoom()-zW)/(zE-zW)))}
 function rescale(){const f=dotScale();P.forEach(p=>{const m=markers[p.id];if(m)m.setRadius(Math.max(2.5,m._r0*f))})}
 function applySrc(){P.forEach(p=>{const on=show(p);[markers[p.id],lines[p.id]].forEach(l=>{if(!l)return;on?l.addTo(map):l.remove()})});plist()}
 
@@ -391,7 +398,7 @@ Promise.all(['data/projects.json','data/world.geo.json'].map(u=>fetch(u).then(r=
   D=d;P=d.projects;d.hubs.forEach(h=>H[h.id]=h);
   $('#stamp').textContent=`Data as of ${new Date(d.updated+'T12:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'})}`;
   drawMap(world);plist();
-  $('#detail').addEventListener('click',e=>{if(e.target.closest('.back'))return plist();const b=e.target.closest('.plist button');if(b){const p=P.find(x=>x.id===b.dataset.id);map.setView([p.lat,p.lon],6);detail(p)}});
+  $('#detail').addEventListener('click',e=>{if(e.target.closest('.back'))return plist();const sb=e.target.closest('.sortb');if(sb){plSort=sb.dataset.o;return plist()}const b=e.target.closest('.plist button');if(b){const p=P.find(x=>x.id===b.dataset.id);map.setView([p.lat,p.lon],6);detail(p)}});
   $('#zoomseg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;document.querySelectorAll('#zoomseg button').forEach(x=>x.setAttribute('aria-pressed',x===b));map.fitBounds(ZOOM[b.dataset.z])});
   $('#srcseg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;src=b.dataset.s;document.querySelectorAll('#srcseg button').forEach(x=>x.setAttribute('aria-pressed',x===b));applySrc()});
   Object.entries(ST).forEach(([k,v])=>$('#fs').insertAdjacentHTML('beforeend',`<option value="${k}">${esc(v)}</option>`));
