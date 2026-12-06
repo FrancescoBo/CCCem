@@ -19,7 +19,7 @@
  {"id":"tohoku","name":"Tohoku west coast offshore storage (Japan)","lat":39.9,"lon":139.6,"kind":"Storage"}
 ],
 "proposals": [
- {"id":"P-2026-12-06-1","project":"c2pat","field":"status","from":"announced","to":"selected","why":"Austria's industry-transformation scheme lists the C2PATplus capture plant at Mannersdorf among its funded projects (info sheet 06/2026); a public grant is now tied to the project. No final investment decision found.","u":"https://www.umweltfoerderung.at/fileadmin/user_upload/umweltfoerderung/betriebe/Transformation_der_Industrie/UFI_Ausschreibung_TDI_5.pdf"},
+ {"id":"P-2026-12-06-1","project":"c2pat","field":"status","from":"announced","to":"development","why":"Austria's industry-transformation scheme lists the C2PATplus capture plant at Mannersdorf among its funded projects (info sheet 06/2026); a public grant is now tied to the project. No final investment decision found.","u":"https://www.umweltfoerderung.at/fileadmin/user_upload/umweltfoerderung/betriebe/Transformation_der_Industrie/UFI_Ausschreibung_TDI_5.pdf"},
  {"id":"P-2026-12-06-2","project":"boral-highlands","field":"status","from":"announced","to":"cancelled","why":"The €20 m (A$30 m) federal grant was lost when the CCUS Hubs and Technologies Program was closed (2022) and no company statement or news on the capture project was found since.","u":"https://themarketonline.com.au/?p=581721"},
  {"id":"P-2026-12-06-3","project":"ci4c","field":"capacityMt","from":0.15,"to":null,"why":"The 0.15 comes from a trade list. The inauguration release (8 Jul 2026) gives only the kiln size, 450 t/day of clinker (about 150 kt a year of clinker), and no annual CO2 figure, so the number may be clinker, not captured CO2.","u":"https://www.heidelbergmaterials.com/en/pr-2026-07-08"},
  {"id":"P-2026-12-06-4","project":"gezero","field":"status","from":"paused","to":"cancelled","why":"CINEA's project page marks the EUR 190.9 m grant as TERMINATED (no date or reason stated), while Heidelberg Materials only says the project is paused in its current form (22 Oct 2026). Decide whether the funder's wording is enough.","u":"https://ec.europa.eu/assets/cinea/project_fiches/innovation_fund/101133005.pdf"}
@@ -207,7 +207,7 @@
 
 {"id":"mosusol","name":"Mosusol-NetCO₂","company":"Molins","plant":"Sant Vicenç dels Horts","country":"Spain","region":"Europe","lat":41.39,"lon":2.01,
  "program":"EU Innovation Fund – IF25 (grant in preparation)","fundingM":null,"fundingNote":"IF25 grant amount not disclosed","fundingActive":true,"scale":"Commercial","scope":"CCS + CCU",
- "status":"selected","statusNote":"Selected (IF25), invited to grant preparation.",
+ "status":"development","statusNote":"Selected (IF25), invited to grant preparation.",
  "tech":"Oxy-combustion with ASU + capture","family":"Oxyfuel","supplier":"Linde","capacityMt":1.0,"capacityNote":"~1 Mt/yr incl. biogenic",
  "transport":"Enagás CO₂ pipeline network","fate":"Storage and use (e-fuels)","hub":null,
  "partners":["Enagás","Linde"],"capexM":590,"capexNote":"~€590 m (2025 estimate)",
@@ -538,7 +538,7 @@
  "tech":"n/a","family":"n/a","coordPrecision":"town","capacityMt":null,
  "id":"toral","name":"Toral de los Vados CCUS","company":"Cementos Cosmos (Votorantim Cimentos)","plant":"Toral de los Vados, León","country":"Spain","lat":42.54,"lon":-6.78,
  "program":"Spain – PERTE industrial decarbonisation","fundingNote":"€119.6 m grant (Ministry of Industry, Jun 2026)","fundingActive":true,"scope":"CCS + CCU",
- "status":"selected","statusNote":"Grant awarded in June 2026 for a CO₂ capture plant; reported as at feasibility stage.","capacityNote":"Not disclosed (plant makes 1.6 Mt/yr cement)",
+ "status":"development","statusNote":"Grant awarded in June 2026 for a CO₂ capture plant; reported as at feasibility stage.","capacityNote":"Not disclosed (plant makes 1.6 Mt/yr cement)",
  "transport":"Not disclosed","fate":"Use and storage (CCUS), route not disclosed",
  "partners":[],
  "opOriginal":null,"opCurrent":null,"opNote":"No start year published","official":true,
@@ -720,7 +720,7 @@
 
 {"id":"eco2fly","name":"ECO2FLY","company":"Holcim España","plant":"Villaluenga de la Sagra, Toledo","country":"Spain","region":"Europe","lat":40.02,"lon":-3.91,
  "program":"EU Innovation Fund – IF25 (grant in preparation)","fundingM":null,"fundingNote":"IF25 grant amount not disclosed","fundingActive":true,"scale":"Commercial","scope":"CCS + CCU",
- "status":"selected","statusNote":"Selected under the Innovation Fund (19 Oct 2026); grant agreement being prepared.",
+ "status":"development","statusNote":"Selected under the Innovation Fund (19 Oct 2026); grant agreement being prepared.",
  "tech":"Adsorption-assisted cryogenic capture with oxygen enrichment","family":"Adsorption + cryogenic","supplier":"n/a","capacityMt":0.7,"capacityNote":"~700 kt/yr captured (company)",
  "transport":"Rail (stored share)","fate":"Part to e-SAF (about 90–100 kt/yr of fuel), rest to geological storage in Spain","hub":null,
  "partners":["Ignis P2X","Exolum"],"capexM":null,"capexNote":"n/a",
