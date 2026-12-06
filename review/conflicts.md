@@ -181,3 +181,18 @@ Ambuja Sanghi (not in the dataset): the "more than 1 Mt/yr" is a possible scale-
 - `hoever`: CATF 1.3 Mt/yr and 2026 not adopted (only a 10 kt demonstration exists).
 - `hope`, `tunstead`: capacity left empty; CATF gives 1.0 and 0.61 Mt/yr. Open decision.
 - `florence`: kept 0.73 Mt/yr (cement plant only). Open decision.
+
+## Round 2, Task 1: start-date rule (6 Dec 2026)
+
+Rule applied to all 71 records: `opCurrent` is the most recent start year from an official source (company or JV, technology or transport-and-storage partner named in the project, funder such as CINEA, a ministry or an agency, regulator, public consultation file). A third-party database or tracker (CATF, Global Cement list, IOGP, GCCSI, IEA, carbonstorage.io) sets it only when no official source gives a year, and then `opNote` carries "(third-party only)". Every variant stays in `news`. No `opOriginal` was changed (no earlier announcement found).
+
+Changed:
+- `cpt01`: 2031 → 2032. Holcim (Nov 2025) says «from 2032»; 2031 came from the CATF annex only.
+- `saintpierre`: 2032 → 2031. Holcim France's Feb 2026 release gives no year; the CNDP consultation report (Jan 2026) gives 2031 for the GOCO2 chain as a whole (2.2 Mt cut «by 2031»), not for the plant alone. CATF annex 2032 and CATF database 2030 are third party.
+- `accsion`: kept 2030 (Danish Energy Agency contract, Jun 2026). CINEA's fact sheet shows 2028 in the table and end-2029 in the text, so it cannot be used as one date.
+
+Kept as third-party only (no official year found after a second look): `arrigorriaga` (2030), `dream` (2031), `eco2fly` (2032), `somzero` (2030), `beliizvor` (2030), `exshaw` (2030), `stegen` (2029), `florence` (2032), `beremend` (2029), `duocap` (2034), `baimashan` (2018). Official sources checked and found without a year: Holcim España ECO2FLY release (29 Oct 2026), Exolum release (Apr 2025), Heidelberg DREAM brochure (Jul 2026), Enagás agreements for Arrigorriaga, PERTE announcements for SOMZERO.
+
+Kept at None (no current official date): `anrav` and `gezero` (grants terminated; the last CINEA dates, 31 Oct 2029 and 30 Apr 2030, are in `news`), `edmonton`, `mitchell`, `lebec`, `slite`, `leilac2`.
+
+Wording only: notes of `k6`, `go4ecoplanet`, `c2b`, `ifestos`, `kodeco`, `anthemis`, `hope` now name the official source of the date.
