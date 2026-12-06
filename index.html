@@ -31,12 +31,6 @@ button,select,input{font:inherit;color:inherit}:focus-visible{outline:3px solid 
 .top{border-bottom:1px solid var(--line)}
 .top h1{font-size:clamp(30px,4.2vw,48px);font-weight:800;max-width:26ch}
 .lede{max-width:72ch;margin:12px 0 0}
-.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:22px}
-.kpi{border-top:2px solid var(--ink);padding-top:8px}
-.kpi b{display:inline-block;font-size:clamp(26px,3vw,36px);font-weight:800;line-height:1.1;white-space:nowrap}
-.kpi.key b{background:var(--hi);color:#101418;padding:0 8px;margin-left:-8px}
-.kpi span{display:block;font-size:13px;color:var(--mute)}
-@media(max-width:700px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
 nav.tabs{position:sticky;top:0;z-index:1000;background:var(--bg);border-bottom:1px solid var(--line)}
 nav.tabs .wrap{display:flex;gap:4px;overflow-x:auto;padding:0 max(4vw,16px)}
 nav.tabs a{flex:none;text-decoration:none;padding:14px 14px 12px;min-height:44px;font-weight:700;border-bottom:3px solid transparent;color:var(--mute)}
@@ -44,9 +38,8 @@ nav.tabs a[aria-current=page]{color:var(--ink);border-color:var(--ink)}
 .badge{display:inline-block;min-width:20px;padding:0 6px;border-radius:99px;background:var(--s-paused);color:#101418;font-size:12px;text-align:center;margin-left:4px}
 </style>
 <header class="band top"><div class="wrap">
-  <h1 id="finding">Carbon capture at cement plants</h1>
+  <h1 id="finding">CO₂ capture on cement</h1>
   <p class="lede mute">Industrial-scale capture projects (≥50 kt CO₂/yr) at cement plants worldwide, for storage or use. Hover a dot for the basics, click for the full record with news and sources.</p>
-  <div class="kpis" id="kpis"></div>
   <p class="small mute" id="stamp">Loading data…</p>
 </div></header>
 <nav class="tabs" aria-label="Sections"><div class="wrap">
@@ -76,7 +69,8 @@ nav.tabs a[aria-current=page]{color:var(--ink);border-color:var(--ink)}
 .seg{display:inline-flex;border:1px solid var(--line);border-radius:6px;overflow:hidden}
 .seg button{border:0;background:var(--bg);padding:6px 12px;min-height:38px;cursor:pointer;font-size:14px;border-right:1px solid var(--line)}.seg button:last-child{border-right:0}
 .seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
-.legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin:10px 0 0;font-size:13px;color:var(--mute)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 8px;margin:10px 0 0;font-size:13px;color:var(--mute)}
+.lg{display:inline-flex;align-items:center;min-height:32px;padding:3px 10px;border:1px solid var(--line);border-radius:99px;background:var(--bg);color:var(--ink);font-size:13px;cursor:pointer}.lg[aria-pressed=false]{color:var(--mute);background:transparent;text-decoration:line-through}.lg[aria-pressed=false] .dot{opacity:.25}
 .dot{display:inline-block;width:11px;height:11px;border-radius:50%;vertical-align:-1px;margin-right:5px}
 .chip{display:inline-block;font-size:12px;font-weight:700;padding:2px 8px;border-radius:99px;color:#fff;white-space:nowrap}
 .c-operating{background:var(--s-operating)}.c-construction{background:var(--s-construction)}.c-development{background:var(--s-development);color:#101418}.c-selected{background:var(--s-selected);color:#101418}.c-announced{background:var(--s-announced);color:var(--ink);box-shadow:inset 0 0 0 1px var(--mute)}.c-paused{background:var(--s-paused);color:#101418}.c-cancelled{background:var(--s-cancelled)}
@@ -103,7 +97,7 @@ nav.tabs a[aria-current=page]{color:var(--ink);border-color:var(--ink)}
   <div class="mapgrid">
     <div><div id="mapbox" role="img" aria-label="Map of cement plants with carbon capture projects"></div>
       <div class="legend" id="legend"></div>
-      <p class="small mute"><span class="ok">✓</span> confirmed by the company or an official body. «Vague» = announced only, no active public funding and no news for 24 months. Dot area ∝ planned CO₂ capture (dashed outline: size not disclosed). Dashed lines: where the CO₂ goes, as the crow flies. ◆ hubs, export ports, stores, users. Coordinates indicative.</p>
+      <p class="small mute"><span class="ok">✓</span> confirmed by the company or an official body. «Vague» = announced only, no active public funding and no news for 24 months. Click a status above to hide or show it. Ctrl + scroll zooms the map. Dot area ∝ planned CO₂ capture (dashed outline: size not disclosed). Dashed lines: where the CO₂ goes, as the crow flies. ◆ hubs, export ports, stores, users. Coordinates indicative.</p>
     </div>
     <aside id="detail" aria-live="polite"></aside>
   </div>
@@ -264,29 +258,15 @@ const isVague=p=>p.status==='announced'&&!p.fundingActive&&isStale(p);
 const okm=p=>p.official?'<span class="ok" title="Confirmed by the company or an official body">✓</span>':'';
 const stl=p=>isStale(p)?`<span class="stale" title="No news logged for more than ${STALE_MONTHS} months">no news since ${esc(lastNews(p)||'n/a')}</span>`:'';
 const rel=p=>p.official===undefined?'not assessed':(p.official?'Confirmed by company / official body':'Third-party sources only');
-const show=p=>(src==='all'||(src==='if')===isIF(p))&&!(hideVague&&isVague(p));
-
-function kpis(){
-  const live=P.filter(p=>!['cancelled','paused'].includes(p.status));
-  const op=P.filter(p=>p.status==='operating').reduce((s,p)=>s+(p.capacityMt||0),0);
-  const pipe=live.reduce((s,p)=>s+(p.capacityMt||0),0);
-  const stop=P.filter(p=>['cancelled','paused'].includes(p.status));
-  const late=P.filter(p=>slip(p)>0);
-  $('#finding').textContent=`${fmt(op,2)} Mt of CO₂ a year is captured at cement plants today; ${stop.length} of ${P.length} tracked projects are paused or cancelled`;
-  $('#kpis').innerHTML=[
-   ['key',fmt(op,2)+' Mt/yr',`capture capacity operating today (${P.filter(p=>p.status==='operating').length} plants)`],
-   ['',fmt(pipe,1)+' Mt/yr','planned in projects still active'],
-   ['',fmt(stop.reduce((s,p)=>s+(p.capacityMt||0),0),1)+' Mt/yr',`in ${stop.length} paused or cancelled projects`],
-   ['',late.length+' / '+P.length,'projects whose start date has slipped']
-  ].map(([c,b,s])=>`<div class="kpi ${c}"><b>${b}</b><span>${s}</span></div>`).join('');
-}
+const offSt=new Set();
+const show=p=>(src==='all'||(src==='if')===isIF(p))&&!(hideVague&&isVague(p))&&!offSt.has(p.status);
 
 const ZOOM={World:[[-45,-130],[65,150]],Europe:[[36,-10],[62,30]],'North America':[[28,-125],[56,-75]],Asia:[[5,65],[45,125]],Oceania:[[-47,112],[-9,179]]};
 // Tooltips: choose top / bottom / left / right (and shift along the edge) so the box stays inside the map container.
 function tipSize(html){const e=document.createElement('div');e.className='leaflet-tooltip';e.style.cssText='visibility:hidden;left:0;top:0;opacity:0';e.innerHTML=html;map.getContainer().appendChild(e);const r={w:e.offsetWidth||280,h:e.offsetHeight||300};e.remove();return r}
 function tipPlace(m,html,gap){
   const t=m.getTooltip();if(!t)return;
-  const {w,h}=tipSize(html),W=map.getSize().x,H=map.getSize().y-20,M=6,g=gap+8,pt=map.latLngToContainerPoint(m.getLatLng());
+  const {w,h}=tipSize(html),W=map.getSize().x,H=map.getSize().y-20,M=6,g=(typeof gap==='function'?gap():gap)+8,pt=map.latLngToContainerPoint(m.getLatLng());
   const fitR=pt.x+g+w<=W-M,fitL=pt.x-g-w>=M,fitT=pt.y-g-h>=M,fitB=pt.y+g+h<=H-M;
   const needSide=pt.x-w/2<M||pt.x+w/2>W-M;
   let dir;
@@ -302,7 +282,7 @@ function tipPlace(m,html,gap){
 }
 function tipBind(m,html,gap){
   m.on('mouseover click',()=>tipPlace(m,html,gap));            // registered before bindTooltip, so it runs before the tooltip opens
-  m.bindTooltip(html,{direction:'top',offset:[0,-(gap+8)],opacity:1});
+  m.bindTooltip(html,{direction:'top',offset:[0,-((typeof gap==='function'?gap():gap)+8)],opacity:1});
   m.on('tooltipopen',e=>{const el=e.tooltip.getElement(),a=m._tipArrow||['',''];el.style.setProperty('--ax',(a[0]||0)+'px');el.style.setProperty('--ay',(a[1]||0)+'px')});
 }
 function drawMap(world){
@@ -314,9 +294,28 @@ function drawMap(world){
   P.forEach(p=>{const h=p.hub&&H[p.hub];if(h)lines[p.id]=L.polyline([[p.lat,p.lon],[h.lat,h.lon]],{className:'lk',interactive:false}).addTo(map)});
   [...P].sort((a,b)=>(b.capacityMt??.05)-(a.capacityMt??.05)).forEach(p=>{
     const m=L.circleMarker([p.lat,p.lon],{radius:4+10*Math.sqrt(p.capacityMt??.1),className:'pt st-'+p.status+(p.capacityMt==null?' nocap':'')});
-    tipBind(m,tip(p),m.options.radius+4);m.on('click',()=>detail(p));m.addTo(map);markers[p.id]=m;});
-  $('#legend').innerHTML=Object.keys(ST).map(s=>`<span><i class="dot c-${s}"></i>${esc(ST[s])} (${P.filter(p=>p.status===s).length})</span>`).join('');
+    m._r0=m.options.radius;
+    tipBind(m,tip(p),()=>m.options.radius+4);m.on('click',()=>detail(p));m.addTo(map);markers[p.id]=m;});
+  $('#legend').innerHTML=Object.keys(ST).map(s=>`<button type="button" class="lg" data-s="${s}" aria-pressed="true" title="Show / hide ${esc(ST[s])} projects"><i class="dot c-${s}"></i>${esc(ST[s])} (${P.filter(p=>p.status===s).length})</button>`).join('');
+  $('#legend').addEventListener('click',e=>{const b=e.target.closest('.lg');if(!b)return;const s=b.dataset.s;offSt.has(s)?offSt.delete(s):offSt.add(s);syncLegend();applySrc()});
+  rescale();map.on('zoom zoomend resize',rescale);
+  // Ctrl (or Cmd) + wheel zooms the map, not the page; plain wheel keeps scrolling the page.
+  let zt=null,zto=0;
+  map.getContainer().addEventListener('wheel',e=>{
+    if(!(e.ctrlKey||e.metaKey))return;
+    e.preventDefault();
+    const dy=e.deltaMode===1?e.deltaY*16:e.deltaMode===2?e.deltaY*100:e.deltaY;
+    if(zt===null)zt=map.getZoom();
+    zt=Math.max(map.getMinZoom(),Math.min(18,zt-dy/240));
+    map.setZoomAround(map.mouseEventToContainerPoint(e),zt);
+    clearTimeout(zto);zto=setTimeout(()=>{zt=null},250);
+  },{passive:false});
 }
+function syncLegend(){document.querySelectorAll('#legend .lg').forEach(b=>b.setAttribute('aria-pressed',!offSt.has(b.dataset.s)))}
+// Dot size follows the zoom: full size from the Europe view upwards, shrinking linearly down to MINF at the world view.
+const MINF=.45;
+function dotScale(){const zE=map.getBoundsZoom(ZOOM.Europe),zW=map.getBoundsZoom(ZOOM.World);if(zE<=zW)return 1;return Math.max(MINF,Math.min(1,MINF+(1-MINF)*(map.getZoom()-zW)/(zE-zW)))}
+function rescale(){const f=dotScale();P.forEach(p=>{const m=markers[p.id];if(m)m.setRadius(Math.max(2.5,m._r0*f))})}
 function applySrc(){P.forEach(p=>{const on=show(p);[markers[p.id],lines[p.id]].forEach(l=>{if(!l)return;on?l.addTo(map):l.remove()})});plist()}
 
 // register
@@ -386,12 +385,12 @@ function route(){const v=VIEWS.includes(location.hash.slice(1))?location.hash.sl
   document.querySelectorAll('nav.tabs a').forEach(a=>{if(a.dataset.v===v)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
   if(v==='map'&&map)setTimeout(()=>map.invalidateSize(),0);}
 addEventListener('hashchange',route);route();
-function openP(id){location.hash='map';const p=P.find(x=>x.id===id);if(!p)return;if(!show(p)){src='all';document.querySelectorAll('#srcseg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s==='all'));applySrc()}setTimeout(()=>{map.invalidateSize();map.setView([p.lat,p.lon],6);detail(p);markers[id].openTooltip()},30)}
+function openP(id){location.hash='map';const p=P.find(x=>x.id===id);if(!p)return;if(!show(p)){src='all';offSt.clear();syncLegend();document.querySelectorAll('#srcseg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s==='all'));applySrc()}setTimeout(()=>{map.invalidateSize();map.setView([p.lat,p.lon],6);detail(p);markers[id].openTooltip()},30)}
 
 Promise.all(['data/projects.json','data/world.geo.json'].map(u=>fetch(u).then(r=>r.json()))).then(([d,world])=>{
   D=d;P=d.projects;d.hubs.forEach(h=>H[h.id]=h);
-  $('#stamp').textContent=`Data as of ${new Date(d.updated+'T12:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'})} · ${P.filter(isIF).length} Innovation Fund projects + ${P.filter(p=>!isIF(p)).length} others · sources linked in every record.`;
-  kpis();drawMap(world);plist();
+  $('#stamp').textContent=`Data as of ${new Date(d.updated+'T12:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'})}`;
+  drawMap(world);plist();
   $('#detail').addEventListener('click',e=>{if(e.target.closest('.back'))return plist();const b=e.target.closest('.plist button');if(b){const p=P.find(x=>x.id===b.dataset.id);map.setView([p.lat,p.lon],6);detail(p)}});
   $('#zoomseg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;document.querySelectorAll('#zoomseg button').forEach(x=>x.setAttribute('aria-pressed',x===b));map.fitBounds(ZOOM[b.dataset.z])});
   $('#srcseg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;src=b.dataset.s;document.querySelectorAll('#srcseg button').forEach(x=>x.setAttribute('aria-pressed',x===b));applySrc()});
