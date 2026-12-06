@@ -74,7 +74,7 @@ nav.tabs a[aria-current=page]{color:var(--ink);border-color:var(--ink)}
 .dot{display:inline-block;width:11px;height:11px;border-radius:50%;vertical-align:-1px;margin-right:5px}
 .chip{display:inline-block;font-size:12px;font-weight:700;padding:2px 8px;border-radius:99px;color:#fff;white-space:nowrap}
 .c-operating{background:var(--s-operating)}.c-construction{background:var(--s-construction)}.c-development{background:var(--s-development);color:light-dark(#fff,#101418)}.c-announced{background:var(--s-announced);color:var(--ink);box-shadow:inset 0 0 0 1px var(--mute)}.c-paused{background:var(--s-paused);color:#101418}.c-cancelled{background:var(--s-cancelled)}
-#detail{background:var(--panel);padding:18px;border:1px solid var(--line)}
+#detail,#cdetail{background:var(--panel);padding:18px;border:1px solid var(--line)}
 #detail h3{font-size:24px;margin:6px 0 2px}
 #detail dl{display:grid;grid-template-columns:8.5em 1fr;gap:6px 12px;font-size:14px;margin:14px 0}
 #detail dt{color:var(--mute)}#detail dd{margin:0}
@@ -177,7 +177,7 @@ tr.click{cursor:pointer}tr.click:hover{background:var(--panel)}
   <p class="mute" style="max-width:72ch">Cumulative planned CO₂ capture (Mt/yr) of the projects that start operating in or before each year, split by each project's <b>current</b> stage. The same project therefore keeps one colour across all years.</p>
   <div class="seg" id="cseg" aria-label="Which start date"><button type="button" data-o="opCurrent" aria-pressed="true">Updated start</button><button type="button" data-o="opOriginal">Original start</button></div>
   <div class="legend" id="clegend"></div>
-  <div id="cchart" class="cchart"></div>
+  <div class="mapgrid"><div id="cchart" class="cchart"></div><aside id="cdetail" aria-live="polite"></aside></div>
   <p class="small mute" id="cnote"></p>
   <div class="scroll"><table id="ctab" class="ctab"></table></div>
 </div></section>
@@ -185,7 +185,7 @@ tr.click{cursor:pointer}tr.click:hover{background:var(--panel)}
 <style>
 .cchart svg{width:100%;height:auto;display:block;margin-top:12px}
 .cchart text{font:12px Manrope,system-ui,sans-serif;fill:var(--mute)}
-.cchart .gl{stroke:var(--line)}.cchart rect:hover{opacity:.8}
+.cchart .gl{stroke:var(--line)}.cchart rect{cursor:pointer}.cchart rect:hover{opacity:.8}.cchart rect.sel{stroke:var(--ink);stroke-width:2.5}#cdetail .big{font-size:22px;font-weight:800;line-height:1.2;margin:2px 0 4px}
 .ctab{font-size:13px;margin-top:12px;width:auto}.ctab th,.ctab td{cursor:default;text-align:right;white-space:nowrap}.ctab th:first-child,.ctab td:first-child{text-align:left}
 </style>
 <style>
@@ -381,21 +381,27 @@ function timeline(){
   $('#tl').innerHTML=h;
 }
 const OSTS=['operating','construction','development','announced'];
-let cKey='opCurrent';
+let cKey='opCurrent',cSel=null;
+function cdetail(rows){
+  if(!cSel||!rows.some(p=>p.status===cSel.st&&p[cKey]<=cSel.y)){cSel=null;$('#cdetail').innerHTML='<b>Click a coloured bar segment</b><p class="small mute">to list the projects that add up to it.</p>';return}
+  const L=rows.filter(p=>p.status===cSel.st&&p[cKey]<=cSel.y).sort((a,b)=>b.capacityMt-a.capacityMt),tot=L.reduce((a,p)=>a+p.capacityMt,0);
+  $('#cdetail').innerHTML=`<div class="big">${cSel.y} ${cKey==='opCurrent'?'expected operative':'first announced as operative'} – now ${esc(ST[cSel.st].toLowerCase())}</div><div class="small mute">${fmt(tot,1)} Mt/yr cumulative · ${L.length} project${L.length>1?'s':''}</div><ul class="plist">${L.map(p=>`<li><button type="button" data-id="${esc(p.id)}"><i class="dot c-${p.status}"></i>${esc(p.name)}${okm(p)} <span class="mute">${esc(p.country)} · ${fmt(p.capacityMt,1)} Mt · ${p[cKey]}</span></button></li>`).join('')}</ul>`;
+}
 function outlook(){
   const rows=P.filter(p=>OSTS.includes(p.status)&&p.capacityMt!=null&&p[cKey]!=null);
   const yrs=rows.map(p=>p[cKey]),Y0=Math.min(...yrs),Y1=Math.max(...yrs),Y=Array.from({length:Y1-Y0+1},(_,i)=>Y0+i);
   const cum=Y.map(y=>Object.fromEntries(OSTS.map(st=>[st,rows.filter(p=>p.status===st&&p[cKey]<=y).reduce((a,p)=>a+p.capacityMt,0)])));
   const tot=cum.map(c=>OSTS.reduce((a,st)=>a+c[st],0)),max=Math.max(...tot),step=max>12?4:max>6?2:1,top=Math.ceil(max/step)*step;
-  const W=900,Ht=340,L=52,R=14,T=14,B=34,pw=W-L-R,ph=Ht-T-B,bw=pw/Y.length,yy=v=>T+ph-v/top*ph;
+  const W=640,Ht=430,L=52,R=14,T=14,B=34,pw=W-L-R,ph=Ht-T-B,bw=pw/Y.length,yy=v=>T+ph-v/top*ph;
   let g='';for(let v=0;v<=top;v+=step)g+=`<line class="gl" x1="${L}" x2="${W-R}" y1="${yy(v)}" y2="${yy(v)}"/><text x="${L-8}" y="${yy(v)+4}" text-anchor="end">${v}</text>`;
   let bars='';Y.forEach((y,i)=>{let acc=0;const x=L+i*bw+bw*.12,w=bw*.76;
-    OSTS.forEach(st=>{const v=cum[i][st];if(v<=0)return;bars+=`<rect class="st-${st}" x="${x.toFixed(1)}" y="${yy(acc+v).toFixed(1)}" width="${w.toFixed(1)}" height="${(v/top*ph).toFixed(1)}"><title>${y} · ${esc(ST[st])}: ${fmt(v,2)} Mt/yr (cumulative)</title></rect>`;acc+=v});
+    OSTS.forEach(st=>{const v=cum[i][st];if(v<=0)return;bars+=`<rect class="st-${st}${cSel&&cSel.y===y&&cSel.st===st?' sel':''}" data-y="${y}" data-s="${st}" x="${x.toFixed(1)}" y="${yy(acc+v).toFixed(1)}" width="${w.toFixed(1)}" height="${(v/top*ph).toFixed(1)}"><title>${y} · ${esc(ST[st])}: ${fmt(v,2)} Mt/yr (cumulative)</title></rect>`;acc+=v});
     g+=`<text x="${(x+w/2).toFixed(1)}" y="${Ht-12}" text-anchor="middle">${y}</text>`});
   $('#cchart').innerHTML=`<svg viewBox="0 0 ${W} ${Ht}" role="img" aria-label="Stacked bars of cumulative planned capture capacity by start year and current stage">${g}<text x="${L}" y="10" text-anchor="start" style="font-weight:700">Mt CO₂/yr</text>${bars}</svg>`;
   $('#clegend').innerHTML=OSTS.map(st=>`<span><i class="dot c-${st}"></i>${esc(ST[st])}</span>`).join('');
   const out=P.filter(p=>!rows.includes(p)),why=[['paused or cancelled',out.filter(p=>['paused','cancelled'].includes(p.status)).length],['capacity not disclosed',out.filter(p=>OSTS.includes(p.status)&&p.capacityMt==null).length],['no start date',out.filter(p=>OSTS.includes(p.status)&&p.capacityMt!=null&&p[cKey]==null).length]].filter(x=>x[1]);
   $('#cnote').textContent=`${rows.length} of ${P.length} projects are plotted. Left out: ${why.map(([a,n])=>n+' '+a).join(', ')}. Stage is today's stage, not the stage in that year; capacities are the planned figures, whole years.`;
+  cdetail(rows);
   $('#ctab').innerHTML=`<thead><tr><th>Year</th>${OSTS.map(st=>`<th>${esc(ST[st])}</th>`).join('')}<th>Total</th></tr></thead><tbody>${Y.map((y,i)=>`<tr><td>${y}</td>${OSTS.map(st=>`<td>${fmt(cum[i][st],2)}</td>`).join('')}<td><b>${fmt(tot[i],2)}</b></td></tr>`).join('')}</tbody>`;
 }
 let kOn=new Set(KIND);
@@ -437,7 +443,7 @@ function openP(id){location.hash='map';const p=P.find(x=>x.id===id);if(!p)return
 Promise.all(['data/projects.json','data/world.geo.json'].map(u=>fetch(u).then(r=>r.json()))).then(([d,world])=>{
   D=d;P=d.projects;d.hubs.forEach(h=>H[h.id]=h);
   $('#stamp').textContent=`Data as of ${new Date(d.updated+'T12:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'})}`;
-  drawMap(world);plist();outlook();$('#cseg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cKey=b.dataset.o;document.querySelectorAll('#cseg button').forEach(x=>x.setAttribute('aria-pressed',x===b));outlook()});
+  drawMap(world);plist();outlook();$('#cchart').addEventListener('click',e=>{const r=e.target.closest('rect[data-s]');if(!r)return;cSel={y:+r.dataset.y,st:r.dataset.s};outlook()});$('#cdetail').addEventListener('click',e=>{const b=e.target.closest('.plist button');if(b)openP(b.dataset.id)});$('#cseg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cKey=b.dataset.o;document.querySelectorAll('#cseg button').forEach(x=>x.setAttribute('aria-pressed',x===b));outlook()});
   $('#detail').addEventListener('click',e=>{if(e.target.closest('.back'))return plist();const sb=e.target.closest('.sortb');if(sb){plSort=sb.dataset.o;return plist()}const b=e.target.closest('.plist button');if(b){const p=P.find(x=>x.id===b.dataset.id);map.setView([p.lat,p.lon],6);detail(p)}});
   $('#zoomseg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;document.querySelectorAll('#zoomseg button').forEach(x=>x.setAttribute('aria-pressed',x===b));map.fitBounds(ZOOM[b.dataset.z])});
   $('#srcseg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;src=b.dataset.s;document.querySelectorAll('#srcseg button').forEach(x=>x.setAttribute('aria-pressed',x===b));applySrc()});
