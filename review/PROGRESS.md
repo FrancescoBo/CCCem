@@ -78,3 +78,8 @@ Final consistency check across all blocks (dates, capacities, statuses, sources)
 - EC Innovation Fund table (first 100k characters, IF25 to part of 2022): cement CCS rows all covered; ECO2FLY found selected in IF25 from company and press.
 - Automated checks: enums, news order and duplicates, status against dates, hubs, coordinates.
 - Not done: link-by-link check of all source URLs; record-by-record re-reading of sources.
+
+## Round 2, Task 1 and Task 2 done (6 Dec 2026)
+
+- Task 1: start-date rule re-applied to all records (details in `conflicts.md`): cpt01 back to 2032, saintpierre 2031, 11 records marked "(third-party only)".
+- Task 2: every record now has `official` (61 true, 10 false) and `fundingActive` (36 true, 35 false); basis per record in `reliability.md`. Official sources added for qingzhou, deuna, somzero, toral, dalmia, c2pat, beckum. Stale-news search done for c2pat (new item), beckum, niushan, boral-highlands. Two proposals filed (c2pat to selected, boral-highlands to cancelled). The page counts 2 records as vague: beckum, boral-highlands.
