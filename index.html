@@ -13,8 +13,8 @@
    PICTURE: world map with plants sized by planned capture and dashed links to hubs and stores
    COLOUR and TYPE: white, ink #101418, one yellow slab on the key figure; status scale teal→blue→grey→amber→red; Manrope
    LAYOUT: finding title, key figures, tabs Map / Register / News & timeline / Review / Method */
-:root{color-scheme:light dark;--bg:light-dark(#fff,#101418);--ink:light-dark(#101418,#e9edf1);--mute:light-dark(#56616d,#9aa6b2);--line:light-dark(#dde3e9,#2a323b);--panel:light-dark(#f4f6f8,#171d23);--sea:light-dark(#e8eef4,#0b1015);--land:light-dark(#fff,#1d252d);--landl:light-dark(#c3ccd5,#3a4550);--hi:#ffd84a;
---s-operating:light-dark(#0e6e63,#4cc3b2);--s-construction:light-dark(#0d4f7c,#62b0e6);--s-development:light-dark(#6f9fd4,#93b9e2);--s-announced:light-dark(#d5dce3,#3e4853);--s-paused:light-dark(#d98a00,#f0b23c);--s-cancelled:light-dark(#c0392b,#ef6a5c)}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#101418);--ink:light-dark(#101418,#e9edf1);--mute:light-dark(#56616d,#9aa6b2);--line:light-dark(#dde3e9,#2a323b);--panel:light-dark(#f4f6f8,#171d23);--sea:light-dark(#b7d0e4,#0a1118);--land:light-dark(#f6f3ea,#24303a);--landl:light-dark(#a8a28f,#53616e);--hi:#ffd84a;
+--s-operating:light-dark(#0e6e63,#4cc3b2);--s-construction:light-dark(#0d4f7c,#62b0e6);--s-development:light-dark(#4f86c6,#93b9e2);--s-announced:light-dark(#ffffff,#3e4853);--s-paused:light-dark(#d98a00,#f0b23c);--s-cancelled:light-dark(#c0392b,#ef6a5c)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
@@ -52,11 +52,11 @@ nav.tabs a[aria-current=page]{color:var(--ink);border-color:var(--ink)}
 @media(max-width:900px){.mapgrid{grid-template-columns:minmax(0,1fr)}}
 #mapbox{height:clamp(380px,64vh,700px);background:var(--sea);border:1px solid var(--line)}
 .leaflet-container{background:var(--sea);font:inherit}
-.land{fill:var(--land);fill-opacity:1;stroke:var(--landl);stroke-width:.7}
+.land{fill:var(--land);fill-opacity:1;stroke:var(--landl);stroke-width:.8}
 .lk{fill:none;stroke:var(--mute);stroke-width:1.3;stroke-dasharray:4 4;opacity:.8}
 .pt{stroke:var(--bg);stroke-width:1.5;fill-opacity:.9;cursor:pointer}
 .pt.nocap{stroke:var(--ink);stroke-dasharray:2 2}
-.st-operating{fill:var(--s-operating)}.st-construction{fill:var(--s-construction)}.st-development{fill:var(--s-development)}.st-announced{fill:var(--s-announced);stroke:var(--mute)}.st-paused{fill:var(--s-paused)}.st-cancelled{fill:var(--s-cancelled)}
+.st-operating{fill:var(--s-operating)}.st-construction{fill:var(--s-construction)}.st-development{fill:var(--s-development)}.st-announced{fill:var(--s-announced);stroke:var(--mute);stroke-width:1.5}.st-paused{fill:var(--s-paused)}.st-cancelled{fill:var(--s-cancelled)}
 .pt.sel{stroke:var(--ink);stroke-width:3}
 .hubi{width:10px;height:10px;background:var(--bg);border:2px solid var(--mute);transform:rotate(45deg)}
 .leaflet-tooltip{background:var(--bg);color:var(--ink);border:1px solid var(--line);box-shadow:0 6px 20px rgba(0,0,0,.18);border-radius:4px;padding:10px 12px;font-size:13px;line-height:1.4;white-space:normal;width:280px}
