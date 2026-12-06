@@ -305,10 +305,9 @@ function tipBind(m,html,gap){
   m.bindTooltip(html,{direction:'top',offset:[0,-(gap+8)],opacity:1});
   m.on('tooltipopen',e=>{const el=e.tooltip.getElement(),a=m._tipArrow||['',''];el.style.setProperty('--ax',(a[0]||0)+'px');el.style.setProperty('--ay',(a[1]||0)+'px')});
 }
-function drawMap(world,eu){
+function drawMap(world){
   map=L.map('mapbox',{zoomSnap:.25,scrollWheelZoom:false,worldCopyJump:true,minZoom:1.5}).fitBounds(ZOOM.Europe);
   L.geoJSON(world,{style:{className:'land'},interactive:false}).addTo(map);
-  L.geoJSON(eu,{style:{className:'land'},interactive:false}).addTo(map);
   map.attributionControl.addAttribution('Borders: Natural Earth');
   const hubIcon=L.divIcon({className:'',html:'<div class="hubi"></div>',iconSize:[10,10]});
   D.hubs.forEach(h=>{const m=L.marker([h.lat,h.lon],{icon:hubIcon,keyboard:false});tipBind(m,`<b>${esc(h.name)}</b><br><span class="mute">${esc(h.kind)}</span>`,8);m.addTo(map)});
@@ -389,10 +388,10 @@ function route(){const v=VIEWS.includes(location.hash.slice(1))?location.hash.sl
 addEventListener('hashchange',route);route();
 function openP(id){location.hash='map';const p=P.find(x=>x.id===id);if(!p)return;if(!show(p)){src='all';document.querySelectorAll('#srcseg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s==='all'));applySrc()}setTimeout(()=>{map.invalidateSize();map.setView([p.lat,p.lon],6);detail(p);markers[id].openTooltip()},30)}
 
-Promise.all(['data/projects.json','data/world.geo.json','data/europe.geo.json'].map(u=>fetch(u).then(r=>r.json()))).then(([d,world,eu])=>{
+Promise.all(['data/projects.json','data/world.geo.json'].map(u=>fetch(u).then(r=>r.json()))).then(([d,world])=>{
   D=d;P=d.projects;d.hubs.forEach(h=>H[h.id]=h);
   $('#stamp').textContent=`Data as of ${new Date(d.updated+'T12:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'})} · ${P.filter(isIF).length} Innovation Fund projects + ${P.filter(p=>!isIF(p)).length} others · sources linked in every record.`;
-  kpis();drawMap(world,eu);plist();
+  kpis();drawMap(world);plist();
   $('#detail').addEventListener('click',e=>{if(e.target.closest('.back'))return plist();const b=e.target.closest('.plist button');if(b){const p=P.find(x=>x.id===b.dataset.id);map.setView([p.lat,p.lon],6);detail(p)}});
   $('#zoomseg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;document.querySelectorAll('#zoomseg button').forEach(x=>x.setAttribute('aria-pressed',x===b));map.fitBounds(ZOOM[b.dataset.z])});
   $('#srcseg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;src=b.dataset.s;document.querySelectorAll('#srcseg button').forEach(x=>x.setAttribute('aria-pressed',x===b));applySrc()});
