@@ -43,7 +43,7 @@ nav.tabs a[aria-current=page]{color:var(--ink);border-color:var(--ink)}
   <p class="small mute" id="stamp">Loading data…</p>
 </div></header>
 <nav class="tabs" aria-label="Sections"><div class="wrap">
-  <a href="#map" data-v="map">Map</a><a href="#register" data-v="register">Register</a><a href="#news" data-v="news">News &amp; timeline</a><a href="#outlook" data-v="outlook">Capacity outlook</a><a href="#review" data-v="review">Review <span class="badge" id="pend">0</span></a><a href="#method" data-v="method">Method</a>
+  <a href="#map" data-v="map">Map</a><a href="#register" data-v="register">Register</a><a href="#news" data-v="news">News &amp; timeline</a><a href="#outlook" data-v="outlook">Capacity outlook</a><a href="#carbon" data-v="carbon">Carbon pricing</a><a href="#review" data-v="review">Review <span class="badge" id="pend">0</span></a><a href="#method" data-v="method">Method</a>
 </div></nav>
 
 <style>
@@ -74,12 +74,12 @@ nav.tabs a[aria-current=page]{color:var(--ink);border-color:var(--ink)}
 .dot{display:inline-block;width:11px;height:11px;border-radius:50%;vertical-align:-1px;margin-right:5px}
 .chip{display:inline-block;font-size:12px;font-weight:700;padding:2px 8px;border-radius:99px;color:#fff;white-space:nowrap}
 .c-operating{background:var(--s-operating)}.c-construction{background:var(--s-construction)}.c-development{background:var(--s-development);color:light-dark(#fff,#101418)}.c-announced{background:var(--s-announced);color:var(--ink);box-shadow:inset 0 0 0 1px var(--mute)}.c-paused{background:var(--s-paused);color:#101418}.c-cancelled{background:var(--s-cancelled)}
-#detail,#cdetail{background:var(--panel);padding:18px;border:1px solid var(--line)}
-#detail h3{font-size:24px;margin:6px 0 2px}
-#detail dl{display:grid;grid-template-columns:8.5em 1fr;gap:6px 12px;font-size:14px;margin:14px 0}
-#detail dt{color:var(--mute)}#detail dd{margin:0}
-#detail ul{padding-left:18px;margin:6px 0;font-size:14px}#detail h4{margin:16px 0 4px;font-size:14px}
-.plist{list-style:none;padding:0!important;margin:8px 0 0!important;max-height:62vh;overflow:auto}.plist li{border-bottom:1px solid var(--line)}
+#detail,#cdetail,#cpdetail{background:var(--panel);padding:18px;border:1px solid var(--line)}
+#detail h3,#cpdetail h3{font-size:24px;margin:6px 0 2px}
+#detail dl,#cpdetail dl{display:grid;grid-template-columns:8.5em 1fr;gap:6px 12px;font-size:14px;margin:14px 0}
+#detail dt,#cpdetail dt{color:var(--mute)}#detail dd,#cpdetail dd{margin:0}
+#detail ul,#cpdetail ul{padding-left:18px;margin:6px 0;font-size:14px}#detail h4,#cpdetail h4{margin:16px 0 4px;font-size:14px}
+#cpdetail .plist,.plist{list-style:none;padding:0!important;margin:8px 0 0!important;max-height:62vh;overflow:auto}.plist li{border-bottom:1px solid var(--line)}
 .plist button{all:unset;cursor:pointer;display:flex;gap:8px;align-items:center;width:100%;min-height:38px;font-size:14px}.plist button:focus-visible{outline:3px solid var(--s-construction)}
 .sortseg{float:right}.sortseg button{min-height:30px;padding:3px 10px;font-size:13px}.plist .grp{font-size:12px;font-weight:700;color:var(--mute);text-transform:uppercase;letter-spacing:.04em;padding:10px 0 4px}
 .plist .mute{margin-left:auto;font-size:12px;white-space:nowrap;flex:none}
@@ -87,6 +87,31 @@ nav.tabs a[aria-current=page]{color:var(--ink);border-color:var(--ink)}
 .tg{min-height:38px;padding:6px 12px;border:1px solid var(--line);border-radius:6px;background:var(--bg);cursor:pointer;font-size:14px}.tg[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 .back{all:unset;cursor:pointer;font-size:13px;color:var(--mute);min-height:32px;display:inline-block}
 .q{font-size:12px;background:var(--bg);border:1px solid var(--line);padding:6px 8px;display:block}
+</style>
+<style>
+:root{--lv-prep:light-dark(#cfe8e4,#3a6f69);--lv-low:light-dark(#8fd0c6,#4f9d92);--lv-medium:light-dark(#2f8f80,#6cc9ba);--lv-high:light-dark(#0a5f55,#b4f5ea);--bd:light-dark(#c2410c,#ff9f6b)}
+#cmapbox{height:clamp(340px,56vh,620px);background:var(--sea);border:1px solid var(--line)}
+.cp-lv-prep{fill:var(--lv-prep)}.cp-lv-low{fill:var(--lv-low)}.cp-lv-medium{fill:var(--lv-medium)}.cp-lv-high{fill:var(--lv-high)}
+.land.cp-lv-prep,.land.cp-lv-low,.land.cp-lv-medium,.land.cp-lv-high{cursor:pointer;stroke:var(--landl)}
+.land.hov{stroke:var(--ink);stroke-width:1.6;fill-opacity:.88}.land.csel{stroke:var(--ink);stroke-width:2.6}
+.cp-ol{fill:none;pointer-events:none}.cp-ol-f{stroke:var(--bd);stroke-width:2.4;stroke-linejoin:round}.cp-ol-p{stroke:var(--bd);stroke-width:1.8;stroke-dasharray:5 3}
+.cl-prep{background:var(--lv-prep);color:light-dark(#0b3a34,#e6f6f3)}.cl-low{background:var(--lv-low);color:light-dark(#0b3a34,#f1fbf9)}.cl-medium{background:var(--lv-medium);color:light-dark(#fff,#0b2a26)}.cl-high{background:var(--lv-high);color:light-dark(#fff,#06302a)}
+i.dot.cl-prep,i.dot.cl-low,i.dot.cl-medium,i.dot.cl-high{box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--ink) 25%,transparent)}
+.cleg{display:grid;gap:6px;margin:12px 0 0;font-size:13px}.cleg .r{display:grid;grid-template-columns:34px minmax(0,1fr);gap:10px;align-items:start}.cleg .r span{color:var(--mute)}
+.sw{display:block;width:30px;height:16px;border:1px solid var(--landl);margin-top:2px;background:var(--land)}
+.sw.prep{background:var(--lv-prep)}.sw.low{background:var(--lv-low)}.sw.medium{background:var(--lv-medium)}.sw.high{background:var(--lv-high)}
+.sw.of{border:3px solid var(--bd)}.sw.op{border:2px dashed var(--bd)}
+#cptbl{width:max-content;min-width:100%}#cptbl th.ns{cursor:default}
+#cptbl .k-jur{width:150px;min-width:150px}#cptbl .k-name{width:190px;min-width:190px}#cptbl .k-type{width:150px;min-width:150px}#cptbl .k-status{width:150px;min-width:150px}#cptbl .k-cement{width:110px;min-width:110px}#cptbl .k-level{width:120px;min-width:120px}#cptbl .k-support{width:340px;min-width:340px}#cptbl .k-border{width:300px;min-width:300px}#cptbl .k-dates{width:260px;min-width:260px}#cptbl .k-src{width:110px;min-width:110px}
+#cptbl ul{margin:0;padding-left:16px;font-size:13px}.tv{font-size:11px;font-weight:700;padding:1px 6px;border-radius:3px;border:1px dashed var(--mute);color:var(--mute);white-space:nowrap}
+.srcn a{display:inline-block;min-width:24px;text-align:center;border:1px solid var(--line);border-radius:4px;margin:0 3px 3px 0;padding:0 5px;font-size:12px;text-decoration:none}
+.fut::marker{color:var(--bd)}.fut>b{color:var(--bd)}
+.cptl{list-style:none;margin:10px 0 0;padding:0;max-width:900px}.cptl li{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:4px 14px;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px}
+.cptl .d{font-variant-numeric:tabular-nums;color:var(--mute)}.cptl li.fut .d{color:var(--bd);font-weight:800}.cptl li.fut{border-left:4px solid var(--bd);padding-left:10px;margin-left:-14px}
+.cptl li.now{display:block;border-bottom:2px solid var(--ink);padding:2px 0;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--mute)}
+.cptl button{all:unset;cursor:pointer;font-weight:700}.cptl button:hover{text-decoration:underline}.cptl button:focus-visible{outline:3px solid var(--s-construction)}
+.cprep{padding-left:18px;max-width:80ch}.cprep li{margin:6px 0}
+#cpdetail .small.mute{display:block}
 </style>
 <main>
 <section class="view band" id="v-map"><div class="wrap">
@@ -188,6 +213,26 @@ tr.click{cursor:pointer}tr.click:hover{background:var(--panel)}
 .cchart .gl{stroke:var(--line)}.cchart rect,.cchart .yl{cursor:pointer}.cchart .yl:hover,.cchart .yl.sel{fill:var(--ink);font-weight:800}#cdetail .grp2{display:flex;justify-content:space-between;align-items:center;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;margin-top:14px}#cdetail .grp2 .mute{text-transform:none;letter-spacing:0;font-weight:400}.cchart rect:hover{opacity:.8}.cchart rect.sel{stroke:var(--ink);stroke-width:2.5}#cdetail .big{font-size:22px;font-weight:800;line-height:1.2;margin:2px 0 4px}
 .ctab{font-size:13px;margin-top:12px;width:auto}.ctab th,.ctab td{cursor:default;text-align:right;white-space:nowrap}.ctab th:first-child,.ctab td:first-child{text-align:left}
 </style>
+<section class="view band" id="v-carbon"><div class="wrap">
+  <h2 style="font-size:32px">Carbon pricing on cement</h2>
+  <p class="mute" style="max-width:76ch">How hard carbon pricing hits a clinker plant, by jurisdiction. The colour is a qualitative level (not a computed € per tonne of cement); hover a country for the basics, click it for the full record.</p>
+  <div class="bar"><div class="seg" id="czoomseg" aria-label="Zoom to region"><button type="button" data-z="World" aria-pressed="true">World</button><button type="button" data-z="Europe">Europe</button><button type="button" data-z="North America">North America</button><button type="button" data-z="Asia">Asia</button><button type="button" data-z="Oceania">Oceania</button></div></div>
+  <div class="mapgrid">
+    <div><div id="cmapbox" role="img" aria-label="World map coloured by the level of carbon pricing on cement"></div>
+      <div class="cleg" id="cpleg"></div>
+    </div>
+    <aside id="cpdetail" aria-live="polite"></aside>
+  </div>
+  <h3 style="font-size:24px;margin:34px 0 10px">All schemes</h3>
+  <div class="filters"><input id="cpq" type="search" placeholder="Search jurisdiction, scheme, type…" aria-label="Search schemes"><select id="cplv" aria-label="Level"><option value="">All levels</option></select><select id="cpbd" aria-label="Border measure"><option value="">All border measures</option></select><select id="cpst" aria-label="Status"><option value="">All statuses</option></select><span class="mute small" id="cpcnt"></span></div>
+  <div class="tw"><table id="cptbl"><thead><tr></tr></thead><tbody></tbody></table></div>
+  <h3 style="font-size:24px;margin:34px 0 4px">Key dates</h3>
+  <p class="small mute" style="max-width:76ch">What changes when, across all schemes. Dates still ahead are highlighted; click a scheme to open it on the map.</p>
+  <ul class="cptl" id="cptl"></ul>
+  <h3 style="font-size:24px;margin:34px 0 4px">Reports</h3>
+  <ul class="cprep" id="cprep"></ul>
+</div></section>
+
 <style>
 .prop{border:1px solid var(--line);padding:16px;margin:0 0 12px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:start}
 .prop h3{font-size:18px}.chg{font-size:15px;margin:6px 0}.chg s{color:var(--mute)}
@@ -217,7 +262,7 @@ pre#dec{background:var(--panel);padding:12px;border:1px solid var(--line);font-s
 </style>
 <section class="view band" id="v-method"><div class="wrap">
   <h2 style="font-size:32px">How it is kept up to date</h2>
-  <p style="max-width:72ch">Everything lives in <code>projects.json</code>: one record per project, a <code>news</code> array per project and a <code>proposals</code> list. The page only reads that file.</p>
+  <p style="max-width:72ch">Everything lives in <code>projects.json</code>: one record per project, a <code>news</code> array per project and a <code>proposals</code> list. The carbon pricing tab reads <code>carbon_pricing.json</code> in the same way; its changes go through the same proposals.</p>
   <div class="steps">
     <div><b>1 · weekly</b><h3>Search each project</h3><p class="small">Name + plant + company, also in the local language; CINEA factsheets for IF projects; trade press and company releases.</p></div>
     <div><b>2</b><h3>Classify</h3><p class="small">Drop what is already logged; tag the rest: funding, milestone, timeline, delay, change, suspension, cancellation.</p></div>
@@ -225,6 +270,7 @@ pre#dec{background:var(--panel);padding:12px;border:1px solid var(--line);font-s
     <div><b>4</b><h3>Approve &amp; publish</h3><p class="small">You approve in the Review tab; the next run applies approved items and commits the new JSON to GitHub Pages.</p></div>
   </div>
   <p class="small">Money is shown in euro first, with the original currency in brackets, converted at the ECB average rate of the year of the news or source (2026: January–November average); rates and assumptions are in <code>review/fx.md</code>. «Cement operator» is the company that runs the plant, local name first and its group in brackets when the name does not already show it; «project partners» are technology suppliers, utilities, storage and transport companies and others.</p>
+  <p class="small" id="cpmethod"><b>Carbon pricing tab.</b> The four levels are a qualitative judgement of the burden on a typical clinker plant in 2026–2027, not a computed € per tonne of cement: <i>High</i> = EU-ETS-type price with shrinking free allocation or a border adjustment that bites; <i>Medium</i> = a real marginal price above an intensity standard or baseline; <i>Low</i> = in force but about 100% free allocation or a very low or heavily discounted price; <i>In preparation</i> = no cost yet. When two levels were possible the lower one was chosen and the reason is in the scheme notes. Sources are regulators, the ICAP factsheets and the World Bank Carbon Pricing Dashboard, plus trade and legal press where no official page was found; items that could not be confirmed carry a «to verify» tag. Last check: <span id="cpupd">n/a</span>; the log is in <code>review/carbon_pricing_check.md</code>.</p>
   <p class="small mute">Prototype data compiled on 5 December 2026. Inclusion: capture ≥50 kt CO₂/yr at a clinker-producing cement plant, CCS or CCU, any status from «announced» onward. Lime-only projects excluded. The list may be incomplete, especially outside Europe. Borders: Natural Earth.</p>
 </div></section>
 </main>
@@ -287,10 +333,9 @@ const show=p=>(src==='all'||(src==='if')===isIF(p))&&!(hideVague&&isVague(p))&&!
 
 const ZOOM={World:[[-45,-130],[65,150]],Europe:[[36,-10],[62,30]],'North America':[[28,-125],[56,-75]],Asia:[[5,65],[45,125]],Oceania:[[-47,112],[-9,179]]};
 // Tooltips: choose top / bottom / left / right (and shift along the edge) so the box stays inside the map container.
-function tipSize(html){const e=document.createElement('div');e.className='leaflet-tooltip';e.style.cssText='visibility:hidden;left:0;top:0;opacity:0';e.innerHTML=html;map.getContainer().appendChild(e);const r={w:e.offsetWidth||280,h:e.offsetHeight||300};e.remove();return r}
-function tipPlace(m,html,gap){
-  const t=m.getTooltip();if(!t)return;
-  const {w,h}=tipSize(html),W=map.getSize().x,H=map.getSize().y-20,M=6,g=(typeof gap==='function'?gap():gap)+8,pt=map.latLngToContainerPoint(m.getLatLng());
+function tipSize(html,mp=map){const e=document.createElement('div');e.className='leaflet-tooltip';e.style.cssText='visibility:hidden;left:0;top:0;opacity:0';e.innerHTML=html;mp.getContainer().appendChild(e);const r={w:e.offsetWidth||280,h:e.offsetHeight||300};e.remove();return r}
+function tipCalc(mp,pt,html,g){
+  const {w,h}=tipSize(html,mp),W=mp.getSize().x,H=mp.getSize().y-20,M=6;
   const fitR=pt.x+g+w<=W-M,fitL=pt.x-g-w>=M,fitT=pt.y-g-h>=M,fitB=pt.y+g+h<=H-M;
   const needSide=pt.x-w/2<M||pt.x+w/2>W-M;
   let dir;
@@ -300,14 +345,39 @@ function tipPlace(m,html,gap){
   let ox=0,oy=0;
   if(dir==='top'||dir==='bottom'){oy=dir==='top'?-g:g;const lo=M-(pt.x-w/2),hi=(W-M)-(pt.x+w/2);ox=hi<lo?lo:Math.min(Math.max(0,lo),hi)}
   else{ox=dir==='right'?g:-g;const lo=M-(pt.y-h/2),hi=(H-M)-(pt.y+h/2);oy=hi<lo?lo:Math.min(Math.max(0,lo),hi)}
-  t.options.direction=dir;t.options.offset=L.point(ox,oy);
   const side=dir==='left'||dir==='right';
-  m._tipArrow=side?['',Math.max(-h/2+12,Math.min(h/2-12,-oy))]:[Math.max(-w/2+12,Math.min(w/2-12,-ox)),''];
+  return {dir,ox,oy,arrow:side?['',Math.max(-h/2+12,Math.min(h/2-12,-oy))]:[Math.max(-w/2+12,Math.min(w/2-12,-ox)),'']};
 }
-function tipBind(m,html,gap){
-  m.on('mouseover click',()=>tipPlace(m,html,gap));            // registered before bindTooltip, so it runs before the tooltip opens
+function tipPlace(m,html,gap,mp=map){
+  const t=m.getTooltip();if(!t)return;
+  const r=tipCalc(mp,mp.latLngToContainerPoint(m.getLatLng()),html,(typeof gap==='function'?gap():gap)+8);
+  t.options.direction=r.dir;t.options.offset=L.point(r.ox,r.oy);m._tipArrow=r.arrow;
+}
+function tipArrow(m){m.on('tooltipopen',e=>{const el=e.tooltip.getElement(),a=m._tipArrow||['',''];el.style.setProperty('--ax',(a[0]||0)+'px');el.style.setProperty('--ay',(a[1]||0)+'px')})}
+function tipBind(m,html,gap,mp=map){
+  m.on('mouseover click',()=>tipPlace(m,html,gap,mp));            // registered before bindTooltip, so it runs before the tooltip opens
   m.bindTooltip(html,{direction:'top',offset:[0,-((typeof gap==='function'?gap():gap)+8)],opacity:1});
-  m.on('tooltipopen',e=>{const el=e.tooltip.getElement(),a=m._tipArrow||['',''];el.style.setProperty('--ax',(a[0]||0)+'px');el.style.setProperty('--ay',(a[1]||0)+'px')});
+  tipArrow(m);
+}
+// Tooltip that follows the pointer over a polygon; direction and offset are recomputed on every move so the box never leaves the map.
+function polyTip(l,html,mp){
+  const place=e=>{const t=l.getTooltip();if(!t)return;const r=tipCalc(mp,e.containerPoint,html,16);t.options.direction=r.dir;t.options.offset=L.point(r.ox,r.oy);l._tipArrow=r.arrow;const el=t.getElement();if(el){el.style.setProperty('--ax',(r.arrow[0]||0)+'px');el.style.setProperty('--ay',(r.arrow[1]||0)+'px')}};
+  l.on('mouseover mousemove',place);
+  l.bindTooltip(html,{direction:'top',opacity:1,sticky:true});
+  tipArrow(l);
+}
+// Ctrl (or Cmd) + wheel zooms the map, not the page; plain wheel keeps scrolling the page.
+function wheelZoom(mp){
+  let zt=null,zto=0;
+  mp.getContainer().addEventListener('wheel',e=>{
+    if(!(e.ctrlKey||e.metaKey))return;
+    e.preventDefault();
+    const dy=e.deltaMode===1?e.deltaY*16:e.deltaMode===2?e.deltaY*100:e.deltaY;
+    if(zt===null)zt=mp.getZoom();
+    zt=Math.max(mp.getMinZoom(),Math.min(18,zt-dy/240));
+    mp.setZoomAround(mp.mouseEventToContainerPoint(e),zt);
+    clearTimeout(zto);zto=setTimeout(()=>{zt=null},250);
+  },{passive:false});
 }
 function drawMap(world){
   map=L.map('mapbox',{zoomSnap:.25,scrollWheelZoom:false,worldCopyJump:true,minZoom:1.5}).fitBounds(ZOOM.Europe);
@@ -324,17 +394,7 @@ function drawMap(world){
   $('#legend').innerHTML=Object.keys(ST).map(s=>`<button type="button" class="lg" data-s="${s}" aria-pressed="true" title="Show / hide ${esc(ST[s])} projects"><i class="dot c-${s}"></i>${esc(ST[s])} (${P.filter(p=>p.status===s).length})</button>`).join('');
   $('#legend').addEventListener('click',e=>{const b=e.target.closest('.lg');if(!b)return;const s=b.dataset.s;offSt.has(s)?offSt.delete(s):offSt.add(s);syncLegend();applySrc()});
   rescale();map.on('zoom zoomend resize',rescale);
-  // Ctrl (or Cmd) + wheel zooms the map, not the page; plain wheel keeps scrolling the page.
-  let zt=null,zto=0;
-  map.getContainer().addEventListener('wheel',e=>{
-    if(!(e.ctrlKey||e.metaKey))return;
-    e.preventDefault();
-    const dy=e.deltaMode===1?e.deltaY*16:e.deltaMode===2?e.deltaY*100:e.deltaY;
-    if(zt===null)zt=map.getZoom();
-    zt=Math.max(map.getMinZoom(),Math.min(18,zt-dy/240));
-    map.setZoomAround(map.mouseEventToContainerPoint(e),zt);
-    clearTimeout(zto);zto=setTimeout(()=>{zt=null},250);
-  },{passive:false});
+  wheelZoom(map);
 }
 function syncLegend(){document.querySelectorAll('#legend .lg').forEach(b=>b.setAttribute('aria-pressed',!offSt.has(b.dataset.s)))}
 // Dot size follows the zoom: full size from the Europe view upwards, shrinking linearly down to MINF at the world view.
@@ -418,37 +478,157 @@ function feed(){
   $('#feed').innerHTML=all.map(n=>`<li><span class="d">${esc(n.d)}</span> · <b>${esc(n.p.name)}</b><br><span class="k k-${esc(n.k)}">${esc(n.k)}</span><a href="${esc(n.u)}">${esc(n.t)}</a></li>`).join('')||'<li class="mute">No news with these filters.</li>';
 }
 
+// carbon pricing
+let CP=null,cmap=null,cneedFit=false,cSelId=null,cpSortK='level',cpSortD=-1;
+const LVR={prep:1,low:2,medium:3,high:4},LVK=['high','medium','low','prep'];
+const CPST={in_force:'In force',pilot:'Pilot',development:'In development'};
+const CPCEM={yes:'Included',planned:'Planned',noplant:'In scope, no operating plant'};
+const CPBD={in_force:'In force',scheduled:'Scheduled',proposed:'Proposed',none:'None'};
+const cpLayers={};
+const cpS=id=>CP.schemes.find(s=>s.id===id);
+const lvChip=l=>`<span class="chip cl-${esc(l)}">${esc(CP.levels[l]?.label||l)}</span>`;
+const firstBit=t=>{t=String(t||'');const m=t.match(/^(.{20,150}?)(?:[;.](?:\s|$)|$)/);return(m?m[1]:t.slice(0,150)).trim()};
+const bdLine=s=>s.borderStatus==='none'?'No border measure':`${CPBD[s.borderStatus]}: ${firstBit(s.border)}`;
+const startTxt=s=>`${CPST[s.status]||s.status}${s.start?' · '+s.start:''}`;
+function cpPrimary(list){return [...list].sort((a,b)=>LVR[b.level]-LVR[a.level])[0]}
+function cpBorderOf(list){return list.some(s=>['in_force','scheduled'].includes(s.borderStatus))?'f':list.some(s=>s.borderStatus==='proposed')?'p':null}
+function cpTip(list){
+  const s=cpPrimary(list),rest=list.filter(x=>x!==s);
+  return `<b>${esc(s.name)}</b><br><span class="mute">${esc(s.type)} · ${esc(startTxt(s))}</span><br>Cement: ${esc(CPCEM[s.cement]||s.cement)} · ${lvChip(s.level)}<br><span class="small">${esc(bdLine(s))}</span>${rest.length?`<br><span class="small mute">Also: ${rest.map(x=>esc(x.name)).join('; ')}</span>`:''}`;
+}
+function cpDetail(){
+  const el=$('#cpdetail');
+  if(!cSelId){
+    el.innerHTML=`<b>Click a coloured country or state</b><p class="small mute">to see its scheme: price, support mechanisms, border protection, key dates and sources. Rows in the table below open here too.</p><div class="plist" style="margin-top:10px">${LVK.map(l=>`<div class="small" style="display:flex;gap:8px;align-items:center;margin:4px 0"><i class="dot cl-${l}"></i>${esc(CP.levels[l].label)}: ${CP.schemes.filter(s=>s.level===l).length} schemes</div>`).join('')}</div>`;return}
+  const s=cpS(cSelId),also=CP.schemes.filter(x=>x!==s&&x.geo&&s.geo&&[...(x.geo.countries||[]).filter(c=>(s.geo.countries||[]).includes(c)),...(x.geo.usStates||[]).filter(c=>(s.geo.usStates||[]).includes(c))].length);
+  const kd=[...s.keyDates].sort((a,b)=>cpKey(a.d).localeCompare(cpKey(b.d)));
+  el.innerHTML=`<button type="button" class="back" style="all:unset;cursor:pointer;font-size:13px;text-decoration:underline">← All schemes</button>
+  <div style="margin-top:8px">${lvChip(s.level)} ${s.needsVerification?'<span class="tv" title="Some facts could not be confirmed against an official source">to verify</span>':''}</div>
+  <h3>${esc(s.name)}</h3><div class="mute small">${esc(s.jurisdiction)}</div>
+  <dl><dt>Type</dt><dd>${esc(s.type)}</dd><dt>Status</dt><dd>${esc(startTxt(s))}</dd><dt>Cement</dt><dd>${esc(CPCEM[s.cement]||s.cement)}</dd><dt>Price</dt><dd>${esc(s.priceNote||'–')}</dd><dt>Support</dt><dd>${esc(s.support||'–')}</dd><dt>Border</dt><dd><b>${esc(CPBD[s.borderStatus])}.</b> ${esc(s.border||'')}</dd></dl>
+  <h4>Key dates</h4><ul>${kd.map(k=>`<li class="${cpFut(k.d)?'fut':''}"><b>${esc(k.d)}</b> ${esc(k.t)}</li>`).join('')||'<li class="mute">None listed</li>'}</ul>
+  ${s.notes?`<h4>Notes</h4><p class="small" style="margin:0">${esc(s.notes)}</p>`:''}
+  <h4>Sources</h4><ul>${s.sources.map(x=>`<li><a href="${esc(x.u)}" rel="noopener">${esc(x.t)}</a></li>`).join('')}</ul>
+  ${also.length?`<h4>Also in this jurisdiction</h4><ul class="plist">${also.map(x=>`<li><button type="button" data-id="${esc(x.id)}">${lvChip(x.level)} ${esc(x.name)}</button></li>`).join('')}</ul>`:''}`;
+}
+function cpSelect(id,fly){
+  cSelId=id;
+  Object.entries(cpLayers).forEach(([k,ls])=>ls.forEach(l=>{const e=l.getElement();if(e)e.classList.toggle('csel',k===id)}));
+  cpDetail();
+  if(id&&fly&&cmap){const ls=cpLayers[id]||[];if(ls.length){const b=L.featureGroup(ls).getBounds();if(b.isValid())cmap.fitBounds(b,{maxZoom:5,padding:[30,30],animate:false})}
+    $('#cmapbox').scrollIntoView({block:'nearest',behavior:'smooth'})}
+}
+// Dates are YYYY, YYYY-MM or YYYY-MM-DD; a year-only date sorts after every dated item of that year.
+const cpKey=d=>d+(d.length===4?'-13-00':d.length===7?'-32':'');
+const cpToday=()=>new Date().toISOString().slice(0,10);
+const cpFut=d=>d>cpToday().slice(0,d.length);
+function cpMap(world,states){
+  cmap=L.map('cmapbox',{zoomSnap:.25,scrollWheelZoom:false,worldCopyJump:true,minZoom:1.5}).fitBounds(ZOOM.World);
+  cneedFit=!cmap.getContainer().clientWidth;
+  const byC={},byS={};
+  CP.schemes.forEach(s=>{(s.geo?.countries||[]).forEach(c=>(byC[c]=byC[c]||[]).push(s));(s.geo?.usStates||[]).forEach(c=>(byS[c]=byS[c]||[]).push(s))});
+  const mk=(data,idx)=>{
+    const lay=L.geoJSON(data,{style:f=>{const l=idx[f.properties.n];return{className:'land'+(l?' cp-lv-'+cpPrimary(l).level:'')}},
+      onEachFeature:(f,l)=>{const list=idx[f.properties.n];if(!list){l.options.interactive=false;return}
+        const p=cpPrimary(list);(cpLayers[p.id]=cpLayers[p.id]||[]).push(l);
+        list.forEach(s=>{if(s!==p)(cpLayers[s.id]=cpLayers[s.id]||[]).push(l)});
+        polyTip(l,cpTip(list),cmap);
+        l.on('mouseover',()=>l.getElement()?.classList.add('hov'));l.on('mouseout',()=>l.getElement()?.classList.remove('hov'));
+        l.on('click',()=>cpSelect(p.id,false))}}).addTo(cmap);
+    L.geoJSON(data,{filter:f=>idx[f.properties.n]&&cpBorderOf(idx[f.properties.n]),style:f=>({className:'cp-ol '+(cpBorderOf(idx[f.properties.n])==='f'?'cp-ol-f':'cp-ol-p')}),interactive:false}).addTo(cmap);
+    return lay};
+  mk(world,byC);if(states)mk(states,byS);
+  cmap.attributionControl.addAttribution('Borders: Natural Earth');
+  wheelZoom(cmap);
+}
+function cpLegend(){
+  $('#cpleg').innerHTML=LVK.slice().reverse().map(l=>`<div class="r"><i class="sw ${l}"></i><div><b>${esc(CP.levels[l].label)}</b> <span>${esc(CP.levels[l].desc)}</span></div></div>`).join('')
+   +`<div class="r"><i class="sw"></i><div><b>No scheme found</b> <span>No cement-covering scheme identified, or country not screened.</span></div></div>`
+   +`<div class="r"><i class="sw of"></i><div><b>Thick orange outline</b> <span>Border carbon measure in force or scheduled.</span></div></div>`
+   +`<div class="r"><i class="sw op"></i><div><b>Dashed orange outline</b> <span>Border measure proposed (recommended or under official evaluation, not enacted).</span></div></div>`
+   +`<p class="small mute" style="margin:6px 0 0;max-width:80ch">${esc(CP.levelNote||'')} The highest level wins where two schemes overlap. Hover for the basics, click for the full record. Ctrl + scroll zooms the map.</p>`;
+}
+function cpRows(){
+  const q=$('#cpq').value.trim().toLowerCase(),fl=$('#cplv').value,fb=$('#cpbd').value,fs=$('#cpst').value;
+  const rows=CP.schemes.filter(s=>(!fl||s.level===fl)&&(!fb||s.borderStatus===fb)&&(!fs||s.status===fs)&&(!q||JSON.stringify([s.name,s.jurisdiction,s.type,s.support,s.border,s.priceNote]).toLowerCase().includes(q)));
+  return rows.sort((a,b)=>cpSortK==='jur'?a.jurisdiction.localeCompare(b.jurisdiction,'en')*cpSortD:((LVR[a.level]-LVR[b.level])*cpSortD||a.jurisdiction.localeCompare(b.jurisdiction,'en')));
+}
+const CPCOLS=[['Jurisdiction','jur','k-jur',true],['Scheme','name','k-name'],['Type','type','k-type'],['Status / start','status','k-status'],['Cement','cement','k-cement'],['Level','level','k-level',true],['Support mechanisms','support','k-support'],['Border protection','border','k-border'],['Key dates','dates','k-dates'],['Sources','src','k-src']];
+function cpTable(){
+  const rows=cpRows();
+  $('#cptbl thead tr').innerHTML=CPCOLS.map(([h,k,c,srt])=>`<th class="${c}${srt?'':' ns'}" ${srt?`data-k="${k}"`:''} ${srt&&k===cpSortK?`aria-sort="${cpSortD>0?'ascending':'descending'}"`:''}>${h}</th>`).join('');
+  $('#cptbl tbody').innerHTML=rows.map(s=>`<tr class="click" data-id="${esc(s.id)}"><td class="k-jur">${esc(s.jurisdiction)}</td><td class="k-name"><b>${esc(s.name)}</b>${s.needsVerification?' <span class="tv">to verify</span>':''}${s.priceNote?`<div class="small mute">${esc(s.priceNote)}</div>`:''}</td><td class="k-type">${esc(s.type)}</td><td class="k-status">${esc(startTxt(s))}</td><td class="k-cement">${esc(CPCEM[s.cement]||s.cement)}</td><td class="k-level">${lvChip(s.level)}</td><td class="k-support">${esc(s.support||'')}</td><td class="k-border"><b>${esc(CPBD[s.borderStatus])}</b>${s.borderStatus==='none'?'':'. '+esc(s.border||'')}</td><td class="k-dates"><ul>${[...s.keyDates].sort((a,b)=>cpKey(a.d).localeCompare(cpKey(b.d))).map(k=>`<li class="${cpFut(k.d)?'fut':''}"><b>${esc(k.d)}</b> ${esc(k.t)}</li>`).join('')}</ul></td><td class="k-src srcn">${s.sources.map((x,i)=>`<a href="${esc(x.u)}" rel="noopener" title="${esc(x.t)}" aria-label="Source ${i+1}: ${esc(x.t)}">${i+1}</a>`).join('')}</td></tr>`).join('');
+  $('#cpcnt').textContent=`${rows.length} of ${CP.schemes.length} schemes`;
+}
+function cpTimeline(){
+  const all=CP.schemes.flatMap(s=>s.keyDates.map(k=>({...k,s}))).sort((a,b)=>cpKey(a.d).localeCompare(cpKey(b.d)));
+  let h='',done=false;
+  all.forEach(k=>{const f=cpFut(k.d);if(f&&!done){done=true;h+=`<li class="now" aria-hidden="true">Today · ${esc(cpToday())}</li>`}
+    h+=`<li class="${f?'fut':''}"><span class="d">${esc(k.d)}</span><span><button type="button" data-id="${esc(k.s.id)}">${esc(k.s.name)}</button> · ${esc(k.t)}</span></li>`});
+  $('#cptl').innerHTML=h;
+}
+function cpFix(){cmap.invalidateSize();const el=cmap.getContainer();if(cneedFit&&el.clientWidth){cneedFit=false;const b=document.querySelector('#czoomseg [aria-pressed=true]');cmap.fitBounds(ZOOM[b?b.dataset.z:'World'],{animate:false})}}
+function carbon(world,states){
+  if(!CP){$('#v-carbon .wrap').insertAdjacentHTML('beforeend','<p class="mute">Could not load the carbon pricing data.</p>');return}
+  $('#cpupd').textContent=new Date(CP.updated+'T12:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'});
+  cpMap(world,states);cpLegend();cpDetail();
+  LVK.forEach(l=>$('#cplv').insertAdjacentHTML('beforeend',`<option value="${l}">${esc(CP.levels[l].label)}</option>`));
+  Object.entries(CPBD).forEach(([k,v])=>$('#cpbd').insertAdjacentHTML('beforeend',`<option value="${k}">${esc(v)}</option>`));
+  Object.entries(CPST).forEach(([k,v])=>$('#cpst').insertAdjacentHTML('beforeend',`<option value="${k}">${esc(v)}</option>`));
+  ['#cpq','#cplv','#cpbd','#cpst'].forEach(s=>$(s).addEventListener('input',cpTable));
+  $('#cptbl thead').addEventListener('click',e=>{const k=e.target.closest('th')?.dataset.k;if(!k)return;cpSortD=k===cpSortK?-cpSortD:(k==='jur'?1:-1);cpSortK=k;cpTable()});
+  $('#cptbl tbody').addEventListener('click',e=>{if(e.target.closest('a'))return;const r=e.target.closest('tr');if(r)cpSelect(r.dataset.id,true)});
+  $('#cptl').addEventListener('click',e=>{const b=e.target.closest('button');if(b)cpSelect(b.dataset.id,true)});
+  $('#cpdetail').addEventListener('click',e=>{if(e.target.closest('.back'))return cpSelect(null);const b=e.target.closest('.plist button');if(b)cpSelect(b.dataset.id,true)});
+  $('#czoomseg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;document.querySelectorAll('#czoomseg button').forEach(x=>x.setAttribute('aria-pressed',x===b));cmap.fitBounds(ZOOM[b.dataset.z])});
+  cpTable();cpTimeline();
+  $('#cprep').innerHTML=(CP.reports||[]).map(r=>`<li><a href="${esc(r.u)}" rel="noopener">${esc(r.t)}</a></li>`).join('')||'<li class="mute">None listed.</li>';
+}
+
 // review
 let dec={};try{dec=JSON.parse(localStorage.getItem('ccs-dec')||'{}')}catch(e){}
+// A carbon pricing proposal has target:"cp:<scheme id>" and reason/source instead of why/u; normalise both kinds into one shape.
+const CPF={level:v=>CP?.levels[v]?.label||v,status:v=>CPST[v]||v,cement:v=>CPCEM[v]||v,borderStatus:v=>CPBD[v]||v};
+function propInfo(r){
+  const tg=String(r.target||r.project||''),cp=tg.startsWith('cp:'),sid=cp?tg.slice(3):null,sc=cp&&CP?CP.schemes.find(x=>x.id===sid):null;
+  const isNew=cp&&r.field==='new',obj=v=>v&&typeof v==='object';
+  const f=v=>isNew&&obj(v)?`${v.name||v.id} (${v.jurisdiction||''})`:obj(v)?JSON.stringify(v):cp?(CPF[r.field]?CPF[r.field](v):v):(r.field==='status'?ST[v]||v:v);
+  const name=cp?(sc?.name||(isNew&&obj(r.to)?r.to.name:null)||sid):(P.find(x=>x.id===r.project)?.name||r.project);
+  return {cp,tg,name,why:r.why||r.reason||'',u:r.u||r.source||'',from:isNew?'new scheme':f(r.from),to:f(r.to),isNew};
+}
+function propCard(r,i){
+  return `<div class="prop"><div><span class="small mute">${esc(r.id)} · ${esc(r.field)}</span><h3>${esc(i.name)}</h3>
+    <div class="chg"><s>${esc(i.from)}</s> → <b>${esc(i.to)}</b></div><p class="small" style="margin:0">${esc(i.why)} ${i.u?`<a href="${esc(i.u)}">source</a>`:''}</p></div>
+    <div class="acts"><button type="button" class="ok" data-id="${esc(r.id)}" data-v="approve" aria-pressed="${dec[r.id]==='approve'}">Approve</button><button type="button" class="no" data-id="${esc(r.id)}" data-v="reject" aria-pressed="${dec[r.id]==='reject'}">Reject</button></div></div>`;
+}
 function review(){
-  const pr=D.proposals||[];
-  $('#props').innerHTML=pr.map(r=>{const p=P.find(x=>x.id===r.project);const f=v=>r.field==='status'?ST[v]||v:v;
-    return `<div class="prop"><div><span class="small mute">${esc(r.id)} · ${esc(r.field)}</span><h3>${esc(p?.name||r.project)}</h3>
-    <div class="chg"><s>${esc(f(r.from))}</s> → <b>${esc(f(r.to))}</b></div><p class="small" style="margin:0">${esc(r.why)} <a href="${esc(r.u)}">source</a></p></div>
-    <div class="acts"><button type="button" class="ok" data-id="${esc(r.id)}" data-v="approve" aria-pressed="${dec[r.id]==='approve'}">Approve</button><button type="button" class="no" data-id="${esc(r.id)}" data-v="reject" aria-pressed="${dec[r.id]==='reject'}">Reject</button></div></div>`}).join('')||'<p class="mute">Nothing waiting.</p>';
-  const lines=pr.filter(r=>dec[r.id]).map(r=>`${dec[r.id].toUpperCase()} ${r.id} (${r.project} ${r.field}: ${r.from} → ${r.to})`);
+  const pr=(D.proposals||[]).map(r=>({r,i:propInfo(r)})),pj=pr.filter(x=>!x.i.cp),cp=pr.filter(x=>x.i.cp);
+  $('#props').innerHTML=(pj.map(x=>propCard(x.r,x.i)).join('')||(cp.length?'':'<p class="mute">Nothing waiting.</p>'))
+    +(cp.length?`<h3 class="small" style="margin:${pj.length?'26px':'0'} 0 10px;text-transform:uppercase;letter-spacing:.05em;color:var(--mute)">Carbon pricing · ${cp.length} proposal${cp.length>1?'s':''}</h3>${cp.map(x=>propCard(x.r,x.i)).join('')}`:'');
+  const lines=pr.filter(x=>dec[x.r.id]).map(({r,i})=>`${dec[r.id].toUpperCase()} ${r.id} (${i.tg||r.project} ${r.field}: ${i.isNew?'new scheme':r.from} → ${i.isNew&&r.to&&typeof r.to==='object'?(r.to.name||r.to.id):r.to})`);
   const txt=lines.length?lines.join('\n'):'No decisions yet.';
   $('#dec').textContent=txt;
-  $('#pend').textContent=pr.filter(r=>!dec[r.id]).length;
+  $('#pend').textContent=pr.filter(x=>!dec[x.r.id]).length;
   $('#issue').href=`https://github.com/${REPO}/issues/new?labels=decisions&title=${encodeURIComponent('Decisions '+D.updated)}&body=${encodeURIComponent(txt)}`;
 }
 $('#props').addEventListener('click',e=>{const b=e.target.closest('button[data-v]');if(!b)return;dec[b.dataset.id]=dec[b.dataset.id]===b.dataset.v?undefined:b.dataset.v;try{localStorage.setItem('ccs-dec',JSON.stringify(dec))}catch(e){}review()});
 $('#copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('#dec').textContent);$('#copy').textContent='Copied'}catch(e){$('#copy').textContent='Select the text below'}setTimeout(()=>$('#copy').textContent='Copy decisions',1600)});
 
 // routing
-const VIEWS=['map','register','news','outlook','review','method'];
+const VIEWS=['map','register','news','outlook','carbon','review','method'];
 function route(){const v=VIEWS.includes(location.hash.slice(1))?location.hash.slice(1):'map';
   VIEWS.forEach(k=>$('#v-'+k).classList.toggle('on',k===v));
   document.querySelectorAll('nav.tabs a').forEach(a=>{if(a.dataset.v===v)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
-  if(v==='map'&&map)setTimeout(fixMap,0);}
+  if(v==='map'&&map)setTimeout(fixMap,0);
+  if(v==='carbon'&&cmap)setTimeout(cpFix,0);}
 // A map created while its tab is hidden has size 0 and fits to the minimum zoom (the whole world); refit to the selected region once it is visible.
 let needFit=false;
 function fixMap(){map.invalidateSize();const el=map.getContainer();if(needFit&&el.clientWidth){needFit=false;const b=document.querySelector('#zoomseg [aria-pressed=true]');map.fitBounds(ZOOM[b?b.dataset.z:'Europe'],{animate:false})}}
 addEventListener('hashchange',route);route();
 function openP(id){location.hash='map';const p=P.find(x=>x.id===id);if(!p)return;if(!show(p)){src='all';offSt.clear();syncLegend();document.querySelectorAll('#srcseg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s==='all'));applySrc()}setTimeout(()=>{map.invalidateSize();map.setView([p.lat,p.lon],6);detail(p);markers[id].openTooltip()},30)}
 
-Promise.all(['data/projects.json','data/world.geo.json'].map(u=>fetch(u).then(r=>r.json()))).then(([d,world])=>{
-  D=d;P=d.projects;d.hubs.forEach(h=>H[h.id]=h);
+Promise.all(['data/projects.json','data/world.geo.json'].map(u=>fetch(u).then(r=>r.json())).concat(['data/carbon_pricing.json','data/us-states.geo.json'].map(u=>fetch(u).then(r=>r.ok?r.json():null).catch(()=>null)))).then(([d,world,cp,states])=>{
+  D=d;CP=cp;P=d.projects;d.hubs.forEach(h=>H[h.id]=h);
   $('#stamp').textContent=`Data as of ${new Date(d.updated+'T12:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'})}`;
   drawMap(world);plist();outlook();$('#cchart').addEventListener('click',e=>{const r=e.target.closest('rect[data-s]'),l=e.target.closest('[data-yr]');if(r)cSel={y:+r.dataset.y,st:r.dataset.s};else if(l)cSel={y:+l.dataset.yr,st:null};else return;outlook()});$('#cdetail').addEventListener('click',e=>{const b=e.target.closest('.plist button');if(b)openP(b.dataset.id)});$('#cseg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cKey=b.dataset.o;document.querySelectorAll('#cseg button').forEach(x=>x.setAttribute('aria-pressed',x===b));outlook()});
   $('#detail').addEventListener('click',e=>{if(e.target.closest('.back'))return plist();const sb=e.target.closest('.sortb');if(sb){plSort=sb.dataset.o;return plist()}const b=e.target.closest('.plist button');if(b){const p=P.find(x=>x.id===b.dataset.id);map.setView([p.lat,p.lon],6);detail(p)}});
@@ -468,7 +648,7 @@ Promise.all(['data/projects.json','data/world.geo.json'].map(u=>fetch(u).then(r=
   const nv=P.filter(isVague).length;
   const setV=v=>{hideVague=v;['#hidev','#hidev2'].forEach(s=>{$(s).setAttribute('aria-pressed',v);$(s).textContent=(v?'Show':'Hide')+` vague projects (${nv})`});applySrc();table()};
   ['#hidev','#hidev2'].forEach(s=>$(s).addEventListener('click',()=>setV(!hideVague)));setV(false);
-  table();timeline();feed();review();route();
+  table();timeline();feed();try{carbon(world,states)}catch(err){console.error('carbon tab',err)}review();route();
 }).catch(err=>{$('#stamp').textContent='Could not load data: '+err.message});
 }
 </script>

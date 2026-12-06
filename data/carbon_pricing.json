@@ -64,9 +64,9 @@
    "start": "2005",
    "cement": "yes",
    "level": "high",
-   "priceNote": "EUA ~€88/t at start of 2026",
-   "support": "Benchmark-based free allocation. 2026 reform proposal (July 2026): post-2030 free allocation conditional on verified 'Invest in EU Decarbonisation Plans' (invest 100% of the value of free allocation); for CBAM sectors 15% of phased-out free allocation reintroduced from 2028 and full phase-out moved from 2034 to 2038; extra €6bn free allocation 2026-2030; Industrial Decarbonisation Bank (€100bn, €30bn Investment Booster). Innovation Fund grants.",
-   "border": "EU CBAM definitive since 1 Jan 2026; cement covered incl. indirect emissions; certificates reduced for remaining EU free allocation and for carbon price paid in country of origin. Swiss-origin goods exempt (linked ETS).",
+   "priceNote": "EUA about €79/t (Dec-26 contract, 17 Jul 2026)",
+   "support": "Benchmark-based free allocation, being replaced for CBAM sectors (incl. cement) by CBAM. Commission reform proposal (17 Jul 2026): free allocation and leakage protection extended to 2040; from 2031 conditional on a verified decarbonisation investment plan (80% released at approval, 20% on delivered cuts); for CBAM sectors 15% of the phased-out free allocation is reintroduced from 2028 and the phase-out is stretched to 2038. Innovation Fund grants.",
+   "border": "EU CBAM definitive period since 1 Jan 2026; cement covered; certificates are reduced for remaining EU free allocation and for carbon price paid in the country of origin. Swiss-origin goods are excluded (linked ETS); UK exemption agreed for 1 Jan 2028 (pending EU legislation).",
    "borderStatus": "in_force",
    "keyDates": [
     {
@@ -75,7 +75,11 @@
     },
     {
      "d": "2026-07",
-     "t": "Commission ETS reform proposal"
+     "t": "Commission ETS reform proposal (17 Jul)"
+    },
+    {
+     "d": "2027-03",
+     "t": "Reform agreement targeted (end of Q1 2027)"
     },
     {
      "d": "2028",
@@ -87,18 +91,18 @@
     },
     {
      "d": "2038",
-     "t": "Proposed end of free allocation for CBAM sectors"
+     "t": "Proposed end of free-allocation phase-out for CBAM sectors"
     }
    ],
-   "notes": "Reform is a proposal under co-decision; dates may change.",
+   "notes": "Reform is a Commission proposal under co-decision (agreement targeted for end Q1 2027); dates may change. Earlier text on an extra €6bn of free allocation 2026-2030 and an Industrial Decarbonisation Bank (€100bn) was not found in the sources opened on 6 Dec 2026 and has been dropped from 'support'.",
    "sources": [
-    {
-     "t": "S&P Global – Brussels redesigns ETS",
-     "u": "https://www.spglobal.com/energy/en/news-research/latest-news/natural-gas/071726-brussels-redesigns-business-friendly-ets-with-slower-emissions-cuts"
-    },
     {
      "t": "ICAP – EU ETS reform proposal",
      "u": "https://icapcarbonaction.com/en/node/1159"
+    },
+    {
+     "t": "S&P Global – Brussels redesigns ETS",
+     "u": "https://www.spglobal.com/energy/en/news-research/latest-news/natural-gas/071726-brussels-redesigns-business-friendly-ets-with-slower-emissions-cuts"
     },
     {
      "t": "OECD – CBAM framework and key features",
@@ -125,11 +129,11 @@
    "cement": "yes",
    "level": "high",
    "priceNote": "Linked to EUA",
-   "support": "Rules aligned with EU ETS (benchmark free allocation).",
+   "support": "Rules aligned with EU ETS (benchmark-based free allocation).",
    "border": "No own CBAM; Swiss-origin goods exempt from EU CBAM thanks to linkage.",
    "borderStatus": "none",
    "keyDates": [],
-   "notes": "",
+   "notes": "Cement coverage of the Swiss ETS is not stated on the KPMG page; it is standard knowledge that the Swiss cement plants are in the ETS (to be confirmed against the ICAP Swiss factsheet).",
    "sources": [
     {
      "t": "KPMG Switzerland – CBAM",
@@ -151,18 +155,26 @@
    "start": "2021",
    "cement": "yes",
    "level": "high",
-   "priceNote": "UKA below EUA; CBAM rate set quarterly from average UK ETS price",
-   "support": "Free allocation for CBAM sectors phased out over ~9 years from 2027; from 2028 aligned with EU phase-out trajectory. Cement excluded from Energy Intensive Industries compensation.",
-   "border": "UK CBAM from 1 Jan 2027 covering cement; rate = UK ETS price adjusted for free allocation; mutual exemption with EU/EEA/Switzerland agreed.",
+   "priceNote": "UKA below EUA; CBAM rate set quarterly from the average UK ETS auction price, adjusted for free allocation",
+   "support": "Free allocation for CBAM sectors phased out in line with the EU schedule from 2028. Cement is excluded from Energy Intensive Industries compensation although it meets the thresholds (MPA, Jan 2026).",
+   "border": "UK CBAM from 1 Jan 2027 covering cement (taxpayers register with HMRC above £50,000 of CBAM goods; first payments end May 2028). UK-EU ETS linking deal agreed 20 Nov 2026: UK exempts EU/EEA/Swiss goods from 1 Jan 2027; EU exempts UK goods from 1 Jan 2028, pending EU legislation; either side can suspend the exemption.",
    "borderStatus": "scheduled",
    "keyDates": [
     {
      "d": "2027-01",
-     "t": "UK CBAM starts; second allocation period 2027-2030 begins"
+     "t": "UK CBAM starts; EU/EEA/Swiss goods exempt"
+    },
+    {
+     "d": "2028-01",
+     "t": "EU exempts UK goods; linked carbon markets fully operational (target)"
+    },
+    {
+     "d": "2028-05",
+     "t": "First UK CBAM payments due (end of May)"
     },
     {
      "d": "2028",
-     "t": "Alignment with EU free-allocation phase-out"
+     "t": "UK free allocation phased out in line with EU"
     }
    ],
    "notes": "",
@@ -176,7 +188,7 @@
      "u": "https://www.jonesday.com/de/insights/2026/06/the-new-uk-carbon-border-adjustment-mechanism"
     },
     {
-     "t": "Eurometal – UK-EU mutual CBAM accord",
+     "t": "Eurometal – UK-EU ETS linking and mutual CBAM exemption",
      "u": "https://eurometal.net/?p=44471"
     },
     {
@@ -196,22 +208,38 @@
    },
    "type": "ETS",
    "status": "in_force",
-   "start": "2021",
-   "cement": "yes",
-   "level": "low",
-   "priceNote": "To verify",
-   "support": "Modelled on EU ETS; details to verify.",
+   "start": "2020",
+   "cement": "noplant",
+   "level": "prep",
+   "priceNote": "No meaningful price signal for cement",
+   "support": "Cap-and-trade modelled on the EU ETS with free allocation (grandfathering) to the few covered installations. Cement is in the legal scope but no cement plant operates in Montenegro (a plant is planned at Pljevlja); in practice only three installations are covered (Pljevlja coal power, KAP aluminium, Toscelik steel).",
    "border": "None",
    "borderStatus": "none",
-   "keyDates": [],
-   "notes": "Needs verification (cement plant coverage, price, allocation). Bosnia and Herzegovina and North Macedonia have announced similar intentions.",
-   "sources": [
+   "keyDates": [
     {
-     "t": "Global Cement – How the CBAM affects cement exporters",
-     "u": "https://www.globalcement.com/news/14975-too-taxing-how-the-cbam-affects-cement-exporters-to-the-eu"
+     "d": "2020-02",
+     "t": "ETS begins operations (three installations)"
     }
    ],
-   "needsVerification": true
+   "notes": "Level 'In preparation' because no clinker plant faces a price today. Start year corrected from 2021 to 2020 (ICAP: operations began Feb 2020; the 2022 Global Cement article says Feb 2021). EPCG/Eko tim say Montenegro still lacks an ETS able to reduce CBAM costs. Bosnia and Herzegovina and North Macedonia: announced plans only (see toResearch).",
+   "sources": [
+    {
+     "t": "ICAP – Montenegro ETS factsheet",
+     "u": "https://icapcarbonaction.com/en/ets-pdf-download/113"
+    },
+    {
+     "t": "IEA – Montenegro ETS law (scope incl. cement)",
+     "u": "https://www.iea.org/policies/19299"
+    },
+    {
+     "t": "Global Cement – How the CBAM affects cement exporters (2022)",
+     "u": "https://www.globalcement.com/news/14975-too-taxing-how-the-cbam-affects-cement-exporters-to-the-eu"
+    },
+    {
+     "t": "Global Cement – new cement plant planned in Pljevlja",
+     "u": "https://www.globalcement.com/news/itemlist/tag/Montenegro"
+    }
+   ]
   },
   {
    "id": "cn-ets",
@@ -224,28 +252,36 @@
    },
    "type": "ETS (intensity-based, moving to absolute cap)",
    "status": "in_force",
-   "start": "2021 (cement from 2025)",
+   "start": "2021 (cement from 2024 emissions)",
    "cement": "yes",
    "level": "low",
-   "priceNote": "CEA price; only units above benchmark need purchasing",
-   "support": "Free allocation based on output and intensity benchmarks, direct emissions only (~3,700 entities in steel, cement, aluminium). CCER offsets usable for compliance.",
+   "priceNote": "CEA about RMB 95/t in Nov 2026 (RMB 94.5-99.8 in Oct); only emissions above the allocation need purchasing",
+   "support": "Output- and intensity-based free allocation per clinker line: 2024 allocation equals verified emissions; for 2025-26 allocation stays intensity-based and tightens towards benchmarks (2025 pre-allocation 70% of 2024 emissions). Energy and process CO2, direct emissions only (indirect excluded). CCER offsets up to 5% of verified emissions. About 3,700 entities in power, steel, cement and aluminium.",
    "border": "None",
    "borderStatus": "none",
    "keyDates": [
+    {
+     "d": "2025-03",
+     "t": "Work plan extends ETS to steel, cement, aluminium"
+    },
     {
      "d": "2025-11",
      "t": "2024-25 allocation plan for steel, cement, aluminium"
     },
     {
+     "d": "2026-12",
+     "t": "Surrender deadline for 2025 emissions"
+    },
+    {
      "d": "2027",
-     "t": "Absolute caps for some sectors"
+     "t": "Phase 2: tighter benchmarks; absolute caps for some sectors"
     },
     {
      "d": "2030",
-     "t": "Cap-and-trade with free allocation + auctioning"
+     "t": "Cap-and-trade with free allocation + auctioning (aim)"
     }
    ],
-   "notes": "",
+   "notes": "First compliance deadline for cement (2024 emissions) was end-2025; 2025 surrender is due by end-December 2026. Level 'Low': intensity-based, near-full free allocation, CEA price about €11/t.",
    "sources": [
     {
      "t": "ICAP – 2024-25 allocation plan",
@@ -258,6 +294,10 @@
     {
      "t": "ICAP – Expansion to cement, steel, aluminium",
      "u": "https://icapcarbonaction.com/fr/node/1062"
+    },
+    {
+     "t": "Yicai – CEA monthly market report (Oct 2026)",
+     "u": "https://www.yicai.com/news/103456759.html"
     }
    ]
   },
@@ -275,8 +315,8 @@
    "start": "2026 pilot; 2028 first compliance period",
    "cement": "yes",
    "level": "prep",
-   "priceNote": "No cost in pilot (100% free)",
-   "support": "Pilot 2026-27 for installations >50 kt: 2026 reporting only, 100% free allocation for 2027 emissions; benchmark-based. Full phase 2028-35 with free allocation + auctions on EXIST and a supplementary allowance price tool.",
+   "priceNote": "No cost in the pilot (100% free for 2027 emissions; 2026 is reporting only); voluntary complementary price mechanism",
+   "support": "Pilot 2026-27, installations of 50 kt CO2 and above (Argus): 2026 MRV only, 100% free allocation for 2027 emissions, surrender by the last working day of Nov 2028; no banking into the full period. Full period 2028-35 (2028-30 and 2031-35): intensity-based cap set ex post, free allocation by benchmark plus EXIST auctions and a voluntary complementary carbon price.",
    "border": "None; ETS designed with EU CBAM in mind (Türkiye supplies ~30% of EU cement imports).",
    "borderStatus": "none",
    "keyDates": [
@@ -286,11 +326,15 @@
     },
     {
      "d": "2026-08",
-     "t": "ETS regulation"
+     "t": "ETS regulation published (27 Aug)"
     },
     {
      "d": "2026-10",
-     "t": "Pilot implementation rules"
+     "t": "Pilot implementation rules (1 Oct)"
+    },
+    {
+     "d": "2027-04",
+     "t": "Verified 2026 emissions due (30 Apr)"
     },
     {
      "d": "2028-11",
@@ -301,8 +345,12 @@
      "t": "First compliance period 2028-2035"
     }
    ],
-   "notes": "",
+   "notes": "Cement is named as covered by Argus (1 Oct 2026); the two ICAP articles do not name sectors. Legal500 source removed (page empty).",
    "sources": [
+    {
+     "t": "Argus – Turkey adopts ETS pilot rules",
+     "u": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2885305-turkey-adopts-ets-pilot-phase-rules"
+    },
     {
      "t": "ICAP – Pilot implementation rules",
      "u": "https://icapcarbonaction.com/en/news/turkiye-issues-implementation-rules-tr-ets-pilot-phase"
@@ -310,14 +358,6 @@
     {
      "t": "ICAP – ETS regulation",
      "u": "https://icapcarbonaction.com/en/node/1236"
-    },
-    {
-     "t": "Argus – Turkey adopts ETS pilot rules",
-     "u": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2885305-turkey-adopts-ets-pilot-phase-rules"
-    },
-    {
-     "t": "Legal500 – ETS under Turkish law",
-     "u": "https://www.legal500.com/firms/17261-kesikli-law-firm/c-turkey/focus-on/the-emissions-trading-system-under-turkish-law"
     }
    ]
   },
@@ -335,8 +375,8 @@
    "start": "2026 (mandatory)",
    "cement": "yes",
    "level": "low",
-   "priceNote": "Corridor JPY 1,700-4,300/t (FY2026, +3%/yr)",
-   "support": "Free allocation on top-tier benchmarks or grandfathering; credits up to 10% of emissions. Auctioning only for power from FY2033. Fossil fuel import levy from FY2028.",
+   "priceNote": "Corridor JPY 1,700-4,300/t for FY2026 (about €10-25); penalty 1.1x the ceiling price",
+   "support": "Baseline-and-credit for companies with at least 100 kt direct CO2 (FY2023-25 average). Allowances mostly by sector benchmarks (about 90% of regulated emissions; stringency from top 50% to top 32.5% of firms by FY2030), grandfathering for the rest; external credits (J-Credits, JCM) up to 10%. Auctioning only for power from FY2033; GX surcharge on fossil fuel imports from FY2028.",
    "border": "None",
    "borderStatus": "none",
    "keyDates": [
@@ -346,14 +386,14 @@
     },
     {
      "d": "2028",
-     "t": "Carbon levy on fossil fuel imports"
+     "t": "GX surcharge on fossil fuel imports"
     },
     {
      "d": "2033",
      "t": "Auctioning for power sector"
     }
    ],
-   "notes": "",
+   "notes": "Cement is not named in the sources opened (ICAP, RIETI); it is covered through the sector-neutral 100 kt threshold. ICAP quotes the JPY 4,300 ceiling as the FY2027 limit while RIETI/METI give it for FY2026: check the FY2026 vs FY2027 split. Level 'Low' because the ceiling is far below EUA and allocation follows benchmarks.",
    "sources": [
     {
      "t": "ICAP – GX-ETS mandatory phase",
@@ -364,8 +404,12 @@
      "u": "https://www.rieti.go.jp/en/publications/summary/26100013.html"
     },
     {
-     "t": "Climate Integrate – GX-ETS framework",
-     "u": "https://climateintegrate.org/wp-content/uploads/2026/03/E_260306_5.pdf"
+     "t": "RIETI – Japanese ETS set to launch (price limits, penalty)",
+     "u": "https://www.rieti.go.jp/en/papers/contribution/arimura-toshihide/02.html"
+    },
+    {
+     "t": "METI – GX policy and ETS (slides)",
+     "u": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/emissions_trading/pdf/006_06_00.pdf"
     }
    ]
   },
@@ -383,8 +427,8 @@
    "start": "2015",
    "cement": "yes",
    "level": "low",
-   "priceNote": "Low KAU price (to verify)",
-   "support": "Phase 4 (2026-2030): carbon-leakage sectors incl. cement keep 100% free allocation; extra auction revenue earmarked for business decarbonisation.",
+   "priceNote": "KAU25 about KRW 26,000-30,000/t in June 2026 (about €16-18), up from under KRW 10,000 in 2025",
+   "support": "Phase 4 (2026-2030): carbon-leakage sectors, cement among them, keep 100% free allocation; power auctioning rises to 50% by 2030, other non-power sectors 15% auctioning share where applicable.",
    "border": "None",
    "borderStatus": "none",
    "keyDates": [
@@ -393,7 +437,7 @@
      "t": "Phase 4 allocation plan approved"
     }
    ],
-   "notes": "",
+   "notes": "Level 'Low': price rising but 100% free allocation for cement.",
    "sources": [
     {
      "t": "ICAP – Phase 4 allocation plan",
@@ -402,6 +446,10 @@
     {
      "t": "ICAP – Compare ETS (K-ETS)",
      "u": "https://icapcarbonaction.com/en/compare/47/119"
+    },
+    {
+     "t": "Asiae – KAU25 auction and spot price (June 2026)",
+     "u": "https://view.asiae.co.kr/en/article/2026061122461262993"
     }
    ]
   },
@@ -419,8 +467,8 @@
    "start": "FY2025-26",
    "cement": "yes",
    "level": "low",
-   "priceNote": "No trading yet; first window Mar-Apr 2027",
-   "support": "No allowances to buy: entities beating their intensity target earn credits; shortfall costs 2x average credit price. Final cement targets ~17% less stringent than drafts; unlimited banking.",
+   "priceNote": "No trading yet; first window Mar-Apr 2027; industry body CII expects initial credits at about US$5-10/t",
+   "support": "490 obligated entities. No allowances to buy: entities beating their intensity target earn credits, shortfalls must be covered by credits; cement targets about 2-3% intensity cut from 2026 (S&P); final cement targets reported ~17% less stringent than drafts; unlimited banking.",
    "border": "None",
    "borderStatus": "none",
    "keyDates": [
@@ -433,7 +481,7 @@
      "t": "First trading window (expected)"
     }
    ],
-   "notes": "",
+   "notes": "Penalty ('2x average credit price') and the 17% easing come from CEEW pages that could not be opened on 6 Dec 2026.",
    "sources": [
     {
      "t": "S&P Global – CCTS first trading 2027",
@@ -460,24 +508,28 @@
    },
    "type": "ETS (intensity-based pilot)",
    "status": "pilot",
-   "start": "2025",
+   "start": "2025 (pilot launched Aug 2025; full operation from 2029)",
    "cement": "yes",
-   "level": "low",
-   "priceNote": "No market price yet",
-   "support": "51 cement plants with free allocation on sectoral benchmarks; offsets incl. international credits up to 30%. Auctions from 2029.",
+   "level": "prep",
+   "priceNote": "No market price yet; exchange (Hanoi Stock Exchange) not yet trading",
+   "support": "110 entities incl. 51 cement plants (about 40% of national emissions). Total allowances: 243.1 Mt (2025) and 268.4 Mt (2026), allocated free on sectoral benchmarks; offsets up to 30% of liable emissions; Article 6 credits accepted in the registry. Compliance applies retroactively from 2025.",
    "border": "None; accelerated to prepare for EU CBAM.",
    "borderStatus": "none",
    "keyDates": [
     {
+     "d": "2026-01",
+     "t": "Decree 29/2026 on the domestic carbon exchange (19 Jan)"
+    },
+    {
      "d": "2026-02",
-     "t": "2025-26 allowances allocated (51 cement plants)"
+     "t": "Cap set for 2025-26 (Decision 263, 9 Feb)"
     },
     {
      "d": "2029",
-     "t": "Auctioning and full market"
+     "t": "Full implementation expected"
     }
    ],
-   "notes": "",
+   "notes": "Level moved from 'Low' to 'In preparation': pilot, free allocation, no traded price. Earlier claim 'auctions from 2029' not confirmed by ICAP (only 'full implementation expected from 2029').",
    "sources": [
     {
      "t": "ICAP – Viet Nam ETS developments",
@@ -507,17 +559,17 @@
    "start": "2023 (power only)",
    "cement": "planned",
    "level": "prep",
-   "priceNote": "",
-   "support": "Free intensity-based allocation (power). Industry MRV being built; cement among nine industries planned from 2027.",
+   "priceNote": "No allowance trading yet (no allowances issued as of Jan 2026)",
+   "support": "Intensity-based allocation, 100% free in the first year then 75-85% (power). Cement and fertiliser MRV pilots run under the Ministry of Industry; Presidential Reg. 110/2025 provides a carbon levy as compliance backstop (the carbon tax itself is postponed).",
    "border": "None",
    "borderStatus": "none",
    "keyDates": [
     {
-     "d": "2027",
-     "t": "Planned inclusion of cement and other industries"
+     "d": "2028",
+     "t": "Phase 3 widens power coverage (cement inclusion year not announced)"
     }
    ],
-   "notes": "",
+   "notes": "Earlier 'cement from 2027' not supported by the ICAP factsheet, which gives no inclusion year for cement.",
    "sources": [
     {
      "t": "ICAP – Indonesia factsheet",
@@ -540,22 +592,25 @@
    },
    "type": "ETS",
    "status": "in_force",
-   "start": "2013",
+   "start": "2013 (suspended 2016-17)",
    "cement": "yes",
    "level": "low",
-   "priceNote": "Very low (to verify)",
-   "support": "Grandfathering-based free allocation (EBRD recommends benchmarks for cement).",
+   "priceNote": "About KZT 470/t (US$1) average secondary price in 2023 (ICAP)",
+   "support": "Output-based benchmarking with free allocation; domestic offsets unlimited; installations above 20 kt CO2/yr (about 200 installations incl. cement, lime, steel, power).",
    "border": "None",
    "borderStatus": "none",
    "keyDates": [],
-   "notes": "Needs verification of current allocation rules.",
+   "notes": "Level 'Low': price about US$1/t. Replaced the EBRD 2016 intranet document with the ICAP factsheet.",
    "sources": [
     {
-     "t": "EBRD – Low-carbon cement policy roadmap Kazakhstan",
-     "u": "https://intranet.ebrd.com/content/dam/ebrd_dxp/assets/pdfs/green/knowledge-hub/Low-carbon%20cement%20policy%20roadmap%20in%20Kazakhstan%20.pdf"
+     "t": "ICAP – Kazakhstan ETS",
+     "u": "https://icapcarbonaction.com/en/ets/kazakhstan-emissions-trading-system"
+    },
+    {
+     "t": "ICAP – Kazakhstan ETS factsheet",
+     "u": "https://icapcarbonaction.com/en/ets-pdf-download/46"
     }
-   ],
-   "needsVerification": true
+   ]
   },
   {
    "id": "tw-fee",
@@ -568,28 +623,44 @@
    },
    "type": "Carbon fee (tax)",
    "status": "in_force",
-   "start": "2025 emissions, paid 2026",
+   "start": "2025 emissions, first payment May 2026",
    "cement": "yes",
    "level": "low",
-   "priceNote": "NT$300/t standard; NT$100 or NT$50 preferential",
-   "support": "25 kt threshold deducted. Preferential rates for approved reduction plans; high carbon-leakage-risk sectors (incl. cement) pay on as little as 20% of emissions.",
-   "border": "Taiwanese CBAM under discussion.",
+   "priceNote": "NT$300/t standard; NT$100 or NT$50 preferential rates",
+   "support": "25 kt threshold deducted for ordinary payers. Cement is in the 'high carbon-leakage risk' list: with an approved reduction plan the chargeable share is cut by 80% in the first phase (coefficient 0.2); 224 facilities (76% of 145 Mt taxable emissions) qualify. Taiwan Cement Corp says fees already exceed 10% of its sales price (CemNet).",
+   "border": "Taiwanese CBAM: MOENV plans a pilot starting with cement from 2027 (Dec 2025 statement); not yet legislated.",
    "borderStatus": "proposed",
    "keyDates": [
     {
      "d": "2026-05",
      "t": "First payment deadline"
+    },
+    {
+     "d": "2027",
+     "t": "Planned CBAM pilot for cement"
     }
    ],
-   "notes": "May move to cap-and-trade in 2-3 years.",
+   "notes": "Level 'Low': effective charge on cement is about 20% of emissions at NT$50-100 (US$1.5-3 per t of CO2), although the nominal rate is NT$300. May move to cap-and-trade in 2-3 years.",
    "sources": [
     {
      "t": "Focus Taiwan – First collection",
      "u": "https://focustaiwan.tw/society/202604200018"
     },
     {
+     "t": "Taipei Times – preferential rates and leakage coefficient (Apr 2026)",
+     "u": "https://www.taipeitimes.com/News/taiwan/archives/2026/04/21/2003855967"
+    },
+    {
+     "t": "Taipei Times – leakage guidelines and cement CBAM pilot (Dec 2025)",
+     "u": "https://www.taipeitimes.com/News/taiwan/archives/2025/12/19/2003849157"
+    },
+    {
      "t": "Eco-Business – Easing for heavy industry",
-     "u": "https://www.eco-business.com/zh-hans/news/taiwan-to-ease-carbon-fees-for-heavy-industry-over-competitiveness-fears/"
+     "u": "https://www.eco-business.com/news/taiwan-to-ease-carbon-fees-for-heavy-industry-over-competitiveness-fears/"
+    },
+    {
+     "t": "CemNet – TCC urges carbon tax on high-emission imports",
+     "u": "https://www.cemnet.com/News/story/179943/tcc-urges-carbon-tax-on-high-emission-imports.html"
     },
     {
      "t": "Global Cement – East Asia policies",
@@ -625,7 +696,7 @@
      "t": "R462/t"
     }
    ],
-   "notes": "Level may rise to medium as allowances shrink.",
+   "notes": "Level may rise to medium as allowances shrink. Figures not re-checked on 6 Dec 2026 (SARS and Anthesis pages could not be opened).",
    "sources": [
     {
      "t": "SARS – Phase two of the carbon tax",
@@ -665,7 +736,7 @@
      "t": "Federal benchmark review"
     }
    ],
-   "notes": "Québec could later be shown separately (needs province-level geometry).",
+   "notes": "Québec could later be shown separately (needs province-level geometry). Figures not re-checked on 6 Dec 2026 (canada.ca, CBC and Pembina pages could not be opened).",
    "sources": [
     {
      "t": "Canada – Industrial carbon pricing",
@@ -695,18 +766,26 @@
    "start": "2013",
    "cement": "yes",
    "level": "medium",
-   "priceNote": "To verify (~US$30/t)",
-   "support": "Industry receives ~90% of allowances free; EITE sectors incl. cement protected; programme extended to 2045.",
-   "border": "Border carbon adjustment under evaluation by CARB.",
+   "priceNote": "Nov 2026 joint auction: US$32.88/t current vintage (floor US$27.94)",
+   "support": "Cement is an EITE sector with benchmark-based free allocation; share of benchmark not re-verified (CARB amendments of 2026). Programme extended to 2045 (AB 1207, SB 840, signed 19 Sep 2025). California, Québec and Washington signed a linkage agreement in June 2026 (secondary source).",
+   "border": "AB 1207 required CARB to report on emissions leakage, possibly including a border carbon adjustment, by 31 Dec 2025; no BCA adopted.",
    "borderStatus": "proposed",
    "keyDates": [
     {
      "d": "2025-09",
-     "t": "Extension to 2045"
+     "t": "Extension to 2045 signed (19 Sep)"
+    },
+    {
+     "d": "2026-06",
+     "t": "Linkage agreement with Washington and Québec signed"
     }
    ],
-   "notes": "",
+   "notes": "Level 'Medium': a real price (about US$33) is paid on emissions above the benchmark; sits at the top of the range for 'Medium' and could be 'Low' if allocation covers nearly all cement emissions (not verified).",
    "sources": [
+    {
+     "t": "CARB – Nov 2026 joint auction results",
+     "u": "https://ww2.arb.ca.gov/sites/default/files/2026-11/nc-nov_2026_summary_results_report.pdf"
+    },
     {
      "t": "ICAP – California extends to 2045",
      "u": "https://icapcarbonaction.com/en/news/california-extends-cap-and-trade-2045-renames-program-cap-and-invest"
@@ -731,18 +810,22 @@
    "start": "2016 (reformed 2023)",
    "cement": "yes",
    "level": "medium",
-   "priceNote": "ACCU / SMC price on emissions above declining baseline (to verify)",
-   "support": "Declining baselines to 2030; trade-exposed baseline adjustments.",
-   "border": "Carbon Leakage Review (Feb 2026) recommends a border adjustment starting with cement and clinker; decision in 2026-27 Safeguard review.",
+   "priceNote": "Cost-containment ACCUs at a fixed A$87.72 for 2026-27 (CER); EY expects market ACCUs around A$30-35/t for 2-3 years",
+   "support": "Baselines decline 4.9%/yr to 2030 (3.285% indicative afterwards); facilities meet obligations with on-site abatement, ACCUs or SMCs; trade-exposed baseline adjustments for cement. Review 2026-27 opened 7 Aug 2026.",
+   "border": "Carbon Leakage Review (final report 13 Feb 2026) recommends a border adjustment starting with cement and clinker, simplest to design; decision expected through the 2026-27 Safeguard review. Not yet adopted.",
    "borderStatus": "proposed",
    "keyDates": [
     {
      "d": "2026-02",
-     "t": "Carbon Leakage Review final report"
+     "t": "Carbon Leakage Review final report (13 Feb)"
+    },
+    {
+     "d": "2026-08",
+     "t": "2026-27 Safeguard Mechanism review opened (7 Aug)"
     },
     {
      "d": "2027",
-     "t": "Safeguard Mechanism review (2026-27)"
+     "t": "Review outcome; post-2030 baseline decline rate decided"
     }
    ],
    "notes": "",
@@ -754,6 +837,18 @@
     {
      "t": "CemNet – Review backs CBAM-style levy for cement",
      "u": "https://www.cemnet.com/News/story/180828/australia-carbon-leakage-review-backs-cbam-style-levy-for-cement.html"
+    },
+    {
+     "t": "S&P Global – Final Carbon Leakage Review",
+     "u": "https://www.spglobal.com/energy/en/news-research/latest-news/energy-transition/021326-australias-final-carbon-leakage-review-recommends-cbam-like-scheme-for-high-risk-sectors"
+    },
+    {
+     "t": "Clean Energy Regulator – Q2 2026 carbon market report",
+     "u": "https://cer.gov.au/markets/reports-and-data/quarterly-carbon-market-reports/quarterly-carbon-market-report-june-quarter-2026/australian-environmental-markets"
+    },
+    {
+     "t": "Fastmarkets – Safeguard baselines and ACCU price (EY)",
+     "u": "https://www.fastmarkets.com/insights/tougher-safeguard-mechanism-baselines-may-deliver-almost-no-additional-onsite-abatement-before-2035-ey-finds/"
     }
    ]
   },
@@ -768,28 +863,28 @@
    },
    "type": "ETS (in development)",
    "status": "development",
-   "start": "MRV 2027; first auction expected 2031",
+   "start": "MRV from 2027; surrender obligations from the fifth year of each cycle (about 2031)",
    "cement": "yes",
    "level": "prep",
    "priceNote": "",
-   "support": "First allocation cycle expected to be free.",
+   "support": "Cement is in Stage 1 (from 2027, with aluminium, steel, oil and gas, pulp and paper, glass): MRV only, no emission limits, for four years; installations above 25 kt face surrender obligations from the fifth year. Allowances (SBCE quotas) are initially free; the national allocation plan (PNA) is expected in 2030.",
    "border": "None",
    "borderStatus": "none",
    "keyDates": [
     {
-     "d": "2026-10",
-     "t": "Scope ordinance: cement in first group"
+     "d": "2027",
+     "t": "Stage 1 (incl. cement) starts: monitoring plans, then MRV"
     },
     {
-     "d": "2027",
-     "t": "MRV obligations start"
+     "d": "2030",
+     "t": "National allocation plan expected"
     },
     {
      "d": "2031",
-     "t": "First auction (expected)"
+     "t": "First surrender obligations for Stage 1 (expected)"
     }
    ],
-   "notes": "",
+   "notes": "Earlier 'first auction 2031' and 'Oct 2026 scope ordinance' dates were not confirmed by ICAP; replaced with the ICAP cycle timeline.",
    "sources": [
     {
      "t": "ICAP – Brazil scope and timeline",
@@ -812,22 +907,42 @@
    },
    "type": "ETS (transition)",
    "status": "development",
-   "start": "Pilot 2020-22; compliance phase pending",
+   "start": "Pilot 2020-21 and transition 2022; operational phase now targeted for early 2027",
    "cement": "yes",
    "level": "prep",
-   "priceNote": "",
-   "support": "To verify",
+   "priceNote": "No compliance price yet; initial prices expected to be low with a large role for offsets",
+   "support": "Pilot cap on direct CO2 of selected sectors including cement; the pilot regulation stays in force until operational rules are published. Free allocation expected to fall from the operational phase; SEMARNAT is designing auctions; offsets expected to play a large role (SEMARNAT, Fastmarkets).",
    "border": "None",
    "borderStatus": "none",
-   "keyDates": [],
-   "notes": "Needs verification of cement coverage and start of compliance phase.",
+   "keyDates": [
+    {
+     "d": "2027-01",
+     "t": "Operational compliance phase targeted (early 2027 at the latest)"
+    }
+   ],
+   "notes": "Operational phase delayed at least four times (2023, end-2025, end-2026, now early 2027). A federal carbon tax on fuels and some state taxes also exist and are not shown.",
    "sources": [
+    {
+     "t": "ICAP – Mexican ETS factsheet",
+     "u": "https://icapcarbonaction.com/en/ets-pdf-download/59"
+    },
+    {
+     "t": "World Bank – Mexico ETS factsheet",
+     "u": "https://carbonpricingdashboard.worldbank.org/compliance-factsheet/ETS_MX"
+    },
+    {
+     "t": "Carbon Pulse – Mexico signals definitive launch (Sep 2026)",
+     "u": "https://carbon-pulse.com/547227/"
+    },
+    {
+     "t": "Fastmarkets – Mexico targets 2027 launch",
+     "u": "https://www.fastmarkets.com/insights/mexico-ets-targets-2027-launch-with-low-initial-prices-and-a-central-role-for-offsets/"
+    },
     {
      "t": "Columbia CGEP – Mexico",
      "u": "https://www.energypolicy.columbia.edu/publications/mexico/"
     }
-   ],
-   "needsVerification": true
+   ]
   },
   {
    "id": "ae-mrv",
@@ -864,19 +979,277 @@
      "u": "https://www.ropesgray.com/en/insights/alerts/2026/04/preparing-for-new-uae-ghg-emissions-reporting-and-reduction-requirements"
     }
    ]
+  },
+  {
+   "id": "nz-ets",
+   "name": "New Zealand ETS",
+   "jurisdiction": "New Zealand",
+   "geo": {
+    "countries": [
+     "New Zealand"
+    ]
+   },
+   "type": "ETS (cap-and-trade, auctions)",
+   "status": "in_force",
+   "start": "2008 (auctions since 2021)",
+   "cement": "yes",
+   "level": "low",
+   "priceNote": "NZU about NZ$50-53/t (about €26) in mid and late 2026; several auctions failed to clear",
+   "support": "Free industrial allocation to emissions-intensive trade-exposed (EITE) activities, which includes cement manufacturing; cap falls from 16.3 Mt to 9.6 Mt of units (2026-2030). The 2026 Climate Change Response Amendment Bill changes how industrial allocation is phased out.",
+   "border": "None",
+   "borderStatus": "none",
+   "keyDates": [
+    {
+     "d": "2026",
+     "t": "Bill amending industrial allocation and moving to biennial unit settings"
+    }
+   ],
+   "notes": "Level 'Low' because allocation to EITE cement is high; if the allocation rate for cement is well below 100% the level would be 'Medium' (rate not verified).",
+   "sources": [
+    {
+     "t": "ICAP – New Zealand ETS",
+     "u": "https://icapcarbonaction.com/en/ets/new-zealand-emissions-trading-scheme"
+    },
+    {
+     "t": "NZ Ministry for the Environment – ETS unit limits and price settings",
+     "u": "https://environment.govt.nz/what-government-is-doing/areas-of-work/climate-change/ets/nz-ets-market/annual-updates-to-emission-unit-limits-and-price-control-settings/"
+    },
+    {
+     "t": "NZ Ministry for the Environment – June 2026 auction monitor report",
+     "u": "https://environment.govt.nz/assets/publications/climate-change/nzets-interim-auction-monitor-report-june-2026.pdf"
+    }
+   ],
+   "needsVerification": true
+  },
+  {
+   "id": "us-wa",
+   "name": "Washington Cap-and-Invest",
+   "jurisdiction": "Washington (US)",
+   "geo": {
+    "usStates": [
+     "Washington"
+    ]
+   },
+   "type": "ETS (cap-and-trade, linking with California and Québec)",
+   "status": "in_force",
+   "start": "2023",
+   "cement": "yes",
+   "level": "low",
+   "priceNote": "Auction US$64.56 in June 2026; fell by more than US$25 in Sept 2026 after the linkage agreement (floor US$27.92)",
+   "support": "No-cost allowances for EITE facilities (the Ecology EITE list includes Ash Grove Cement, Seattle): 100% of the allocation baseline in 2023-2026, 97% in 2027-2030, 94% in 2031-2034; rules for 2035-2050 not yet set by the Legislature.",
+   "border": "None",
+   "borderStatus": "none",
+   "keyDates": [
+    {
+     "d": "2026-06",
+     "t": "Linkage agreement with California and Québec signed"
+    },
+    {
+     "d": "2027",
+     "t": "EITE allocation falls to 97% of baseline"
+    },
+    {
+     "d": "2031",
+     "t": "EITE allocation falls to 94% of baseline"
+    }
+   ],
+   "notes": "Level 'Low' despite a high price because the cement plant receives nearly all of its baseline free; the cost bites only above the baseline and from 2027 on 3% of it.",
+   "sources": [
+    {
+     "t": "Ecology – EITE industries",
+     "u": "https://ecology.wa.gov/air-climate/climate-commitment-act/cap-and-invest/emissions-intensive-trade-exposed-industries"
+    },
+    {
+     "t": "Ecology – EITE allocation vintage 2026 (facility list)",
+     "u": "https://apps.ecology.wa.gov/publications/documents/2514095.pdf"
+    },
+    {
+     "t": "Ecology – EITE report presentation (Jun 2026)",
+     "u": "https://ecology.wa.gov/20260611-presentation"
+    },
+    {
+     "t": "EDF – Sept 2026 auction after linkage agreement",
+     "u": "https://blogs.edf.org/climate411/2026/09/09/washington-cap-and-invest-sees-lowest-prices-in-years-following-linkage-agreement-with-california-and-quebec/"
+    }
+   ]
+  },
+  {
+   "id": "rs-tax",
+   "name": "Serbia GHG emissions tax + import carbon tax",
+   "jurisdiction": "Serbia",
+   "geo": {
+    "countries": [
+     "Serbia"
+    ]
+   },
+   "type": "Carbon tax (€4/t) + CBAM-style import tax",
+   "status": "in_force",
+   "start": "2026-01",
+   "cement": "yes",
+   "level": "low",
+   "priceNote": "€4/t CO2e",
+   "support": "Tax on verified CO2, N2O and PFC emissions of permitted operators in cement, power, steel, aluminium and fertilisers; the law allows further state incentives for decarbonisation. Serbia must have an ETS-equivalent system by 1 Jan 2030 (Energy Community).",
+   "border": "Law on Carbon-Intensive Product Imports Tax from 1 Jan 2026: same €4/t on embedded emissions of cement, iron and steel, aluminium and fertilisers for importers above 5 t a year.",
+   "borderStatus": "in_force",
+   "keyDates": [
+    {
+     "d": "2026-01",
+     "t": "Both tax laws in force"
+    },
+    {
+     "d": "2030-01",
+     "t": "ETS-equivalent carbon pricing required (Energy Community)"
+    }
+   ],
+   "notes": "Level 'Low': a real but very low price. The EU CBAM deducts carbon prices paid in the country of origin, so the Serbian tax reduces CBAM liability for Serbian cement exported to the EU.",
+   "sources": [
+    {
+     "t": "IEA – Law 109/2025 on GHG emissions tax",
+     "u": "https://www.iea.org/policies/30455"
+    },
+    {
+     "t": "Eurometal – Serbia dual carbon taxes",
+     "u": "https://eurometal.net/?p=36771"
+    },
+    {
+     "t": "Balkan Green Energy News – laws adopted",
+     "u": "https://balkangreenenergynews.com/serbia-rolls-out-taxes-on-greenhouse-gas-emissions-imported-carbon-intensive-products/"
+    },
+    {
+     "t": "BOS – CBAM and Serbia's integration",
+     "u": "https://www.bos.rs/en/news/77/2258/cbam_-obstacle-or-obligation-in-serbias-integration-into-the-eu-energy-market.html"
+    }
+   ]
+  },
+  {
+   "id": "ua-tax",
+   "name": "Ukraine carbon tax (ETS planned)",
+   "jurisdiction": "Ukraine",
+   "geo": {
+    "countries": [
+     "Ukraine"
+    ]
+   },
+   "type": "Carbon tax on stationary sources; ETS planned",
+   "status": "in_force",
+   "start": "Tax in force; ETS pilot planned 2028 or later",
+   "cement": "yes",
+   "level": "low",
+   "priceNote": "Below €1/t (about US$0.73)",
+   "support": "Carbon tax paid on CO2 from stationary sources; MRV resumed Feb 2025; draft ETS law in preparation, with a pilot phase planned from 2028 and EU-ETS alignment expected on accession. Ukraine seeks a zero CBAM rate while the war lasts (COP31, Nov 2026).",
+   "border": "None",
+   "borderStatus": "none",
+   "keyDates": [
+    {
+     "d": "2025-02",
+     "t": "MRV resumed"
+    },
+    {
+     "d": "2028",
+     "t": "ETS pilot phase (planned, 2028+)"
+    }
+   ],
+   "notes": "Level 'Low': price below €1/t. Cement coverage is inferred from the general stationary-source tax (no cement-specific source found); about 30% of Ukraine's cement exports go to the EU.",
+   "sources": [
+    {
+     "t": "S&P Global – Ukraine's industry and CBAM exemptions",
+     "u": "https://www.spglobal.com/energy/en/news-research/latest-news/energy-transition/072825-ukraines-industry-faces-risks-without-cbam-exemptions-as-definitive-phase-approaches"
+    },
+    {
+     "t": "Eurointegration – Polluting will become more expensive (Jun 2026)",
+     "u": "https://www.eurointegration.com.ua/eng/articles/2026/06/17/7239558/"
+    },
+    {
+     "t": "OPIS – Ukraine seeks zero CBAM rate (COP31)",
+     "u": "https://www.opis.com/resources/energy-market-news-from-opis/cop31-ukraine-seeks-zero-cbam-rate-for-duration-of-war-says-minister/"
+    }
+   ],
+   "needsVerification": true
+  },
+  {
+   "id": "cl-tax",
+   "name": "Chile green tax",
+   "jurisdiction": "Chile",
+   "geo": {
+    "countries": [
+     "Chile"
+    ]
+   },
+   "type": "Carbon tax with offset system",
+   "status": "in_force",
+   "start": "2017",
+   "cement": "yes",
+   "level": "low",
+   "priceNote": "US$5/t CO2",
+   "support": "Tax on CO2 from large stationary sources (105 establishments in 2026); can be offset in part or in full with credits from recognised programmes (Decree 4/2023).",
+   "border": "None",
+   "borderStatus": "none",
+   "keyDates": [],
+   "notes": "Level 'Low': US$5/t. Cement coverage rests on a Chilean university study of the tax on a typical cement plant; the statutory scope (thermal capacity threshold) was not checked.",
+   "sources": [
+    {
+     "t": "Carbon Pulse – Chile carbon tax $5/t since 2017",
+     "u": "https://carbon-pulse.com/?p=470019"
+    },
+    {
+     "t": "Reporte Minero – Impuesto Verde, 105 establecimientos (Jun 2026)",
+     "u": "https://www.reporteminero.cl/noticia/noticias/2026/06/impuesto-verde-descarbonizacion-biobio-valparaiso-antofagasta"
+    },
+    {
+     "t": "IETA – Chile business brief (Aug 2025)",
+     "u": "https://www.ieta.org/uploads/wp-content/Resources/Busines-briefs/2025/IETA_Business_ChileFinal-finalAug2025.pdf"
+    },
+    {
+     "t": "Universidad del Desarrollo – cement industry and the green tax (thesis)",
+     "u": "https://repositorio.udd.cl/bitstreams/bdc07949-5732-498c-b314-c28156824143/download"
+    }
+   ],
+   "needsVerification": true
+  },
+  {
+   "id": "co-tax",
+   "name": "Colombia carbon tax",
+   "jurisdiction": "Colombia",
+   "geo": {
+    "countries": [
+     "Colombia"
+    ]
+   },
+   "type": "Carbon tax on fossil fuels",
+   "status": "in_force",
+   "start": "2017",
+   "cement": "yes",
+   "level": "low",
+   "priceNote": "Rate per tCO2 of fuel to verify; a 2025 proposal to raise it to COP 42,600 failed",
+   "support": "Tax on the carbon content of fossil fuels sold, so cement kilns pay through their fuel; offsets can be used against the tax (50% cap; the new government proposed 25% in 2026). Decree 973 (Aug 2026) sets the national carbon market framework.",
+   "border": "None",
+   "borderStatus": "none",
+   "keyDates": [
+    {
+     "d": "2026-08",
+     "t": "Decree 973: carbon pricing and market framework"
+    }
+   ],
+   "notes": "Level 'Low' on a fuel-based tax with offset allowance; rate and cement-kiln treatment not verified.",
+   "sources": [
+    {
+     "t": "KPMG – Colombia Decree 973 (Sep 2026)",
+     "u": "https://kpmg.com/us/en/taxnewsflash/news/2026/09/tnf-colombia-introduction-of-national-carbon-market-regulatory-framework-including-national-carbon-tax.html"
+    },
+    {
+     "t": "Carbon Pulse – Colombia proposes 25% offset cap",
+     "u": "https://carbon-pulse.com/?p=566157"
+    }
+   ],
+   "needsVerification": true
   }
  ],
  "toResearch": [
-  "New Zealand ETS (Golden Bay Cement, industrial allocation)",
-  "Washington Cap-and-Invest (cement plant, EITE allocation)",
-  "Serbia carbon tax (2026)",
-  "Ukraine (carbon tax, ETS plans)",
-  "Chile green tax on stationary sources",
-  "Colombia carbon tax",
-  "Singapore carbon tax",
-  "Thailand, Malaysia, Philippines ETS plans",
-  "Saudi Arabia, Egypt, Morocco",
-  "Bosnia and Herzegovina, North Macedonia, Albania (EU accession / Energy Community)"
+  "Bosnia and Herzegovina, North Macedonia, Albania: searched 6 Dec 2026, only plans (BiH CO2 tax framework, Albania ETS plan); no scheme in force. Revisit when a law is adopted.",
+  "Thailand (ETS pilot possibly 2029), Malaysia (carbon tax from 2026 for iron, steel and energy, not cement), Philippines (feasibility only): no cement-relevant price in force; revisit.",
+  "Singapore carbon tax (S$45/t in 2026): no clinker production, not added.",
+  "Saudi Arabia, Egypt, Morocco: no domestic price in force; Egypt is considering a domestic carbon tax to capture CBAM revenue. Revisit.",
+  "Others not yet screened: Argentina, Uruguay, Israel, Uzbekistan, Georgia, Armenia, Pakistan, Russia (Sakhalin pilot), Tunisia, Algeria."
  ],
  "reports": [
   {
