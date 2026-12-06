@@ -83,3 +83,8 @@ Final consistency check across all blocks (dates, capacities, statuses, sources)
 
 - Task 1: start-date rule re-applied to all records (details in `conflicts.md`): cpt01 back to 2032, saintpierre 2031, 11 records marked "(third-party only)".
 - Task 2: every record now has `official` (61 true, 10 false) and `fundingActive` (36 true, 35 false); basis per record in `reliability.md`. Official sources added for qingzhou, deuna, somzero, toral, dalmia, c2pat, beckum. Stale-news search done for c2pat (new item), beckum, niushan, boral-highlands. Two proposals filed (c2pat to selected, boral-highlands to cancelled). The page counts 2 records as vague: beckum, boral-highlands.
+
+## Round 2, Task 3 done (6 Dec 2026): coordinates
+- 50 records re-pointed to plant-level coordinates (GEM exact points for 15, CATF project points for 35); table in `review/coordinates.md`. Moved more than 20 km: fengkai (22.7 km) and baimashan (22.4 km).
+- `coordPrecision: "town"` removed from 23 records. Still town-level (plant not located): niushan (only an unconfirmed GEM candidate), changjiang, toral, beckum, duocap, eco2fly, carboneras, ruegen (greenfield), dc-kawasaki, ccbenetzero; dalmia flagged too because the plant is not identified.
+- Open: 16 hub coordinates (terminals / storage sites) were not re-verified one by one; records without a flag that were not compared with a plant-level source are listed in `coordinates.md` (e.g. qingzhou, edmonton, exshaw, stegen, lengfurt, c2b, beremend, mosusol, cauldon, hope).
