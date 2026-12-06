@@ -208,6 +208,7 @@ pre#dec{background:var(--panel);padding:12px;border:1px solid var(--line);font-s
     <div><b>3</b><h3>Propose</h3><p class="small">News is added directly. Any change to status, dates, capacity or technology becomes a proposal, keeping the first-announced date for comparison.</p></div>
     <div><b>4</b><h3>Approve &amp; publish</h3><p class="small">You approve in the Review tab; the next run applies approved items and commits the new JSON to GitHub Pages.</p></div>
   </div>
+  <p class="small">Money is shown in euro first, with the original currency in brackets, converted at the ECB average rate of the year of the news or source (2026: January–November average); rates and assumptions are in <code>review/fx.md</code>. «Cement operator» is the company that runs the plant, local name first and its group in brackets when the name does not already show it; «project partners» are technology suppliers, utilities, storage and transport companies and others.</p>
   <p class="small mute">Prototype data compiled on 5 December 2026. Inclusion: capture ≥50 kt CO₂/yr at a clinker-producing cement plant, CCS or CCU, any status from «announced» onward. Lime-only projects excluded. The list may be incomplete, especially outside Europe. Borders: Natural Earth.</p>
 </div></section>
 </main>
@@ -235,7 +236,7 @@ function tip(p){return `<div class="tt"><b>${esc(p.name)}</b>${okm(p)}${stl(p)}<
 let plSort='size';
 function plist(){
   const vis=P.filter(show),SO=Object.keys(ST),cap=p=>p.capacityMt??0;
-  const srt=plSort==='stage'?(a,b)=>SO.indexOf(a.status)-SO.indexOf(b.status)||cap(b)-cap(a):(a,b)=>cap(b)-cap(a);
+  const srt=plSort==='stage'?(a,b)=>SO.indexOf(a.status)-SO.indexOf(b.status)||cap(b)-cap(a):(a,b)=>cap(b)-cap(a)||SO.indexOf(a.status)-SO.indexOf(b.status);
   let last='';
   const rows=[...vis].sort(srt).map(p=>{
     const g=plSort==='stage'&&p.status!==last?`<li class="grp">${esc(ST[p.status])} (${vis.filter(x=>x.status===p.status).length})</li>`:'';last=p.status;
@@ -246,11 +247,11 @@ function plist(){
 function detail(p){
   const hub=p.hub&&H[p.hub];
   $('#detail').innerHTML=`<button type="button" class="back">← all projects</button><br>${chip(p.status)} <span class="small mute">${esc(p.scale)} · ${esc(p.scope)}</span>
-<h3>${esc(p.name)}${okm(p)}</h3><div class="mute">${esc(p.company)} · ${esc(p.plant)}, ${esc(p.country)}</div>
+<h3>${esc(p.name)}${okm(p)}</h3><div class="mute">${esc(p.plant)}, ${esc(p.country)}</div>
 <p style="font-size:14px">${esc(p.statusNote)}</p>
 <dl><dt>Capture</dt><dd>${esc(p.tech)}</dd><dt>Supplier</dt><dd>${esc(p.supplier)}</dd><dt>Size</dt><dd>${cap(p)} · ${esc(p.capacityNote)}</dd>
 <dt>Transport</dt><dd>${esc(p.transport)}</dd><dt>CO₂ goes to</dt><dd>${esc(p.fate)}${hub?' · '+esc(hub.name):''}</dd>
-<dt>Partners</dt><dd>${esc(p.partners.join(', '))}</dd><dt>Programme</dt><dd>${esc(p.program)}</dd><dt>Funding</dt><dd>${esc(p.fundingNote)}</dd>
+<dt>Cement operator</dt><dd>${esc(p.company)}</dd><dt>Project partners</dt><dd>${p.partners.length?esc(p.partners.join(', ')):'<span class="mute">none listed</span>'}</dd><dt>Programme</dt><dd>${esc(p.program)}</dd><dt>Funding</dt><dd>${esc(p.fundingNote)}</dd>
 <dt>Capex</dt><dd>${esc(p.capexNote)}</dd><dt>Reliability</dt><dd>${esc(rel(p))}${stl(p)}<br><span class="small mute">Active public funding: ${p.fundingActive===undefined?"not assessed":p.fundingActive?"yes":"no"}${isVague(p)?" · counted as vague":""}</span></dd><dt>Start</dt><dd>${esc(yrs(p))}<br><span class="small mute">${esc(p.opNote)}</span></dd></dl>
 <h4>News</h4><ul>${[...p.news].sort((a,b)=>b.d.localeCompare(a.d)).map(n=>`<li><span class="k k-${esc(n.k)}">${esc(n.k)}</span><span class="mute small">${esc(n.d)}</span> <a href="${esc(n.u)}">${esc(n.t)}</a></li>`).join('')||'<li class="mute">none logged yet</li>'}</ul>
 <h4>Sources</h4><ul>${p.sources.map(s=>`<li><a href="${esc(s.u)}">${esc(s.t)}</a></li>`).join('')}</ul>
@@ -327,11 +328,11 @@ function applySrc(){P.forEach(p=>{const on=show(p);[markers[p.id],lines[p.id]].f
 
 // register
 const COLS=[
- ['Project','name',p=>`<b>${esc(p.name)}</b>${okm(p)}${stl(p)}<br><span class="mute small">${esc(p.company)}</span>`],
+ ['Project','name',p=>`<b>${esc(p.name)}</b>${okm(p)}${stl(p)}`],['Cement operator','company',p=>esc(p.company)],
  ['Plant','plant',p=>esc(p.plant)],['Country','country',p=>esc(p.country)],['Status','status',p=>chip(p.status)],
  ['Scope','scope',p=>esc(p.scope)],['Capture technology','tech',p=>esc(p.tech)],['Technology supplier','supplier',p=>esc(p.supplier)],
  ['Mt CO₂/yr','capacityMt',p=>p.capacityMt==null?'n/a':fmt(p.capacityMt,2),'n'],['Transport','transport',p=>esc(p.transport)],['CO₂ goes to','fate',p=>esc(p.fate)],
- ['Partners','partners',p=>esc(p.partners.join(', '))],['Programme','program',p=>esc(p.program)],['Public funding','fundingM',p=>esc(p.fundingNote)],
+ ['Project partners','partners',p=>p.partners.length?esc(p.partners.join(', ')):'<span class="mute">none listed</span>'],['Programme','program',p=>esc(p.program)],['Public funding','fundingM',p=>esc(p.fundingNote)],
  ['Capex','capexM',p=>esc(p.capexNote)],['Start (first → now)','opCurrent',p=>{const s=slip(p);return esc(yrs(p))+(s>0?` <span class="slip">+${s}</span>`:'')}],
  ['Reliability','official',p=>esc(rel(p))+(p.fundingActive?'<br><span class="small mute">active public funding</span>':'')],
  ['Sources','sources',p=>`<div class="src">${p.sources.map(s=>`<a href="${esc(s.u)}">${esc(s.t)}</a>`).join('')}</div>`]];
