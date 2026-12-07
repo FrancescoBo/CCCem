@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-06",
+"updated": "2026-12-07",
 "hubs": [
  {"id":"dunkerque","name":"Dunkirk – D'Artagnan hub","lat":51.03,"lon":2.37,"kind":"Export hub / port"},
  {"id":"gdansk","name":"Gdańsk – ECO2CEE hub","lat":54.4,"lon":18.67,"kind":"Export hub / port"},
@@ -230,7 +230,8 @@
  "partners":["MHI","Worley","Eni (T&S)"],"capexM":null,"capexNote":"n/a",
  "opOriginal":2028,"opCurrent":2029,"opNote":"2028 in 2024 lists; operation 2029 at FID","official":true,
  "sources":[{"t":"Heidelberg – FID","u":"https://www.heidelbergmaterials.com/en/pr-2025-09-25"},{"t":"UK government – HyNet contracts","u":"https://www.gov.uk/government/news/pioneering-carbon-capture-projects-ready-for-construction"}],
- "news":[{"d":"2026-11","k":"timeline","t":"Date check – Heidelberg Materials UK report: near-zero cement in 2029","u":"https://www.heidelbergmaterials.co.uk/system/files/2026-11/heidelbergmaterialsuk-sustainability-report-2026.pdf"},{"d":"2026-06","k":"timeline","t":"Date check – CATF cement annex (23 Jun 2026): 2029","u":"https://www.catf.us/resource/strengthening-lead-markets-in-the-industrial-accelerator-act/"},{"d":"2025-12","k":"milestone","t":"Execution phase starts with MHI and Worley","u":"https://www.enlit.world/library/carbon-capture-facility-at-uk-cement-plant-advances"},{"d":"2025-09","k":"funding","t":"FID with the UK government; operation 2029","u":"https://www.heidelbergmaterials.com/en/pr-2025-09-25"},{"d":"2024-10","k":"timeline","t":"Date check – Global Cement project list (Oct 2024): 2028","u":"https://globalcement.com/conferences/cemccus/projects"}]},
+ "news":[{"d":"2026-12","k":"milestone","t":"Retaining-wall piling complete; capture-plant piling under way until April 2027; long-lead equipment ordered; 2029 completion on track","u":"https://www.cemnet.com/News/story/182555/heidelberg-starts-foundation-piling-for-padeswood-carbon-capture-plant.html"},
+  {"d":"2026-11","k":"timeline","t":"Date check – Heidelberg Materials UK report: near-zero cement in 2029","u":"https://www.heidelbergmaterials.co.uk/system/files/2026-11/heidelbergmaterialsuk-sustainability-report-2026.pdf"},{"d":"2026-06","k":"timeline","t":"Date check – CATF cement annex (23 Jun 2026): 2029","u":"https://www.catf.us/resource/strengthening-lead-markets-in-the-industrial-accelerator-act/"},{"d":"2025-12","k":"milestone","t":"Execution phase starts with MHI and Worley","u":"https://www.enlit.world/library/carbon-capture-facility-at-uk-cement-plant-advances"},{"d":"2025-09","k":"funding","t":"FID with the UK government; operation 2029","u":"https://www.heidelbergmaterials.com/en/pr-2025-09-25"},{"d":"2024-10","k":"timeline","t":"Date check – Global Cement project list (Oct 2024): 2028","u":"https://globalcement.com/conferences/cemccus/projects"}]},
 
 {"id":"edmonton","name":"Edmonton CCUS","company":"Heidelberg Materials North America","plant":"Edmonton, Alberta","country":"Canada","region":"North America","lat":53.59,"lon":-113.37,
  "program":"Canada – Strategic Innovation Fund + Alberta","fundingM":null,"fundingNote":"€31 m (CAD 49 m) phase 1; up to €143 m (CAD 226 m) phase 2, conditional on FID","fundingActive":true,"scale":"Commercial","scope":"CCS",
